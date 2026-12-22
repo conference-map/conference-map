@@ -438,11 +438,12 @@ series:
     society: American Marketing Association
     link: https://www.ama.org/events/?event_type=academic
     confs:
+      # 2026-12-22: a change proposed by GPT was not confirmed on its source, so it was not made: the quote from https://www.ama.org/2027-ama-summer-academic-conference-call-for-papers/ is too short to check. The checker had said: The 2027 AMA call gives January 27, 2027 as the common submission d
       # Submissions are due January 27, 2027; no time zone is given:
       # https://www.ama.org/2027-ama-summer-academic-conference-call-for-papers/
       - year: 2027
         id: ama-summer-2027
-        checked: 2026-12-03
+        checked: 2026-12-22
         link: https://www.ama.org/events/academic/2027-ama-summer-academic-conference/
         date: August 6-8, 2027
         place: National Harbor, Maryland, USA
@@ -456,13 +457,20 @@ series:
     society: INFORMS Society for Marketing Science
     link: https://connect.informs.org/isms/conferences/marketing-science-conference
     confs:
+      # The conference submission page was inaccessible. The ISMS December newsletter publishes the call below.
       - year: 2027
         id: isms-2027
-        checked: 2026-12-03
+        checked: 2026-12-22
         link: https://www.informs.org/Meetings-Conferences/INFORMS-Conference-Calendar/2027-ISMS-Marketing-Science-Conference
         date: June 24-26, 2027
         place: Sheraton Seattle, Seattle, Washington, USA
-        source: https://www.informs.org/Meetings-Conferences/INFORMS-Conference-Calendar/2027-ISMS-Marketing-Science-Conference
+        timezone: unstated
+        timeline:
+          - deadline: '2027-02-17'
+            comment: Full papers
+          - abstract_deadline: '2027-02-17'
+            comment: Extended abstracts
+        source: https://mailchi.mp/mcp.ucr.edu/december-2026-isms-newsletter-14213001
 
   - title: ACR Conference
     description: Association for Consumer Research Annual Conference
@@ -515,9 +523,10 @@ series:
     society: Institute for Operations Research and the Management Sciences
     link: https://www.informs.org/Meetings-Conferences/INFORMS-Conference-Calendar
     confs:
+      # The INFORMS calendar entry for the 2027 Annual Meeting lists the dates and venues but no submission deadline.
       - year: 2027
         id: informs-2027
-        checked: 2026-12-03
+        checked: 2026-12-22
         link: https://www.informs.org/Meetings-Conferences/INFORMS-Conference-Calendar/2027-INFORMS-Annual-Meeting
         date: October 24-27, 2027
         place: Seattle Convention Center, Seattle, Washington, USA
@@ -604,9 +613,10 @@ series:
         date: December 13-16, 2026
         place: Lisbon Congress Centre, Lisbon, Portugal
         source: https://icis2026.aisconferences.org/about/first-time-attendee/
+      # The 2027 call for papers lists no deadlines yet: https://icis2027.aisconferences.org/submissions/call-for-papers/
       - year: 2027
         id: icis-2027
-        checked: 2026-12-03
+        checked: 2026-12-22
         link: https://aisnet.org/conferences/the-international-conference-on-information-systems/
         date: December 12-15, 2027
         place: Orlando, Florida, USA
@@ -627,14 +637,19 @@ series:
     society: Association for Information Systems
     link: https://aisnet.org/conferences/ecis/
     confs:
-      # Research papers closed on October 30, 2026: https://ecis2027.uni.lu/important-dates/
       - year: 2027
         id: ecis-2027
-        checked: 2026-12-03
+        checked: 2026-12-22
         link: https://ecis2027.uni.lu/
         date: May 24-26, 2027
         place: European Convention Center Luxembourg, Luxembourg, Luxembourg
-        source: https://ecis2027.uni.lu/
+        timezone: Europe/Luxembourg
+        timeline:
+          - deadline: '2026-10-30 23:59:00'
+            comment: Research papers
+          - abstract_deadline: '2027-02-17 23:59:00'
+            comment: TREO forum abstracts
+        source: https://ecis2027.uni.lu/important-dates/
       # AIS gives June 2028, days to be announced.
       - year: 2028
         id: ecis-2028
@@ -652,15 +667,19 @@ series:
     society: Association for Information Systems
     link: https://aisnet.org/conferences/pacis/
     confs:
-      # Papers are due March 1, 2027; no time zone is given:
-      # https://pacis2027.aisconferences.org/submissions/call-for-papers/
       - year: 2027
         id: pacis-2027
-        checked: 2026-12-03
+        checked: 2026-12-22
         link: https://pacis2027.aisconferences.org/
         date: July 5-9, 2027
         place: University of Auckland, Auckland, New Zealand
-        source: https://pacis2027.aisconferences.org/
+        timezone: unstated
+        timeline:
+          - deadline: '2027-03-01'
+            comment: Paper submissions
+          - abstract_deadline: '2027-05-07'
+            comment: TREO abstracts
+        source: https://pacis2027.aisconferences.org/submissions/call-for-papers/
       # AIS lists July 3-4 separately as the pre-conference events.
       - year: 2028
         id: pacis-2028
