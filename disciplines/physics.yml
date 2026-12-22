@@ -28,11 +28,15 @@ series:
         source: https://www.aps.org/about/news/2026/01/largest-conference-denver-online-march
       - year: 2027
         id: aps-summit-2027
-        checked: 2026-12-07
+        checked: 2026-12-22
         link: https://www.aps.org/events/2027/summit
         date: April 11-16, 2027
         place: Georgia World Congress Center, Atlanta, Georgia, USA
-        source: https://www.aps.org/events/2027/summit
+        timezone: unstated
+        timeline:
+          - abstract_deadline: '2026-10-29'
+            comment: Contributed oral and poster abstracts
+        source: https://summit.aps.org/attend/abstracts/
 
   - title: AAS Winter Meeting
     description: Winter Meeting of the American Astronomical Society
@@ -48,10 +52,11 @@ series:
         date: January 4-8, 2026
         place: Phoenix Convention Center, Phoenix, Arizona, USA
         source: https://aas.org/meetings/aas247
+      # 2026-12-22: a change proposed by GPT was not confirmed on its source, so it was not made: AAS lists October 5 for regular abstracts and October 26 for late abstracts. Although that page omits the timezone, NASA’s notice for this same meeting gives the extended regular deadline as 11:59 p.m
       # Regular abstracts closed on 5 October 2026 and late abstracts on 26 October 2026 (https://aas.org/meetings/aas249/abstracts).
       - year: 2027
         id: aas-winter-2027
-        checked: 2026-12-07
+        checked: 2026-12-22
         link: https://aas.org/meetings/aas249
         date: January 10-14, 2027
         place: Salt Palace Convention Center, Salt Lake City, Utah, USA
@@ -77,14 +82,14 @@ series:
         date: June 14-18, 2026
         place: Pasadena Convention Center, Pasadena, California, USA
         source: https://aas.org/meetings/aas248
-      # No 250th AAS abstract deadline found; the future meetings listing could not be opened: https://aas.org/meetings/future-aas-meetings
+      # No AAS 250 abstract deadline was found in the AAS meetings listing or the board update: https://aas.org/meetings and https://aas.org/board-trustees-meeting-highlights
       - year: 2027
         id: aas-summer-2027
-        checked: 2026-12-07
+        checked: 2026-12-22
         link: https://aas.org/meetings/future-aas-meetings
         date: June 21-25, 2027
         place: Online
-        source: https://aas.org/meetings/future-aas-meetings
+        source: https://aas.org/board-trustees-meeting-highlights
       - year: 2028
         id: aas-summer-2028
         link: https://aas.org/meetings/future-aas-meetings
@@ -106,14 +111,14 @@ series:
         date: June 1-5, 2026
         place: Rhode Island Convention Center, Providence, Rhode Island, USA
         source: https://meetings-archive.aps.org/damop/2026/
-      # No 2027 abstract deadline found on the APS meeting page: https://www.aps.org/events/2027/damop-2027
+      # The APS calendar lists DAMOP 2027, but the division submission schedule still covers 2026: https://engage.aps.org/damop/meetings/annual
       - year: 2027
         id: damop-2027
-        checked: 2026-12-07
+        checked: 2026-12-22
         link: https://www.aps.org/events/2027/damop-2027
         date: May 31-June 4, 2027
         place: Chicago, Illinois, USA
-        source: https://www.aps.org/about/partner/division-molecular-optical-2027
+        source: https://www.aps.org/events/
       - year: 2028
         id: damop-2028
         link: https://www.aps.org/about/partner/division-molecular-optical-2028
@@ -138,11 +143,11 @@ series:
       # The DPP abstract submission page still covers the 2026 meeting: https://engage.aps.org/dpp/meetings/annual-meeting/abstract-submission
       - year: 2027
         id: dpp-2027
-        checked: 2026-12-14
+        checked: 2026-12-22
         link: https://www.aps.org/events/2027/division-plasma-physics-meeting-2027
         date: November 15-19, 2027
         place: Louisville, Kentucky, USA
-        source: https://www.aps.org/events/2027/division-plasma-physics-meeting-2027
+        source: https://engage.aps.org/dpp/blogs/ericka-donielle-stansbury/2026/09/21/note-for-the-chair-dpp-2027-annual-meeting-move-to
 
   # Biennial (even years). ICHEP 2028: dates from the organisers' Indico page; the ICHEP 2026
   # closing talk had given tentative dates of 19-26 July 2028.
@@ -177,14 +182,17 @@ series:
     link: https://eps-hepp.web.cern.ch/
     confs:
       # The conference site lists a 2027-07-26 start, while Indico lists 2027-07-25. https://www.eps-hep2027.eu/registration.html and https://indico.cern.ch/event/1748914/overview
-      # Abstract submissions close on 2027-04-29. The conference site gives no deadline time zone and the Indico call could not be opened. https://www.eps-hep2027.eu/registration.html
       - year: 2027
         id: eps-hep-2027
-        checked: 2026-12-14
+        checked: 2026-12-22
         link: https://indico.cern.ch/event/1748914/
         date: July 26-30, 2027
         place: University of Bucharest, Bucharest, Romania
-        source: https://eps-hepp.web.cern.ch/
+        timezone: unstated
+        timeline:
+          - abstract_deadline: '2027-04-29'
+            comment: Conference abstracts
+        source: https://www.eps-hep2027.eu/registration.html
 
   # Annual; no permanent series homepage, so the series link is the latest edition.
   - title: Lattice
@@ -200,10 +208,10 @@ series:
         date: July 26-August 1, 2026
         place: University of Maryland, College Park, Maryland, USA
         source: https://indico.global/event/16565/
-      # The Indico page could not be opened to verify an abstract deadline: https://indico.global/event/16853/
+      # Neither the conference homepage nor its abstract dates table could be opened: https://indico.global/event/16853/page/6626-important-dates
       - year: 2027
         id: lattice-2027
-        checked: 2026-12-07
+        checked: 2026-12-22
         link: https://indico.global/event/16853/
         date: June 20-26, 2027
         place: European University Cyprus, Nicosia, Cyprus
@@ -217,14 +225,14 @@ series:
     tier: 2
     link: https://indico.cern.ch/event/1622375/
     confs:
-      # The Indico dates page could not be opened directly. Its search result lists abstract submission as closed on 2026-09-30: https://indico.cern.ch/event/1622375/page/41198-important-dates
+      # Neither official deadline page could be opened: https://indico.cern.ch/event/1622375/page/41198-important-dates and https://indico.cern.ch/event/1622375/page/41199-proceedings
       - year: 2027
         id: qm-2027
-        checked: 2026-12-07
+        checked: 2026-12-22
         link: https://indico.cern.ch/event/1622375/
         date: March 21-27, 2027
         place: Jeju International Convention Center, Jeju, South Korea
-        source: https://indico.cern.ch/event/1622375/
+        source: https://indico.cern.ch/event/1663338/contributions/6993165/attachments/3264515/5830018/Apr282026_CKC_KoALICE.pdf#page=19
 
   # Biennial (odd years).
   - title: ICRC
