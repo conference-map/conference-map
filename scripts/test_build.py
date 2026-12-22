@@ -91,6 +91,19 @@ DATES = {
 }
 
 
+# (edition's timezone, timeline) -> (at, until, tz) of each deadline
+TIMELINES = [
+    ("Asia/Tokyo", [{"deadline": "2027-01-25 23:59:59"}], [("2027-01-25T14:59:59Z", None, None)]),
+    # no zone given: counted from the end of the date at UTC+14, over at its end at UTC-12
+    ("unstated", [{"deadline": "2027-01-13"}], [("2027-01-13T09:59:59Z", "2027-01-14T11:59:59Z", None)]),
+    ("unstated", [{"abstract_deadline": "2027-02-01 17:00"}], [("2027-02-01T03:00:00Z", "2027-02-02T05:00:00Z", None)]),
+    ("submitter", [{"deadline": "2027-01-12 23:59:00"}], [("2027-01-12T09:59:00Z", None, None)]),
+    # an entry's own zone wins over the edition's
+    ("America/Los_Angeles", [{"deadline": "2027-03-17 23:59:00"}, {"deadline": "2027-03-31", "timezone": "unstated"}],
+     [("2027-03-18T06:59:00Z", None, None), ("2027-03-31T09:59:59Z", "2027-04-01T11:59:59Z", "unstated")]),
+]
+
+
 def main():
     fails = []
     geo = B.Geocoder({})
@@ -108,6 +121,10 @@ def main():
         off = dt.datetime(2026, 1, 15, 12, tzinfo=B.tz_of(name)).utcoffset()
         if off != dt.timedelta(minutes=want):
             fails.append(f"tz_of({name!r}) offset {off}, expected {want} min")
+    for zone, timeline, want in TIMELINES:
+        got = [(d["at"], d.get("until"), d.get("tz")) for d in B.parse_timeline(timeline, zone)]
+        if got != want:
+            fails.append(f"parse_timeline({timeline!r}, {zone!r}) = {got}, expected {want}")
     if B.WARNINGS:
         fails.append(f"known time zones raised warnings: {B.WARNINGS}")
     B.tz_of("Mars/Olympus")
@@ -138,7 +155,7 @@ def main():
             fails.append("copy_cs_license accepted a license that is not MIT")
         except SystemExit:
             pass
-    total = len(PLACES) + len(SPLITS) + len(OFFSETS_MIN) + 2 + len(LOCAL) + len(DATES) + 2
+    total = len(PLACES) + len(SPLITS) + len(OFFSETS_MIN) + len(TIMELINES) + 2 + len(LOCAL) + len(DATES) + 2
     for f in fails:
         print("FAIL", f)
     print(f"{total - len(fails)}/{total} checks passed")

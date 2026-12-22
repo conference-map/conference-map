@@ -452,13 +452,24 @@ def parse_local(raw: str):
 KIND_ZH = {"abstract_deadline": "摘要", "deadline": "全文", "rebuttal_deadline": "Rebuttal",
            "decision_deadline": "通知"}
 
+# Two values of `timezone` that name no zone. UNSTATED: the organiser gives none. The page shows the
+# date as published and counts down in the first zone on Earth to finish it (`at`), so nobody is told
+# they have more time than they do; the deadline counts as over once the date has ended everywhere
+# (`until`). SUBMITTER: the deadline is in each submitter's own local time, which app.js works out.
+UNSTATED, SUBMITTER = "unstated", "submitter"
+FIRST_ZONE, LAST_ZONE = dt.timezone(dt.timedelta(hours=14)), dt.timezone(dt.timedelta(hours=-12))
+
 
 def parse_timeline(timeline, tzname: str, where: str = ""):
-    tz = tz_of(tzname, where)
-    if not tzname and any(t.get(k) for t in timeline or [] for k in ("abstract_deadline", "deadline")):
-        warn(f"deadlines without a time zone{where}: read as UTC")
+    """One entry per deadline. An entry may carry a `timezone` of its own; else the edition's holds."""
     out = []
+    utc = lambda local, tz: local.replace(tzinfo=tz).astimezone(dt.timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
     for rnd, t in enumerate(timeline or [], 1):
+        name = str(t.get("timezone") or tzname or "")
+        zone_free = name in (UNSTATED, SUBMITTER)
+        tz = FIRST_ZONE if zone_free else tz_of(name, where)
+        if not name and any(t.get(k) for k in ("abstract_deadline", "deadline")):
+            warn(f"deadlines without a time zone{where}: read as UTC")
         for kind in ("abstract_deadline", "deadline", "rebuttal_deadline", "decision_deadline"):
             raw = t.get(kind)
             if raw is None:
@@ -473,9 +484,14 @@ def parse_timeline(timeline, tzname: str, where: str = ""):
                 if local is None:
                     warn(f"unreadable {kind} {raw!r}{where}")
                 if local:
-                    at = local.replace(tzinfo=tz).astimezone(dt.timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
-            out.append({"k": kind.replace("_deadline", "") if kind != "deadline" else "paper",
-                        "round": rnd, "at": at, "raw": raw, "note": t.get("comment") or ""})
+                    at = utc(local, tz)
+            d = {"k": kind.replace("_deadline", "") if kind != "deadline" else "paper",
+                 "round": rnd, "at": at, "raw": raw, "note": t.get("comment") or ""}
+            if t.get("timezone"):
+                d["tz"] = name
+            if at and name == UNSTATED:
+                d["until"] = utc(local, LAST_ZONE)
+            out.append(d)
     return out
 
 

@@ -13,9 +13,9 @@
 ## 收录范围
 
 - 计算机：数据来自 [ccfddl/ccf-deadlines](https://github.com/ccfddl/ccf-deadlines)，每天同步，可按 CCF、CORE、清华 TH-CPL 分级筛选。
-- 医学、生命科学、物理与天文、数学与统计、地球与环境、工程技术、经济管理、人文社科：各领域的主要学术会议，人工整理在 `disciplines/*.yml`，每一届都附官方来源。
+- 医学、生命科学、物理与天文、数学与统计、地球与环境、工程技术、经济管理、人文社科：各领域的主要学术会议，整理自会议官网，写在 `disciplines/*.yml`，每一届都附官方来源。
 
-截稿时间按浏览器所在时区显示，投稿前请以会议官网为准。
+截稿时间统一换算成你所在的时区，页面上会写明是哪个时区。官网没写时区的，日期照官网显示并注明，倒计时按全球最早的时区（UTC+14）计算，不会比官网晚。投稿前请以会议官网为准。
 
 ## 本地运行
 
@@ -85,6 +85,8 @@ GitHub Actions 每天 02:23 UTC 运行一次，push 到 main 时也会运行。�
 Conference Map shows where and when academic conferences take place, with submission deadlines in your local time. The interface is available in Chinese and English.
 
 - Computer science is synced daily from [ccfddl/ccf-deadlines](https://github.com/ccfddl/ccf-deadlines) and can be filtered by the CCF, CORE and Tsinghua TH-CPL rankings.
-- For medicine, the life sciences, physics and astronomy, mathematics and statistics, the earth and environmental sciences, engineering, economics and management, and the social sciences and humanities, the site lists the main meetings of each field, compiled by hand in `disciplines/*.yml`; every edition links to an official source.
+- For medicine, the life sciences, physics and astronomy, mathematics and statistics, the earth and environmental sciences, engineering, economics and management, and the social sciences and humanities, the site lists the main meetings of each field, compiled from their official websites in `disciplines/*.yml`; every edition links to its source.
+
+Where an organiser gives no time zone, the deadline keeps its published date, is marked as such, and is counted in the first time zone on Earth to reach it (UTC+14), so the countdown never runs later than the organiser's.
 
 The build commands are listed above under 本地运行. To report a mistake or a missing conference, open an issue or a pull request with a link to the official page (corrections to computer-science conferences go to ccfddl/ccf-deadlines). Code is MIT-licensed and the curated data is CC BY 4.0. The computer-science data keeps the MIT license of ccf-deadlines, reproduced in [`site/data/ccf-deadlines-LICENSE.txt`](site/data/ccf-deadlines-LICENSE.txt).

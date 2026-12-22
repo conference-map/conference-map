@@ -66,16 +66,23 @@ const allLevelsOn = () => selLevels().length === allLevels().length;
 const ckey = l => l.lat + ',' + l.lon;
 const mkey = c => c.start ? c.start.slice(0, 7) : '';
 const startOf = c => c.s ?? Date.parse(c.year + '-12-31');
+/* A deadline without a time zone (zone 'unstated') is counted down to x.t, the end of its date in the
+   first zone on Earth to finish it, and stays open until x.u, when the date is over everywhere. */
 function nextDL(c, t){
   let best = null;
-  for (const x of c.dl) if ((x.k === 'paper' || x.k === 'abstract') && x.t && x.t > t && (!best || x.t < best.t)) best = x;
+  for (const x of c.dl) if ((x.k === 'paper' || x.k === 'abstract') && x.t && (x.u || x.t) > t && (!best || x.t < best.t)) best = x;
   return best;
 }
+/* "2027-01-12 23:59:00" in the visitor's own time zone; a bare date means the end of that day. */
+const localTime = raw => { const [d, h] = raw.split(/[ T]+/); return Date.parse(`${d}T${h || '23:59:59'}`); };
 function prep(){
   for (const c of D.confs){
     c.s = c.start ? Date.parse(c.start + 'T00:00:00') : null;
     c.e = c.end ? Date.parse(c.end + 'T23:59:59') : c.s;
-    c.dl = c.dl.map(x => ({...x, t: x.at ? Date.parse(x.at) : null}));
+    c.dl = c.dl.map(x => {
+      const zone = x.tz || c.tz;
+      return {...x, zone, t: !x.at ? null : zone === 'submitter' ? localTime(x.raw) : Date.parse(x.at), u: x.until ? Date.parse(x.until) : 0};
+    });
     c.conts = c.locs.length ? [...new Set(c.locs.map(l => l.cont))] : ['XX'];
     // searchable in both languages, whichever one is on screen
     const sub = D.subs[c.sub], subText = sub && typeof sub === 'object' ? `${sub.zh} ${sub.en}` : sub;
@@ -109,7 +116,23 @@ function fmtRange(c){
   const y1 = c.start.slice(0, 4), y2 = end.slice(0, 4), cross = y1 !== y2;  // "Dec 28, 2027 – Jan 3, 2028"
   return tr('range', cross || y1 !== String(thisYear) ? y1 : '', m1, d1, cross ? y2 : '', m2, d2);
 }
-function fmtDL(t){ const d = new Date(t); return tr('dl', d.getMonth() + 1, d.getDate(), `${pad(d.getHours())}:${pad(d.getMinutes())}`); }
+/* In the visitor's time zone; as the organiser wrote it when no zone was given. */
+function fmtDL(x){
+  if (x.zone === 'unstated'){ const [d, h] = x.raw.split(/[ T]+/); return tr('dl', ...md(d), h ? h.slice(0, 5) : ''); }
+  const d = new Date(x.t);
+  return tr('dl', d.getMonth() + 1, d.getDate(), `${pad(d.getHours())}:${pad(d.getMinutes())}`);
+}
+/* "北京时间", "Pacific Time": the visitor's time zone by name, or its UTC offset where the browser has no name. */
+function zoneName(){
+  try{
+    const lang = zh() ? 'zh-CN' : 'en-US', id = Intl.DateTimeFormat().resolvedOptions().timeZone;
+    if (zh() && /^(Asia\/(Shanghai|Chongqing|Harbin|Urumqi)|PRC)$/.test(id)) return '北京时间';
+    const name = Intl.DateTimeFormat(lang, {timeZoneName: 'longGeneric'}).formatToParts(now0).find(p => p.type === 'timeZoneName')?.value;
+    if (name) return name;
+  }catch{}
+  const m = -now0.getTimezoneOffset(), a = Math.abs(m);
+  return `UTC${m < 0 ? '−' : '+'}${Math.floor(a / 60)}${a % 60 ? ':' + pad(a % 60) : ''}`;
+}
 function countdown(ms){
   if (ms <= 0) return tr('cd.over');
   const d = Math.floor(ms / DAY);
@@ -391,19 +414,25 @@ function item({c, n}, t){
   // a place the geocoder could not resolve is shown as written, not as "venue TBA"
   const where = c.locs.length ? c.locs.map(l => placeName(l.city, l.cc, l.country)).join(' / ')
     : c.online ? tr('online') : /^\s*(tbd|tba|tbc)?\s*$/i.test(c.place) ? tr('venue.tba') : c.place;
-  const ddl = st.sort === 'ddl' && n;
-  const big = ddl ? `<b data-at="${n.t}">${countdown(n.t - t)}</b>` : c.start ? `<b>${tr('md', ...md(c.start))}</b>` : `<b>${esc(tr('tbd'))}</b>`;
-  const small = n ? (ddl ? `<span>${esc(tr('kind.' + n.k))}${n.round > 1 ? esc(tr('round', n.round)) : ''}</span><span>${esc(fmtDL(n.t))}</span>`
-    : tr('due', n.k, Math.max(1, Math.floor((n.t - t) / DAY)))) : lines(status(c, t));
+  const ddl = st.sort === 'ddl' && n, last = n && n.t <= t;  // last: no zone given, and the date is not over everywhere yet
+  const big = ddl ? `<b data-at="${last ? n.u : n.t}"${last ? ' data-last' : ''}>${last ? esc(tr('cd.last')) : countdown(n.t - t)}</b>` : c.start ? `<b>${tr('md', ...md(c.start))}</b>` : `<b>${esc(tr('tbd'))}</b>`;
+  // several deadlines: rounds in ccf-deadlines, kinds of submission (posters, late-breaking) in our own
+  // data, named by the first phrase of the comment, without the page it cites
+  const kind = SLUG !== 'cs' && n && c.dl.length > 1 ? n.note.split(/ \((?=[^)]*\w\.\w+\/)|; |\. /)[0] : '';
+  const small = n ? (ddl ? `<span>${esc(tr('kind.' + n.k))}${n.round > 1 && !kind ? esc(tr('round', n.round)) : ''}</span><span>${esc(fmtDL(n))}</span>`
+    : last ? lines(tr('kind.' + n.k) + '\n' + tr('cd.last')) : tr('due', n.k, Math.max(1, Math.floor((n.t - t) / DAY)))) : lines(status(c, t));
   const cls = (ddl && n.t - t < 7 * DAY ? ' soon' : !n && st.sort === 'ddl' ? ' past' : '') + (c.id === st.focus ? ' on' : '');
-  const lv = lvlOf(c), tip = n ? tr('official', n.raw, c.tz) : '';
+  const lv = lvlOf(c), free = n && (n.zone === 'unstated' || n.zone === 'submitter');  // free: the organiser names no zone
+  const tip = !n ? '' : (free ? tr('official.' + n.zone, n.raw) : tr('official', n.raw, n.zone)) + (n.note ? `\n${n.note}` : '');
   // second line: the Chinese name in Chinese, the full official name in English
   const alt = c.title_zh ? (zh() ? c.title_zh : c.full) : '';
   return `<li class="item${cls}" data-id="${esc(c.id)}" tabindex="0"><div class="when" title="${esc(tip)}">${big}${small}</div>`
     + `<div class="what"><div class="nm"><a href="${safeUrl(c.link)}" target="_blank" rel="noopener" title="${esc(c.full)}">${esc(c.title)} ${c.year}</a>`
     + `<span class="rk" style="background:${esc(lvlColor(lv))}">${esc(lvlLabel(lv))}</span><span class="sub">${esc(subLabel(c.sub))}</span></div>`
     + (alt ? `<span class="alt">${esc(alt)}</span>` : '')
-    + `<p><em>${esc(where)}</em> · ${esc(fmtRange(c))}${c.hybrid ? ' · ' + esc(tr('hybrid')) : ''}</p></div></li>`;
+    + `<p><em>${esc(where)}</em> · ${esc(fmtRange(c))}${c.hybrid ? ' · ' + esc(tr('hybrid')) : ''}</p>`
+    + (kind ? `<p class="kind">${esc(kind)}</p>` : '')
+    + (free ? `<p class="tz">${esc(tr('zone.' + n.zone))}</p>` : '') + '</div></li>';
 }
 function renderList(){ keepFocus(drawList); }
 function drawList(){
@@ -426,6 +455,7 @@ function drawList(){
   $('#active').innerHTML = act.map(([k, l]) => `<button type="button" data-clear="${k}" aria-label="${esc(tr('clear', l))}">${esc(l)} ×</button>`).join('');
 }
 function drawFoot(){
+  $('#zone').textContent = tr('zone.shown', zoneName());
   $('#pfoot').innerHTML = tr(SLUG === 'cs' ? 'foot.cs' : 'foot.curated') + (zh() ? '' : ' ') + tr('foot.common')
     + (D ? ` <span>${tr('foot.gen', esc(D.generated.slice(0, 10)))}</span>` : '');
 }
@@ -489,7 +519,7 @@ $('#list').addEventListener('keydown', e => { if (e.key === 'Enter' && e.target.
 setInterval(() => {
   const t = Date.now(), els = [...document.querySelectorAll('[data-at]')];
   if (els.some(el => +el.dataset.at <= t)) render();  // a deadline just passed: move it out of the open list
-  else els.forEach(el => { el.innerHTML = countdown(+el.dataset.at - t); });
+  else els.forEach(el => { if (!('last' in el.dataset)) el.innerHTML = countdown(+el.dataset.at - t); });
 }, 30000);
 let loadErr = null;
 const showLoadErr = () => { const el = $('#loading'); if (el && loadErr){ el.removeAttribute('data-t'); el.textContent = tr('failed', loadErr === 'nomaplib' ? tr('nomaplib') : loadErr); } };

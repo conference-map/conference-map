@@ -44,7 +44,8 @@ An edition with deadlines (from `engineering.yml`):
         link: https://www.vlsisymposium.org/
         date: June 20-24, 2027
         place: Rihga Royal Hotel Kyoto, Kyoto, Japan
-        timezone: Asia/Tokyo         # IANA zone the deadlines are given in (required with a timeline)
+        timezone: Asia/Tokyo         # IANA zone the deadlines are given in (required with a timeline),
+                                     # or `unstated` / `submitter`, see the rules below
         timeline:                    # only deadlines that are officially announced
           - deadline: '2027-01-25 23:59:59'
             comment: Paper submission    # optional
@@ -58,7 +59,12 @@ Rules
   next ICM, in 2030, is listed with `date: TBD`).
 - Timeline keys: `abstract_deadline` for an abstract or proposal (shown as 摘要 / Abstract) and
   `deadline` for a full paper (shown as 全文 / Paper). Write times as `'YYYY-MM-DD HH:MM:SS'`
-  local to `timezone`; a date given with no time means `'23:59:59'`.
+  local to `timezone`. When no hour is given, write the date alone (`'YYYY-MM-DD'`): it means the
+  end of that day. `comment` says in a few English words what the deadline is for
+  (`Poster-only abstracts`); when an edition has several deadlines the page shows them. Remarks for
+  maintainers follow after `; ` and are not shown.
+- List the main kinds of submission only: abstracts, papers, posters, late-breaking. Leave out prizes,
+  affiliated societies and satellite meetings.
 - When two official pages give different closing times, or one can be read two ways ("12:00
   midnight" on a date: its start or its end), list the earlier one and say so in `comment`. When
   only the date is announced and the organiser closed at an earlier hour last time, list that hour
@@ -66,11 +72,16 @@ Rules
 - List abstract and paper deadlines. List a proposal deadline only when proposals are the main way
   to take part (APA, ISA); a call for symposium or workshop proposals alone would read as the
   abstract deadline on the page.
-- A deadline published without a time zone is left out until the organiser states one (say so in a
-  YAML comment), unless another official page of the same meeting gives the time zone of all its
-  deadlines (ESA: "all deadlines are 5:00 PM Eastern"). A deadline in each submitter's own local
-  time ("11:59 PM in your local time zone") is left out too, since the page shows one moment to
-  everyone.
+- When the organiser gives no time zone, write `timezone: unstated`, unless another official page of
+  the same meeting gives the time zone of all its deadlines (ESA: "all deadlines are 5:00 PM
+  Eastern"). The page then shows the date as published, says that no time zone is given, and counts
+  down to the end of that date at UTC+14, the first zone on Earth to finish it, so it never shows
+  more time than the organiser allows. A deadline in each submitter's own local time ("11:59 PM in
+  your local time zone") takes `timezone: submitter`.
+- `timezone` and `source` on the edition hold for all its deadlines. A deadline in another time zone,
+  or announced on another page, carries its own next to its `deadline` or `abstract_deadline`.
+- While an edition is still ahead, list its deadlines even when they have passed: the page then says
+  "closed" instead of "no deadline listed".
 - If the next city is not yet announced but the meeting will certainly happen, use `place: TBD`.
 - A meeting held in several cities at the same time lists them separated by `;`
   (`place: Munich, Germany; London, UK`).

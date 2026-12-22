@@ -11,7 +11,7 @@ batches of BATCH, each batch with its own GPT session and commit:
 
   1. GPT gets the batch with scripts/maintain_prompt.md. It may search the web and write inside the
      clone; its shell commands have no network, so it cannot push;
-  3. keeps GPT's edits only if they touch nothing but the flagged editions and series in
+  2. keeps GPT's edits only if they touch nothing but the flagged editions and series in
      disciplines/*.yml (and scripts/geo_overrides.yml), delete nothing, give every changed or new
      edition a `source`, and pass the tests and a strict build. Otherwise it throws the batch's edits
      away and goes on with the next batch;
@@ -31,11 +31,13 @@ Usage:
     python scripts/maintain.py --uninstall    # remove the LaunchAgent; the clone stays
     python scripts/maintain.py [--limit 24] [--no-push] [--model gpt-6.2-astra] [--effort high]
                                               # one run, in the clone (or --here)
+    python scripts/maintain.py --ids agu-2027,gsa-2027   # check these editions, whatever is due
 """
 from __future__ import annotations
 
 import argparse
 import datetime as dt
+import glob
 import html
 import json
 import os
@@ -296,19 +298,21 @@ def on_live_pages(verdict: dict) -> tuple[bool, str]:
     """Look for each quote of a confirmed change on the live page. Search engines can serve an old copy
     of a page (the first trial run met one), so a quote that the live page no longer carries fails."""
     squash = lambda t: re.sub(r"[\W_]+", "", t)  # letters and digits only: markup splits "2026, at" into "2026 , at"
-    notes = []
+    notes, looked_up = [], 0
     for q in verdict.get("quotes") or []:
         parts = [squash(plain(p)) for p in re.split(r"\.\.\.|\u2026", q["text"])]
-        parts = [p for p in parts if len(p) >= 20]
+        # a date will do ("15march2027", "1april"); a couple of words without a figure prove nothing
+        parts = [p for p in parts if len(p) >= 20 or (len(p) >= 5 and re.search(r"\d", p))]
         if not parts:
-            return False, f"the quote from {q['url']} is too short to check"
+            continue
+        looked_up += 1
         page, why = live_text(q["url"])
         if page is None:
             notes.append(f"script could not read {q['url']} ({why})")
         elif any(p not in squash(page) for p in parts):
             return False, f"the quoted text is not on the live page {q['url']}"
-    if not verdict.get("quotes"):
-        return False, "no quote was given"
+    if not looked_up:
+        return False, "no quote was given that could be looked up"
     return True, "; ".join(notes)
 
 
@@ -417,6 +421,26 @@ def check_batch(flags: list[dict], today: dt.date, args):
     log(f"已提交 {git('rev-parse', '--short', 'HEAD')}")
 
 
+def asked(ids: list[str]) -> list[dict]:
+    """The editions named by --ids as flags, whatever their `checked` date says. An id that two
+    disciplines share (aha-2027, ims-2027) is written with its file: social#aha-2027."""
+    out, found = [], set()
+    for path in sorted(glob.glob(os.path.join(ROOT, "disciplines", "*.yml"))):
+        slug = os.path.splitext(os.path.basename(path))[0]
+        for title, (_, confs) in parse(open(path, encoding="utf-8").read())[1].items():
+            for key, c in confs.items():
+                if hit := {key, f"{slug}#{key}"} & set(ids):
+                    found |= hit
+                    rel = os.path.relpath(path, ROOT)
+                    out.append({"kind": "call", "file": rel, "series": title, "year": c.get("year"), "id": key,
+                                "text": f"**{title} {c.get('year')}**（`{rel}`，`{key}`）：查这一届的全部截稿时间，"
+                                        "包括已经截止的；`source` 打不开的，换成现行的官方页面"})
+    missing = set(ids) - found
+    if missing:
+        sys.exit("no such edition: " + ", ".join(sorted(missing)))
+    return out
+
+
 def run(args):
     if os.path.realpath(ROOT) != os.path.realpath(CLONE) and not args.here:
         sys.exit(f"this runs in the maintenance clone ({CLONE}): launchctl kickstart gui/{os.getuid()}/{JOB}\n"
@@ -426,7 +450,7 @@ def run(args):
         fail(f"{ROOT} 有未提交的改动，这次不运行")
     git("pull", "-q", "--rebase", "origin", "main")
     today = dt.date.today()
-    flags = check_stale.scan(os.path.join(ROOT, "disciplines"), today)[0][:args.limit]
+    flags = asked(args.ids.split(",")) if args.ids else check_stale.scan(os.path.join(ROOT, "disciplines"), today)[0][:args.limit]
     if not flags:
         log("没有要核对的条目")
         return
@@ -496,6 +520,7 @@ def uninstall():
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--limit", type=int, default=24, help=f"most flags checked in one run, {BATCH} per GPT session")
+    ap.add_argument("--ids", help="check these editions (comma-separated ids) instead of the ones that are due")
     ap.add_argument("--model", default="gpt-6.2-astra")
     ap.add_argument("--effort", default="high")
     ap.add_argument("--timeout", type=int, default=2700, help="seconds GPT may take")
