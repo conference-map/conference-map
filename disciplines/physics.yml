@@ -243,13 +243,16 @@ series:
     society: IUPAP Commission C4 (Astroparticle Physics)
     link: https://www.icrc2027.ar/
     confs:
-      # The indexed official page lists 2027-02-08 for abstracts without a time zone; the page could not be opened: https://www.icrc2027.ar/
       - year: 2027
         id: icrc-2027
-        checked: 2026-12-07
+        checked: 2026-12-22
         link: https://www.icrc2027.ar/
         date: July 20-29, 2027
         place: Universidad Católica Argentina, Buenos Aires, Argentina
+        timezone: unstated
+        timeline:
+          - abstract_deadline: '2027-02-08'
+            comment: Abstract submission
         source: https://www.icrc2027.ar/
 
   - title: CLEO
@@ -266,11 +269,15 @@ series:
         date: May 17-21, 2026
         place: Charlotte Convention Center, Charlotte, North Carolina, USA
         source: https://www.optica.org/events/global_calendar/events/2026/charlotte_convention_center/
-      # Regular submissions are closed. No postdeadline paper submission date was found: https://cleoconference.org/2027-call-for-papers/
+      # The call lists submissions as closed without confirming an extended deadline or a postdeadline paper date: https://cleoconference.org/2027-call-for-papers/
       - year: 2027
         id: cleo-2027
-        checked: 2026-12-07
+        checked: 2026-12-22
         link: https://www.cleoconference.org/
         date: May 2-7, 2027
         place: Long Beach Convention & Entertainment Center, Long Beach, California, USA
-        source: https://www.optica.org/events/global_calendar/events/2027/conference_on_lasers_and_electro-optics_(1)
+        timezone: America/Los_Angeles
+        timeline:
+          - deadline: '2026-11-23 23:59:00'
+            comment: Contributed papers (original deadline)
+        source: https://cleoconference.org/positioning-your-research-for-cleo-2027/
