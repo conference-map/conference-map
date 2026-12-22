@@ -31,11 +31,11 @@ series:
       # AGU27 abstracts close in August 2027; no day is listed: https://www.agu.org/meetings/all-meetings/agu27
       - year: 2027
         id: agu-2027
-        checked: 2026-12-14
+        checked: 2026-12-22
         link: https://www.agu.org/agu27
         date: December 13-17, 2027
         place: Washington, D.C., USA
-        source: https://www.agu.org/agu27
+        source: https://www.agu.org/meetings/all-meetings/agu27
       - year: 2028
         id: agu-2028
         link: https://www.agu.org/agu28
@@ -162,14 +162,19 @@ series:
         date: October 11-14, 2026
         place: Colorado Convention Center, Denver, Colorado, USA
         source: https://www.geosociety.org/news/media-invitation-gsa-connects-2026-cover-the-conversations-shaping-the-future-of-earth-science
-      # No time zone is stated for early abstract decisions (18 May 2027) or the regular abstract deadline (5 August 2027) at https://connects.geosociety.org/
       - year: 2027
         id: gsa-2027
-        checked: 2026-12-14
+        checked: 2026-12-22
         link: https://connects.geosociety.org/future-meetings
         date: October 17-20, 2027
         place: Montréal, Quebec, Canada
-        source: https://connects.geosociety.org/future-meetings
+        timezone: unstated
+        timeline:
+          - abstract_deadline: '2027-05-18'
+            comment: Early decision abstracts
+          - abstract_deadline: '2027-08-05'
+            comment: Regular abstracts
+        source: https://connects.geosociety.org/
       - year: 2028
         id: gsa-2028
         link: https://connects.geosociety.org/future-meetings
@@ -192,14 +197,17 @@ series:
         date: July 12-17, 2026
         place: Palais des congrès de Montréal, Montreal, Quebec, Canada
         source: https://geochemsoc.org/events/goldschmidt-conference
-      # EAG lists the abstract deadline as 2027-02-25 without a time zone: https://www.eag.org/events/conferences/
       - year: 2027
         id: goldschmidt-2027
-        checked: 2026-12-07
+        checked: 2026-12-22
         link: https://conf.goldschmidt.info/goldschmidt/2027/meetingapp.cgi
         date: July 11-16, 2027
         place: Palais des Congrès de Paris, Paris, France
-        source: https://geochemsoc.org/events/goldschmidt-conference
+        timezone: unstated
+        timeline:
+          - abstract_deadline: '2027-02-25'
+            comment: Abstract submission
+        source: https://www.eag.org/events/conferences/
       - year: 2028
         id: goldschmidt-2028
         link: https://geochemsoc.org/news/announcing-goldschmidt-2028
@@ -238,14 +246,20 @@ series:
         date: January 25-29, 2026
         place: Houston, Texas, USA
         source: https://annual.ametsoc.org/2026/
-      # The general abstract deadline was 11 August 2026 (https://annual.ametsoc.org/2027/about/important-dates-overall-timeline/).
       - year: 2027
         id: ams-2027
-        checked: 2026-12-07
+        checked: 2026-12-22
         link: https://annual.ametsoc.org/2027/
         date: January 10-14, 2027
         place: Denver, Colorado, USA
-        source: https://annual.ametsoc.org/2027/
+        timezone: America/New_York
+        timeline:
+          - abstract_deadline: '2026-08-11 23:59:00'
+            comment: General abstracts
+          - abstract_deadline: '2026-09-03 17:00:00'
+            comment: Student conference poster abstracts
+            source: https://annual.ametsoc.org/2027/program-events/conferences-and-symposia/26th-annual-student-conference/
+        source: https://annual.ametsoc.org/2027/program-events/conferences-and-symposia/26th-conference-on-artificial-intelligence-for-environmental-science/
       - year: 2028
         id: ams-2028
         link: https://www.ametsoc.org/ams/meetings-events/upcoming-meetings/annual-meeting/
@@ -268,14 +282,17 @@ series:
         date: September 6-11, 2026
         place: Jaarbeurs, Utrecht, Netherlands
         source: https://www.ems2026.eu/about/updates/call-for-abstracts.html
-      # Abstracts are due 2027-03-24. The timeline gives no time zone for this deadline. https://www.ems2027.eu/about/timeline.html
       - year: 2027
         id: ems-2027
-        checked: 2026-12-14
+        checked: 2026-12-22
         link: https://www.ems2027.eu/
         date: September 5-10, 2027
         place: Auditorium Maximum, Jagiellonian University, Kraków, Poland
-        source: https://www.ems2027.eu/
+        timezone: unstated
+        timeline:
+          - abstract_deadline: '2027-03-24'
+            comment: Abstracts, including support applications
+        source: https://www.ems2027.eu/about/timeline.html
       - year: 2028
         id: ems-2028
         link: https://www.emetsoc.org/events/ems-annual-meetings/
@@ -343,14 +360,20 @@ series:
         date: May 17-21, 2026
         place: MECC Maastricht, Maastricht, Netherlands
         source: https://www.setac.org/discover-events/global-meetings/setac-europe-36th-annual-meeting.html
-      # Poster-only abstracts close on 2027-01-15. The call gives no time zone and the submission portal could not be opened: https://www.setac.org/discover-events/global-meetings/setac-europe-37th-annual-meeting/programme/abstract-submission.html
+      # Late-breaking abstracts open on 15 January; the Important Dates page lists no closing date.
       - year: 2027
         id: setac-europe-2027
-        checked: 2026-12-07
+        checked: 2026-12-22
         link: https://www.setac.org/discover-events/global-meetings/setac-europe-37th-annual-meeting.html
         date: April 25-29, 2027
         place: Palexpo, Geneva, Switzerland
-        source: https://www.setac.org/discover-events/global-meetings/setac-europe-37th-annual-meeting.html
+        timezone: unstated
+        timeline:
+          - abstract_deadline: '2026-11-10'
+            comment: Regular abstracts
+          - abstract_deadline: '2027-01-15'
+            comment: Poster-only abstracts
+        source: https://www.setac.org/discover-events/global-meetings/setac-europe-37th-annual-meeting/general-info.html
 
   - title: SETAC North America Annual Meeting
     description: Society of Environmental Toxicology and Chemistry North America Annual Meeting
@@ -456,11 +479,15 @@ series:
         source: https://www.aag.org/events/aag2026/
       - year: 2027
         id: aag-2027
-        checked: 2026-12-07
+        checked: 2026-12-22
         link: https://www.aag.org/events/aag2027/
         date: February 8-12, 2027
         place: New York Hilton Midtown, New York, USA
-        source: https://www.aag.org/events/aag2027/
+        timezone: unstated
+        timeline:
+          - abstract_deadline: '2026-10-22'
+            comment: Paper and poster abstracts (Extended from 2026-10-15)
+        source: https://aag.secure-platform.com/aag2027/
       - year: 2028
         id: aag-2028
         link: https://www.aag.org/all-events/
