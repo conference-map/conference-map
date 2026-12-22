@@ -86,7 +86,7 @@ series:
       # The 2027 meeting page lists dates and venue but no abstract deadline: https://www.ascb.org/cellbio2027/
       - year: 2027
         id: cellbio-2027
-        checked: 2026-12-14
+        checked: 2026-12-22
         link: https://www.ascb.org/meetings-events/future-ascb-meetings/
         date: December 11-14, 2027
         place: Philadelphia, Pennsylvania, USA
@@ -113,14 +113,22 @@ series:
         date: March 7-10, 2026
         place: Gaylord National Harbor Resort and Convention Center, National Harbor, Maryland, USA
         source: https://www.asbmb.org/annual-meeting/2026
-      # 2026-12-07: a change proposed by GPT was not confirmed on its source, so it was not made: the quote from https://www.asbmb.org/annual-meeting/travel-awards/undergraduate-faculty/ is too short to check. The checker had said: ASBMB’s Undergraduate Faculty Travel Award page identifies the 202
       - year: 2027
         id: asbmb-2027
-        checked: 2026-12-07
+        checked: 2026-12-22
         link: https://www.asbmb.org/annual-meeting
         date: April 3-6, 2027
         place: John B. Hynes Veterans Memorial Convention Center, Boston, Massachusetts, USA
-        source: https://www.asbmb.org/annual-meeting/general-information/future-meetings
+        timezone: unstated
+        timeline:
+          - abstract_deadline: '2026-10-30'
+            comment: Early-decision abstracts
+          - abstract_deadline: '2026-12-08 23:59:00'
+            timezone: America/New_York
+            comment: Regular abstracts (https://www.asbmb.org/annual-meeting/travel-awards/undergraduate-faculty/)
+          - abstract_deadline: '2027-01-27'
+            comment: Late-breaking abstracts
+        source: https://www.asbmb.org/getmedia/75e7e3f4-fc1e-4cf1-b56a-2699c58117ad/ASBMBToday-2026-Fall.pdf#page=44
 
   - title: FEBS Congress
     description: Congress of the Federation of European Biochemical Societies
@@ -162,14 +170,17 @@ series:
     society: International Union of Biochemistry and Molecular Biology
     link: https://iubmb.org/
     confs:
-      # The abstract deadline is 12 February 2027; no time zone is stated at https://www.iubmbcongress2027.co.za/abstracts/
       - year: 2027
         id: iubmb-2027
-        checked: 2026-12-14
+        checked: 2026-12-22
         link: https://www.iubmbcongress2027.co.za/
         date: September 19-23, 2027
         place: Cape Town International Convention Centre, Cape Town, South Africa
-        source: https://www.iubmbcongress2027.co.za/
+        timezone: unstated
+        timeline:
+          - abstract_deadline: '2027-02-12'
+            comment: Congress abstracts
+        source: https://www.iubmbcongress2027.co.za/abstracts/
 
   # ---------------------------------------------------------------- GEN
   - title: ASHG Annual Meeting
@@ -186,10 +197,10 @@ series:
         date: October 20-24, 2026
         place: Palais des Congrès de Montréal, Montreal, Quebec, Canada
         source: https://www.ashg.org/publications-news/press-releases/ashg-2026-press-registration-announcement/
-      # The exhibitor rules list 18 May 2027 as tentative for scientific abstracts and give no time zone: https://www.ashg.org/wp-content/uploads/2026/06/2027ASHG-Exhibitor-Rules-Regs.pdf#page=41
+      # Scientific abstract submissions are still marked "May 18 (TBD)" at https://www.ashg.org/wp-content/uploads/2026/10/2027ASHG-Exhibit-Hours-Deadlines.pdf#page=2
       - year: 2027
         id: ashg-2027
-        checked: 2026-12-14
+        checked: 2026-12-22
         link: https://ashgmeeting.ashg.org/
         date: October 26-30, 2027
         place: Nashville, Tennessee, USA
@@ -252,18 +263,21 @@ series:
       # Venue from the IMMUNOLOGY2027 FAQ (immunology2027.aai.org/faq).
       - year: 2027
         id: aai-2027
+        checked: 2026-12-22
         link: https://immunology2027.aai.org/
         date: April 30-May 4, 2027
         place: Los Angeles Convention Center, Los Angeles, California, USA
         timezone: America/New_York
         timeline:
           - abstract_deadline: '2026-11-17 23:59:00'
-            comment: Regular abstracts (immunology2027.aai.org/abstracts/abstract-submission-guidelines)
+            comment: Regular abstracts
           - abstract_deadline: '2027-01-27 23:59:00'
             comment: Late-breaking abstracts
-        source: https://www.aai.org/Meetings/Future-AAI-Annual-Meetings
+        source: https://immunology2027.aai.org/abstracts/abstract-submission-guidelines/
+      # The 2028 listing gives meeting dates and location only at https://www.aai.org/Meetings/Future-AAI-Annual-Meetings
       - year: 2028
         id: aai-2028
+        checked: 2026-12-22
         link: https://www.aai.org/Meetings/Future-AAI-Annual-Meetings
         date: April 30-May 4, 2028
         place: San Antonio, Texas, USA
@@ -295,14 +309,17 @@ series:
     society: European Federation of Immunological Societies
     link: https://www.efis.org/events/eci
     confs:
-      # The abstract deadline is 15 March 2027; no time zone is stated at https://eci2027.org/call-for-abstracts/
       - year: 2027
         id: eci-2027
-        checked: 2026-12-14
+        checked: 2026-12-22
         link: https://eci2027.org/
         date: September 5-8, 2027
         place: Fortezza da Basso, Florence, Italy
-        source: https://www.efis.org/events/eci
+        timezone: unstated
+        timeline:
+          - abstract_deadline: '2027-03-15'
+            comment: Oral and poster abstracts
+        source: https://eci2027.org/wp-content/uploads/2026/12/ABSTRACT-SUBMISSION-GUIDELINES-ECI-2027_-OK-3-12.pdf#page=1
 
   # ---------------------------------------------------------------- MICRO
   - title: ASM Microbe
@@ -368,14 +385,21 @@ series:
         date: July 18-22, 2026
         place: Ottawa, Ontario, Canada
         source: https://aspb.org/wp-content/uploads/2026/03/ASPB-26_ASPBNews-Q2_v3_Web.pdf
-      # Independent abstract proposals close on 2027-01-08. The call gives no time zone and the linked submission portal could not be opened. https://plantbiology.aspb.org/submit-a-proposal-or-abstract/
       - year: 2027
         id: plant-biology-2027
-        checked: 2026-12-14
+        checked: 2026-12-22
         link: https://plantbiology.aspb.org/
         date: July 31-August 3, 2027
         place: Albuquerque Convention Center, Albuquerque, New Mexico, USA
-        source: https://plantbiology.aspb.org/hotel-and-travel/
+        timezone: unstated
+        timeline:
+          - abstract_deadline: '2027-01-08'
+            comment: Oral presentation consideration
+          - abstract_deadline: '2027-06-30'
+            comment: In-person poster abstracts
+          - abstract_deadline: '2027-07-20'
+            comment: Virtual poster abstracts
+        source: https://plantbiology.aspb.org/submit-a-proposal-or-abstract/
 
   # Every six years (the last was Madrid, 2024).
   - title: IBC
