@@ -62,9 +62,10 @@ series:
         date: January 4-7, 2026
         place: Washington, DC, USA
         source: https://jointmathematicsmeetings.org/meetings/national/jmm2026/jmm2026-home
+      # 2026-12-22: a change proposed by GPT was not confirmed on its source, so it was not made: The three dates match, and AMS explicitly gives 11:59 p.m. Eastern for general submissions. The August 15 AWM poster application has an incorrect timezone value. AMS directs applicants to MathPrograms
       - year: 2027
         id: jmm-2027
-        checked: 2026-12-07
+        checked: 2026-12-22
         link: https://jointmathematicsmeetings.org/meetings/national/jmm2027/jmm2027-home
         date: January 12-15, 2027
         place: Chicago, Illinois, USA
@@ -166,13 +167,18 @@ series:
     society: Mathematical Optimization Society
     link: https://www.mathopt.org/
     confs:
-      # Contributed talk abstracts are due 2027-01-15 and invited talks are due 2027-03-01. No deadline time zone was found. https://ismp2027.mathopt.nl/
       - year: 2027
         id: ismp-2027
-        checked: 2026-12-14
+        checked: 2026-12-22
         link: https://ismp2027.mathopt.nl/
         date: July 25-30, 2027
         place: Amsterdam, Netherlands
+        timezone: unstated
+        timeline:
+          - abstract_deadline: '2027-01-15'
+            comment: Contributed talk abstracts
+          - abstract_deadline: '2027-03-01'
+            comment: Invited talk abstracts
         source: https://ismp2027.mathopt.nl/
 
   # SIAM names 2029 as the next conference year. No dates or location were found: https://www.siam.org/programs-initiatives/prizes-awards/activity-group-prizes/siam-activity-group-on-optimization-best-paper-prize/
@@ -257,14 +263,19 @@ series:
     society: International Statistical Institute
     link: https://isi-web.org/congresses
     confs:
-      # Contributed paper and poster abstracts closed on 2026-10-08: https://www.isi-next.org/conferences/isi-wsc2027/contributed-paper-sessions/
       - year: 2027
         id: isi-wsc-2027
-        checked: 2026-12-07
+        checked: 2026-12-22
         link: https://www.isi-next.org/conferences/isi-wsc2027/
         date: July 11-15, 2027
         place: Mulungushi International Conference Centre, Lusaka, Zambia
-        source: https://www.isi-next.org/conferences/isi-wsc2027/
+        timezone: unstated
+        timeline:
+          - abstract_deadline: '2026-10-08'
+            comment: Contributed paper and poster abstracts
+          - abstract_deadline: '2026-10-27'
+            comment: Abstracts for accepted invited paper sessions
+        source: https://www.isi-next.org/conferences/isi-wsc2027/key-dates/
 
   - title: ISBA World Meeting
     description: World Meeting of the International Society for Bayesian Analysis
