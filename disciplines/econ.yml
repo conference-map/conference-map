@@ -23,11 +23,27 @@ series:
     confs:
       - year: 2027
         id: assa-2027
-        checked: 2026-12-03
+        checked: 2026-12-22
         link: https://www.aeaweb.org/conference/2027-general-information
         date: January 3-5, 2027
         place: Marriott Marquis, Washington, DC, USA
-        source: https://www.aeaweb.org/conference/2027-general-information
+        timezone: unstated
+        timeline:
+          - abstract_deadline: '2026-03-15'
+            comment: AEA-CEE economic education research abstracts
+          - abstract_deadline: '2026-04-01'
+            comment: AEA and AEAStat individual paper abstracts
+          - abstract_deadline: '2026-04-01'
+            comment: AEA-CEE active learning poster proposals
+          - abstract_deadline: '2026-04-15'
+            comment: AEA and AEAStat complete paper sessions
+          - abstract_deadline: '2026-04-15'
+            comment: CSQIEP individual paper abstracts
+            source: https://www.aeaweb.org/conference/submissions/csqiep-portal
+          - abstract_deadline: '2026-05-01'
+            comment: CSWEP paper abstracts and sessions (extended from 2026-04-01)
+            source: https://www.aeaweb.org/conference/submissions/cswep-portal
+        source: https://www.aeaweb.org/news/member-announcements/2026-feb-17
       - year: 2028
         id: assa-2028
         checked: 2026-12-03
@@ -64,13 +80,17 @@ series:
     society: The Econometric Society
     link: https://www.econometricsociety.org/
     confs:
-      # Submissions close on February 1, 2027; no time zone is given: https://econ.jhu.edu/events/nasmes-2027/
+      # The Econometric Society meeting page was inaccessible; the host lists the closing date.
       - year: 2027
         id: nasm-2027
-        checked: 2026-12-03
+        checked: 2026-12-22
         link: https://econ.jhu.edu/events/nasmes-2027/
         date: June 10-13, 2027
         place: Johns Hopkins University, Baltimore, Maryland, USA
+        timezone: unstated
+        timeline:
+          - deadline: '2027-02-01'
+            comment: Paper submissions
         source: https://econ.jhu.edu/events/nasmes-2027/
 
   - title: RES Annual Conference
@@ -103,10 +123,14 @@ series:
     confs:
       - year: 2027
         id: sed-2027
-        checked: 2026-12-03
+        checked: 2026-12-22
         link: https://www.clsbe.lisboa.ucp.pt/news/sed-2027
         date: July 1-3, 2027
         place: Lisbon, Portugal
+        timezone: unstated
+        timeline:
+          - deadline: '2027-02-15'
+            comment: Paper submissions
         source: https://economicdynamics.org/
 
   # ---------------------------------------------------------------- FIN
@@ -118,9 +142,10 @@ series:
     society: American Finance Association
     link: https://afajof.org/annual-meeting/
     confs:
+      # 2026-12-22: a change proposed by GPT was not confirmed on its source, so it was not made: The AFA gives conflicting regular-paper deadlines for the same meeting. Its annual meeting page gives March 15, 2026 Eastern Time, while its submission notice gives March 16 at 3:00 PM Eastern. The da
       - year: 2027
         id: afa-2027
-        checked: 2026-12-03
+        checked: 2026-12-22
         link: https://afajof.org/annual-meeting/
         date: January 3-5, 2027
         place: Westin Washington, DC Downtown, Washington, DC, USA
@@ -182,13 +207,16 @@ series:
               page adds "Midnight is 12pm or 24:00", so the earlier, noon, is listed
               (https://efa2027.efa-finance.org/submission/)
         source: https://efa2027.efa-finance.org/aarhus/venue/
-      # The page gives August 2028 and a February 1, 2028 submission deadline with no time zone.
       - year: 2028
         id: efa-2028
-        checked: 2026-12-03
+        checked: 2026-12-22
         link: https://www.efa-finance.org/efa-annual-meeting/
         date: TBD
         place: Frankfurt, Germany
+        timezone: unstated
+        timeline:
+          - deadline: '2028-02-01'
+            comment: Paper submissions
         source: https://www.efa-finance.org/efa-annual-meeting/
 
   - title: SFS Cavalcade North America
@@ -227,13 +255,25 @@ series:
     society: American Accounting Association
     link: https://aaahq.org/Meetings/Annual-Meeting
     confs:
-      # Research papers are due January 13, 2027; no time zone is given on the submissions page.
       - year: 2027
         id: aaa-2027
-        checked: 2026-12-03
+        checked: 2026-12-22
         link: https://aaahq.org/Meetings/2027/AAA-Global-Connect
         date: August 2-4, 2027
         place: Gaylord Palms Resort & Convention Center, Kissimmee, Florida, USA
+        timezone: unstated
+        timeline:
+          - deadline: '2027-01-13'
+            comment: Research papers
+          - deadline: '2027-02-08'
+            comment: The Accounting Review early-stage papers
+          - abstract_deadline: '2027-03-10'
+            comment: Effective Learning Strategies poster proposals
+          - abstract_deadline: '2027-03-10'
+            comment: Emerging and innovative research abstracts
+          - abstract_deadline: '2027-03-10 23:59:00'
+            comment: FASTCA faculty-student project submissions
+            timezone: America/New_York
         source: https://aaahq.org/Meetings/2027/AAA-Global-Connect/Submissions
       - year: 2028
         id: aaa-2028
@@ -308,13 +348,16 @@ series:
     society: Strategic Management Society
     link: https://www.strategicmanagement.net/conferences-events/sms-conferences/
     confs:
-      # Proposals are due February 24, 2027; no time zone is given.
       - year: 2027
         id: sms-2027
-        checked: 2026-12-03
+        checked: 2026-12-22
         link: https://www.strategicmanagement.net/conferences-events/annual-conference-2027/
         date: October 16-19, 2027
         place: Sheraton Vancouver Wall Center, Vancouver, British Columbia, Canada
+        timezone: unstated
+        timeline:
+          - abstract_deadline: '2027-02-24'
+            comment: Conference proposals
         source: https://www.strategicmanagement.net/conferences-events/annual-conference-2027/
 
   - title: AIB Annual Meeting
@@ -325,15 +368,17 @@ series:
     society: Academy of International Business
     link: https://www.aib.world/events/future-annual-meetings/
     confs:
-      # Papers are due January 12, 2027 at 11:59 PM in each submitter's own time zone, which the site
-      # cannot show: https://www.aib.world/2027-annual-meeting/contribute/submission-guide/
       - year: 2027
         id: aib-2027
-        checked: 2026-12-03
+        checked: 2026-12-22
         link: https://www.aib.world/2027-annual-meeting/
         date: June 26-30, 2027
         place: Sunway City, Kuala Lumpur, Malaysia
-        source: https://www.aib.world/event/annual-meeting-aib-2027-kuala-lumpur/
+        timezone: submitter
+        timeline:
+          - deadline: '2027-01-12 23:59:00'
+            comment: Competitive and interactive papers
+        source: https://www.aib.world/2027-annual-meeting/contribute/submission-guide/
 
   - title: EGOS Colloquium
     description: European Group for Organizational Studies Colloquium
