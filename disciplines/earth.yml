@@ -35,7 +35,7 @@ series:
         link: https://www.agu.org/agu27
         date: December 13-17, 2027
         place: Washington, D.C., USA
-        source: https://www.agu.org/meetings/all-meetings/agu27
+        source: https://www.agu.org/agu27
       - year: 2028
         id: agu-2028
         link: https://www.agu.org/agu28
@@ -172,9 +172,11 @@ series:
         timeline:
           - abstract_deadline: '2027-05-18'
             comment: Early decision abstracts
+            source: https://connects.geosociety.org/
           - abstract_deadline: '2027-08-05'
             comment: Regular abstracts
-        source: https://connects.geosociety.org/
+            source: https://connects.geosociety.org/
+        source: https://connects.geosociety.org/future-meetings
       - year: 2028
         id: gsa-2028
         link: https://connects.geosociety.org/future-meetings
@@ -207,7 +209,8 @@ series:
         timeline:
           - abstract_deadline: '2027-02-25'
             comment: Abstract submission
-        source: https://www.eag.org/events/conferences/
+            source: https://www.eag.org/events/conferences/
+        source: https://geochemsoc.org/events/goldschmidt-conference
       - year: 2028
         id: goldschmidt-2028
         link: https://geochemsoc.org/news/announcing-goldschmidt-2028
@@ -256,10 +259,11 @@ series:
         timeline:
           - abstract_deadline: '2026-08-11 23:59:00'
             comment: General abstracts
+            source: https://annual.ametsoc.org/2027/program-events/conferences-and-symposia/26th-conference-on-artificial-intelligence-for-environmental-science/
           - abstract_deadline: '2026-09-03 17:00:00'
             comment: Student conference poster abstracts
             source: https://annual.ametsoc.org/2027/program-events/conferences-and-symposia/26th-annual-student-conference/
-        source: https://annual.ametsoc.org/2027/program-events/conferences-and-symposia/26th-conference-on-artificial-intelligence-for-environmental-science/
+        source: https://annual.ametsoc.org/2027/
       - year: 2028
         id: ams-2028
         link: https://www.ametsoc.org/ams/meetings-events/upcoming-meetings/annual-meeting/
@@ -292,7 +296,8 @@ series:
         timeline:
           - abstract_deadline: '2027-03-24'
             comment: Abstracts, including support applications
-        source: https://www.ems2027.eu/about/timeline.html
+            source: https://www.ems2027.eu/about/timeline.html
+        source: https://www.ems2027.eu/
       - year: 2028
         id: ems-2028
         link: https://www.emetsoc.org/events/ems-annual-meetings/
@@ -371,9 +376,11 @@ series:
         timeline:
           - abstract_deadline: '2026-11-10'
             comment: Regular abstracts
+            source: https://www.setac.org/discover-events/global-meetings/setac-europe-37th-annual-meeting/general-info.html
           - abstract_deadline: '2027-01-15'
             comment: Poster-only abstracts
-        source: https://www.setac.org/discover-events/global-meetings/setac-europe-37th-annual-meeting/general-info.html
+            source: https://www.setac.org/discover-events/global-meetings/setac-europe-37th-annual-meeting/general-info.html
+        source: https://www.setac.org/discover-events/global-meetings/setac-europe-37th-annual-meeting.html
 
   - title: SETAC North America Annual Meeting
     description: Society of Environmental Toxicology and Chemistry North America Annual Meeting
@@ -487,7 +494,8 @@ series:
         timeline:
           - abstract_deadline: '2026-10-22'
             comment: Paper and poster abstracts (Extended from 2026-10-15)
-        source: https://aag.secure-platform.com/aag2027/
+            source: https://aag.secure-platform.com/aag2027/
+        source: https://www.aag.org/events/aag2027/
       - year: 2028
         id: aag-2028
         link: https://www.aag.org/all-events/

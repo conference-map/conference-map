@@ -29,21 +29,13 @@ series:
         place: Marriott Marquis, Washington, DC, USA
         timezone: unstated
         timeline:
-          - abstract_deadline: '2026-03-15'
-            comment: AEA-CEE economic education research abstracts
           - abstract_deadline: '2026-04-01'
-            comment: AEA and AEAStat individual paper abstracts
-          - abstract_deadline: '2026-04-01'
-            comment: AEA-CEE active learning poster proposals
+            comment: AEA individual papers
+            source: https://www.aeaweb.org/news/member-announcements/2026-feb-17
           - abstract_deadline: '2026-04-15'
-            comment: AEA and AEAStat complete paper sessions
-          - abstract_deadline: '2026-04-15'
-            comment: CSQIEP individual paper abstracts
-            source: https://www.aeaweb.org/conference/submissions/csqiep-portal
-          - abstract_deadline: '2026-05-01'
-            comment: CSWEP paper abstracts and sessions (extended from 2026-04-01)
-            source: https://www.aeaweb.org/conference/submissions/cswep-portal
-        source: https://www.aeaweb.org/news/member-announcements/2026-feb-17
+            comment: AEA complete sessions
+            source: https://www.aeaweb.org/news/member-announcements/2026-feb-17
+        source: https://www.aeaweb.org/conference/2027-general-information
       - year: 2028
         id: assa-2028
         checked: 2026-12-03
@@ -142,13 +134,16 @@ series:
     society: American Finance Association
     link: https://afajof.org/annual-meeting/
     confs:
-      # 2026-12-22: a change proposed by GPT was not confirmed on its source, so it was not made: The AFA gives conflicting regular-paper deadlines for the same meeting. Its annual meeting page gives March 15, 2026 Eastern Time, while its submission notice gives March 16 at 3:00 PM Eastern. The da
       - year: 2027
         id: afa-2027
         checked: 2026-12-22
         link: https://afajof.org/annual-meeting/
         date: January 3-5, 2027
         place: Westin Washington, DC Downtown, Washington, DC, USA
+        timezone: America/New_York
+        timeline:
+          - deadline: '2026-03-15'
+            comment: Regular papers; a later notice gives March 16, 3 pm ET, the earlier is listed
         source: https://afajof.org/annual-meeting/
       - year: 2028
         id: afa-2028
@@ -271,9 +266,6 @@ series:
             comment: Effective Learning Strategies poster proposals
           - abstract_deadline: '2027-03-10'
             comment: Emerging and innovative research abstracts
-          - abstract_deadline: '2027-03-10 23:59:00'
-            comment: FASTCA faculty-student project submissions
-            timezone: America/New_York
         source: https://aaahq.org/Meetings/2027/AAA-Global-Connect/Submissions
       - year: 2028
         id: aaa-2028
@@ -378,7 +370,8 @@ series:
         timeline:
           - deadline: '2027-01-12 23:59:00'
             comment: Competitive and interactive papers
-        source: https://www.aib.world/2027-annual-meeting/contribute/submission-guide/
+            source: https://www.aib.world/2027-annual-meeting/contribute/submission-guide/
+        source: https://www.aib.world/event/annual-meeting-aib-2027-kuala-lumpur/
 
   - title: EGOS Colloquium
     description: European Group for Organizational Studies Colloquium
@@ -438,15 +431,17 @@ series:
     society: American Marketing Association
     link: https://www.ama.org/events/?event_type=academic
     confs:
-      # 2026-12-22: a change proposed by GPT was not confirmed on its source, so it was not made: the quote from https://www.ama.org/2027-ama-summer-academic-conference-call-for-papers/ is too short to check. The checker had said: The 2027 AMA call gives January 27, 2027 as the common submission d
-      # Submissions are due January 27, 2027; no time zone is given:
-      # https://www.ama.org/2027-ama-summer-academic-conference-call-for-papers/
       - year: 2027
         id: ama-summer-2027
         checked: 2026-12-22
         link: https://www.ama.org/events/academic/2027-ama-summer-academic-conference/
         date: August 6-8, 2027
         place: National Harbor, Maryland, USA
+        timezone: unstated
+        timeline:
+          - deadline: '2027-01-27'
+            comment: Competitive papers and poster abstracts
+            source: https://www.ama.org/2027-ama-summer-academic-conference-call-for-papers/
         source: https://www.ama.org/events/academic/2027-ama-summer-academic-conference/
 
   - title: ISMS Marketing Science Conference
@@ -468,9 +463,11 @@ series:
         timeline:
           - deadline: '2027-02-17'
             comment: Full papers
+            source: https://mailchi.mp/mcp.ucr.edu/december-2026-isms-newsletter-14213001
           - abstract_deadline: '2027-02-17'
             comment: Extended abstracts
-        source: https://mailchi.mp/mcp.ucr.edu/december-2026-isms-newsletter-14213001
+            source: https://mailchi.mp/mcp.ucr.edu/december-2026-isms-newsletter-14213001
+        source: https://www.informs.org/Meetings-Conferences/INFORMS-Conference-Calendar/2027-ISMS-Marketing-Science-Conference
 
   - title: ACR Conference
     description: Association for Consumer Research Annual Conference
@@ -647,9 +644,11 @@ series:
         timeline:
           - deadline: '2026-10-30 23:59:00'
             comment: Research papers
+            source: https://ecis2027.uni.lu/important-dates/
           - abstract_deadline: '2027-02-17 23:59:00'
             comment: TREO forum abstracts
-        source: https://ecis2027.uni.lu/important-dates/
+            source: https://ecis2027.uni.lu/important-dates/
+        source: https://ecis2027.uni.lu/
       # AIS gives June 2028, days to be announced.
       - year: 2028
         id: ecis-2028
@@ -677,9 +676,11 @@ series:
         timeline:
           - deadline: '2027-03-01'
             comment: Paper submissions
+            source: https://pacis2027.aisconferences.org/submissions/call-for-papers/
           - abstract_deadline: '2027-05-07'
             comment: TREO abstracts
-        source: https://pacis2027.aisconferences.org/submissions/call-for-papers/
+            source: https://pacis2027.aisconferences.org/submissions/call-for-papers/
+        source: https://pacis2027.aisconferences.org/
       # AIS lists July 3-4 separately as the pre-conference events.
       - year: 2028
         id: pacis-2028

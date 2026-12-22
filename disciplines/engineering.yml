@@ -155,7 +155,8 @@ series:
         timeline:
           - deadline: '2027-04-25'
             comment: Regular and demo papers
-        source: https://ecoc2027.org/important-dates/
+            source: https://ecoc2027.org/important-dates/
+        source: https://www.ecocexhibition.com/future-dates/
       - year: 2028
         id: ecoc-2028
         link: https://www.ecocexhibition.com/future-dates/
@@ -187,9 +188,11 @@ series:
         timeline:
           - deadline: '2026-12-08'
             comment: RFSA and RFTT papers (CFP gives 2026, MTT-S calendar gives 2027)
+            source: https://ims-ieee.org/sites/ims/files/ims2027-call-for-papers_16september2026.pdf
           - deadline: '2027-01-06'
             comment: RFIC papers
-        source: https://ims-ieee.org/sites/ims/files/ims2027-call-for-papers_16september2026.pdf
+            source: https://ims-ieee.org/sites/ims/files/ims2027-call-for-papers_16september2026.pdf
+        source: https://ims-ieee.org/ims2027-sanantonio
       - year: 2028
         id: ims-2028
         link: https://ims-ieee.org/about-ims/past-and-future-ims
@@ -212,14 +215,16 @@ series:
         date: July 19-23, 2026
         place: Palais des congrès de Montréal, Montréal, Quebec, Canada
         source: https://pes-gm.org/2026-montreal/
-      # 2026-12-22: a change proposed by GPT was not confirmed on its source, so it was not made: November 13, 2026 is correct. The meeting organizers explicitly announced an 11:59 PM Eastern Time cutoff for the extension, so the date-only entry is acceptable but `timezone: unstated` is incorrect.
-      # Paper submissions closed on 2026-11-13. https://pes-gm.org/2027-san-francisco/2027-call-for-papers/
       - year: 2027
         id: ieee-pes-gm-2027
         checked: 2026-12-22
         link: https://pes-gm.org/2027-san-francisco/
         date: July 25-29, 2027
         place: San Francisco, California, USA
+        timezone: America/New_York
+        timeline:
+          - deadline: '2026-11-13 23:59:00'
+            comment: Papers; extended from 2026-11-10
         source: https://pes-gm.org/2027-san-francisco/2027-call-for-papers/
 
   # ---------------------------------------------------------------- CTRL
@@ -247,7 +252,8 @@ series:
         timeline:
           - deadline: '2027-03-17 23:59:00'
             timezone: America/Los_Angeles
-            comment: Joint L-CSS and CDC papers (time per https://ieeecss.org/publication/ieee-control-systems-letters/author-information)
+            comment: Joint L-CSS and CDC papers
+            source: https://ieeecss.org/publication/ieee-control-systems-letters/author-information
           - deadline: '2027-03-31'
             comment: CDC-only papers
         source: https://cdc2027.ieeecss.org/

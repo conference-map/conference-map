@@ -338,7 +338,7 @@ series:
         link: https://www.mla.org/Events/2027-MLA-Convention
         date: January 7-10, 2027
         place: Los Angeles Convention Center, Los Angeles, California, USA
-        source: https://www.mla.org/content/download/192668/file/ConventionGuide-2026-WEB.pdf#page=15
+        source: https://www.mla.org/Events/2027-MLA-Convention
       - year: 2028
         id: mla-2028
         link: https://www.mla.org/Events/Planning-a-Convention-Session/Future-Conventions
@@ -354,14 +354,17 @@ series:
     society: American Historical Association
     link: https://www.historians.org/events/annual-meeting/
     confs:
-      # 2026-12-22: a change proposed by GPT was not confirmed on its source, so it was not made: The changed main source URL now gives the submission deadline for Seattle 2028. It does not substantiate the February 15, 2026 deadline at 23:59 Pacific for New Orleans 2027. The undergraduate source 
-      # The general call for proposals closed on February 15, 2026: https://www.historians.org/wp-content/uploads/2025/10/2026-Annual-Meeting-Program.pdf#page=13
       - year: 2027
         id: aha-2027
         checked: 2026-12-22
         link: https://www.historians.org/event/2027-aha-annual-meeting/
         date: January 7-10, 2027
         place: New Orleans, Louisiana, USA
+        timezone: America/Los_Angeles
+        timeline:
+          - abstract_deadline: '2026-02-15 23:59:00'
+            comment: Session and poster proposals
+            source: https://www.historians.org/wp-content/uploads/2025/10/2026-Annual-Meeting-Program.pdf#page=13
         source: https://www.historians.org/event/2027-aha-annual-meeting/
       - year: 2028
         id: aha-2028

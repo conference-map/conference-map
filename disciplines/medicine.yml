@@ -57,14 +57,22 @@ series:
         date: October 23-27, 2026
         place: IFEMA Madrid, Madrid, Spain
         source: https://www.esmo.org/meeting-calendar/esmo-congress-2026
-      # Only the footer was readable on the current abstract call: https://www.esmo.org/meeting-calendar/esmo-congress-2027/abstracts
+      # esmo.org shows its text only in a browser; a script sees the footer.
       - year: 2027
         id: esmo-2027
         checked: 2026-12-22
         link: https://www.esmo.org/meeting-calendar/esmo-congress-2027
         date: September 17-21, 2027
         place: Fira Barcelona Gran Via, Barcelona, Spain
-        source: https://www.firabarcelona.com/en/
+        timezone: UTC
+        timeline:
+          - abstract_deadline: '2027-05-11 14:00:00'
+            comment: Abstracts, trials in progress and late-breaking placeholders
+            source: https://www.esmo.org/meeting-calendar/esmo-congress-2027/abstracts
+          - abstract_deadline: '2027-08-03 14:00:00'
+            comment: Late-breaking abstracts, final data
+            source: https://www.esmo.org/meeting-calendar/esmo-congress-2027/abstracts
+        source: https://www.esmo.org/meeting-calendar/esmo-congress-2027
 
   - title: AACR Annual Meeting
     description: American Association for Cancer Research Annual Meeting
@@ -248,14 +256,16 @@ series:
           - abstract_deadline: '2026-04-01 18:00:00'
             comment: General abstract submission
         source: https://www.easd.org/annual-meeting/easd-2026/scientific-submissions/
-      # 2026-12-22: a change proposed by GPT was not confirmed on its source, so it was not made: the quote from https://www.easd.org/annual-meeting/easd-2027/ is too short to check. The checker had said: The EASD 2027 scientific programme lists April 1, 2027 as the abstract submission deadline wi
-      # No 2027 abstract submission deadline was found on the EASD meeting page: https://www.easd.org/annual-meeting/easd-2027/
       - year: 2027
         id: easd-2027
         checked: 2026-12-22
         link: https://www.easd.org/annual-meeting/easd-2027/
         date: September 20-24, 2027
         place: HUNGEXPO Budapest Congress and Exhibition Centre, Budapest, Hungary
+        timezone: unstated
+        timeline:
+          - abstract_deadline: '2027-04-01'
+            comment: Abstract submission
         source: https://www.easd.org/annual-meeting/easd-2027/
 
   # ---------------------------------------------------------------- RESP
@@ -370,6 +380,8 @@ series:
         timeline:
           - abstract_deadline: '2027-04-16 23:59:00'
             comment: Abstracts, clinical and video cases, DDM Summit and ESGENA nurse abstracts
+            source: https://ueg.eu/week/programme/abstract-submission
           - abstract_deadline: '2027-09-06 10:00:00'
             comment: Late-breaking abstracts
-        source: https://ueg.eu/week/programme/abstract-submission
+            source: https://ueg.eu/week/programme/abstract-submission
+        source: https://ueg.eu/week

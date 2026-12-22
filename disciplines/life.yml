@@ -123,12 +123,15 @@ series:
         timeline:
           - abstract_deadline: '2026-10-30'
             comment: Early-decision abstracts
+            source: https://www.asbmb.org/getmedia/75e7e3f4-fc1e-4cf1-b56a-2699c58117ad/ASBMBToday-2026-Fall.pdf#page=44
           - abstract_deadline: '2026-12-08 23:59:00'
             timezone: America/New_York
-            comment: Regular abstracts (https://www.asbmb.org/annual-meeting/travel-awards/undergraduate-faculty/)
+            comment: Regular abstracts
+            source: https://www.asbmb.org/annual-meeting/travel-awards/undergraduate-faculty/
           - abstract_deadline: '2027-01-27'
             comment: Late-breaking abstracts
-        source: https://www.asbmb.org/getmedia/75e7e3f4-fc1e-4cf1-b56a-2699c58117ad/ASBMBToday-2026-Fall.pdf#page=44
+            source: https://www.asbmb.org/getmedia/75e7e3f4-fc1e-4cf1-b56a-2699c58117ad/ASBMBToday-2026-Fall.pdf#page=44
+        source: https://www.asbmb.org/annual-meeting/general-information/future-meetings
 
   - title: FEBS Congress
     description: Congress of the Federation of European Biochemical Societies
@@ -180,7 +183,8 @@ series:
         timeline:
           - abstract_deadline: '2027-02-12'
             comment: Congress abstracts
-        source: https://www.iubmbcongress2027.co.za/abstracts/
+            source: https://www.iubmbcongress2027.co.za/abstracts/
+        source: https://www.iubmbcongress2027.co.za/
 
   # ---------------------------------------------------------------- GEN
   - title: ASHG Annual Meeting
@@ -271,17 +275,18 @@ series:
         timeline:
           - abstract_deadline: '2026-11-17 23:59:00'
             comment: Regular abstracts
+            source: https://immunology2027.aai.org/abstracts/abstract-submission-guidelines/
           - abstract_deadline: '2027-01-27 23:59:00'
             comment: Late-breaking abstracts
-        source: https://immunology2027.aai.org/abstracts/abstract-submission-guidelines/
-      # The 2028 listing gives meeting dates and location only at https://www.aai.org/Meetings/Future-AAI-Annual-Meetings
+            source: https://immunology2027.aai.org/abstracts/abstract-submission-guidelines/
+        source: https://www.aai.org/Meetings
       - year: 2028
         id: aai-2028
         checked: 2026-12-22
         link: https://www.aai.org/Meetings/Future-AAI-Annual-Meetings
         date: April 30-May 4, 2028
         place: San Antonio, Texas, USA
-        source: https://www.aai.org/Meetings/Future-AAI-Annual-Meetings
+        source: https://www.aai.org/Meetings
 
   # Every three years (the 19th was Vienna, 2025). The host society gives only "Toronto in
   # August 2028"; iuis.org was not readable (bot check), so the dates stay TBD.
@@ -319,7 +324,8 @@ series:
         timeline:
           - abstract_deadline: '2027-03-15'
             comment: Oral and poster abstracts
-        source: https://eci2027.org/wp-content/uploads/2026/12/ABSTRACT-SUBMISSION-GUIDELINES-ECI-2027_-OK-3-12.pdf#page=1
+            source: https://eci2027.org/wp-content/uploads/2026/12/ABSTRACT-SUBMISSION-GUIDELINES-ECI-2027_-OK-3-12.pdf#page=1
+        source: https://www.efis.org/events/eci
 
   # ---------------------------------------------------------------- MICRO
   - title: ASM Microbe
@@ -395,11 +401,14 @@ series:
         timeline:
           - abstract_deadline: '2027-01-08'
             comment: Oral presentation consideration
+            source: https://plantbiology.aspb.org/submit-a-proposal-or-abstract/
           - abstract_deadline: '2027-06-30'
             comment: In-person poster abstracts
+            source: https://plantbiology.aspb.org/submit-a-proposal-or-abstract/
           - abstract_deadline: '2027-07-20'
             comment: Virtual poster abstracts
-        source: https://plantbiology.aspb.org/submit-a-proposal-or-abstract/
+            source: https://plantbiology.aspb.org/submit-a-proposal-or-abstract/
+        source: https://plantbiology.aspb.org/hotel-and-travel/
 
   # Every six years (the last was Madrid, 2024).
   - title: IBC
