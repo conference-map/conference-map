@@ -1,0 +1,14 @@
+# Every six years (the last was Madrid, 2024).
+title: IBC
+title_zh: 国际植物学大会
+description: International Botanical Congress
+society: International Association of Botanical and Mycological Societies
+sub: PLANT
+tier: 1
+link: https://www.iaptglobal.org/iabms
+confs:
+  - year: 2029
+    date: July 21-28, 2029
+    place: Cape Town International Convention Centre, Cape Town, South Africa
+    link: https://ibccapetown2029.co.za/
+    source: https://ibccapetown2029.co.za/congress/

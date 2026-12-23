@@ -1,0 +1,20 @@
+# Odd years. In 2026 ASLO met jointly with SIL, and in 2028 it takes part in a Joint Aquatic
+# Sciences Meeting; those are not listed as editions of this meeting.
+title: ASLO Aquatic Sciences Meeting
+title_zh: 美国湖沼与海洋学会水科学大会
+description: Aquatic Sciences Meeting of the Association for the Sciences of Limnology and Oceanography
+society: Association for the Sciences of Limnology and Oceanography
+sub: OCEAN
+tier: 2
+link: https://www.aslo.org/meetings/
+confs:
+  - year: 2027
+    date: February 28-March 5, 2027
+    place: Puerto Rico Convention Center, San Juan, Puerto Rico, USA
+    link: https://www.aslo.org/san-juan-2027/
+    source: https://www.aslo.org/san-juan-2027/
+    timezone: America/Chicago
+    timeline:
+      - abstract_deadline: '2027-01-19 23:59:00'
+        comment: Late-breaking posters
+        source: https://www.aslo.org/san-juan-2027/late-breaking-posters/

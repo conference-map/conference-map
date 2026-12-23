@@ -1,0 +1,27 @@
+title: APA Convention
+title_zh: 美国心理学会年会
+description: American Psychological Association Convention
+society: American Psychological Association
+sub: PSY
+tier: 1
+link: https://convention.apa.org/
+confs:
+  - year: 2026
+    date: August 6-8, 2026
+    place: Walter E. Washington Convention Center, Washington, DC, USA
+    link: https://www.apa.org/events/convention
+    source: https://convention.apa.org/attend/convention-policies
+  - year: 2027
+    date: August 12-14, 2027
+    place: San Francisco, California, USA
+    link: https://convention.apa.org/
+    source: https://convention.apa.org/proposals
+    timezone: America/New_York
+    timeline:
+      - abstract_deadline: '2027-01-13 17:00:00'
+        comment: Proposal submission (all formats)
+  - year: 2028
+    date: August 3-5, 2028
+    place: Chicago, Illinois, USA
+    link: https://convention.apa.org/attend/future-conventions
+    source: https://convention.apa.org/attend/future-conventions

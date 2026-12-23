@@ -1,0 +1,25 @@
+title: EAA Annual Congress
+title_zh: 欧洲会计学会年会
+description: Annual Congress of the European Accounting Association
+society: European Accounting Association
+sub: ACC
+tier: 2
+link: https://eaa-online.org/eaa-annual-congress/
+confs:
+  - year: 2027
+    date: May 26-28, 2027
+    place: University of Turin, Turin, Italy
+    link: https://eaa-online.org/congress-2027/
+    source: https://eaa-online.org/congress-2027/
+    checked: 2026-12-07
+    timezone: UTC
+    timeline:
+      - deadline: '2026-12-01 00:00:00'
+        comment: Full papers; the page says "1 December 2026 12:00 midnight GMT", and the earlier reading, the start of the day, is listed
+        source: https://eaa-online.org/congress-2027/submission-rules/
+  - year: 2028
+    date: May 16-19, 2028
+    place: Krakow, Poland
+    link: https://eaa-online.org/eaa-annual-congress/
+    source: https://eaa-online.org/eaa-annual-congress/
+    checked: 2026-12-03

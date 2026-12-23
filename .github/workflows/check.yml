@@ -1,0 +1,35 @@
+# Runs on every pull request: the tests, the format of the curated data (problems are shown next to
+# the changed lines), and a strict build of it. It only reads the repository.
+name: Check
+
+on:
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: check-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.12"
+          cache: pip
+      - run: pip install -r requirements.txt
+      - name: Check the curated data
+        run: python scripts/check_data.py
+      - name: Test the scripts
+        if: always()
+        run: python -m unittest discover tests
+      - name: Build the curated data
+        if: always()
+        run: python scripts/build_data.py --src none --out "$RUNNER_TEMP/data" --strict

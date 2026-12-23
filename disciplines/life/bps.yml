@@ -1,0 +1,30 @@
+title: BPS Annual Meeting
+title_zh: 美国生物物理学会年会
+description: Biophysical Society Annual Meeting
+society: Biophysical Society
+sub: BIOPHYS
+tier: 1
+link: https://www.biophysics.org/upcoming-annual-meetings
+confs:
+  - year: 2026
+    date: February 21-25, 2026
+    place: Moscone Center, San Francisco, California, USA
+    link: https://www.biophysics.org/2026meeting
+    source: https://www.biophysics.org/2026meeting/general-info
+  - year: 2027
+    date: February 20-24, 2027
+    place: Pennsylvania Convention Center, Philadelphia, Pennsylvania, USA
+    link: https://www.biophysics.org/2027meeting
+    source: https://www.biophysics.org/upcoming-annual-meetings
+    timezone: America/New_York
+    timeline:
+      - abstract_deadline: '2026-10-01 23:59:00'
+        comment: Abstracts
+        source: https://www.biophysics.org/faq-center/annual-meetings-faq
+      - abstract_deadline: '2027-01-05 23:59:00'
+        comment: Late abstracts, posters only
+  - year: 2028
+    date: February 19-23, 2028
+    place: San Diego Convention Center, San Diego, California, USA
+    link: https://www.biophysics.org/upcoming-annual-meetings
+    source: https://www.biophysics.org/upcoming-annual-meetings

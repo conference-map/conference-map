@@ -1,0 +1,25 @@
+title: DAMOP
+title_zh: 美国物理学会原子分子与光物理分会年会
+description: Annual Meeting of the APS Division of Atomic, Molecular and Optical Physics
+society: American Physical Society
+sub: AMO
+tier: 2
+link: https://engage.aps.org/damop/annual
+confs:
+  - year: 2026
+    date: June 1-5, 2026
+    place: Rhode Island Convention Center, Providence, Rhode Island, USA
+    link: https://meetings-archive.aps.org/damop/2026/
+    source: https://meetings-archive.aps.org/damop/2026/
+  # The APS calendar lists DAMOP 2027, but the division submission schedule still covers 2026: https://engage.aps.org/damop/meetings/annual
+  - year: 2027
+    date: May 31-June 4, 2027
+    place: Chicago, Illinois, USA
+    link: https://www.aps.org/events/2027/damop-2027
+    source: https://www.aps.org/about/partner/division-molecular-optical-2027
+    checked: 2026-12-22
+  - year: 2028
+    date: June 5-9, 2028
+    place: Denver, Colorado, USA
+    link: https://www.aps.org/about/partner/division-molecular-optical-2028
+    source: https://www.aps.org/about/partner/division-molecular-optical-2028

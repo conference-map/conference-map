@@ -1,0 +1,29 @@
+title: JMM
+title_zh: 美国数学联合会议
+description: Joint Mathematics Meetings
+society: American Mathematical Society
+sub: GEN
+tier: 1
+link: https://jointmathematicsmeetings.org/
+confs:
+  - year: 2026
+    date: January 4-7, 2026
+    place: Washington, DC, USA
+    link: https://jointmathematicsmeetings.org/meetings/national/jmm2026/jmm2026-home
+    source: https://jointmathematicsmeetings.org/meetings/national/jmm2026/jmm2026-home
+  - year: 2027
+    date: January 12-15, 2027
+    place: Chicago, Illinois, USA
+    link: https://jointmathematicsmeetings.org/meetings/national/jmm2027/jmm2027-home
+    source: https://jointmathematicsmeetings.org/meetings/national/jmm2027/jmm2027-home
+    checked: 2026-12-22
+    timezone: America/New_York
+    timeline:
+      - abstract_deadline: '2026-09-15 23:59:00'
+        comment: Abstracts for all sessions
+        source: https://meetings.ams.org/math/jmm2027/cfp.cgi
+  - year: 2028
+    date: January 5-8, 2028
+    place: Philadelphia, Pennsylvania, USA
+    link: https://www.ams.org/meetings/national/nationalcalendar/jmm-upcoming
+    source: https://www.ams.org/meetings/national/nationalcalendar/jmm-upcoming

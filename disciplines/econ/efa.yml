@@ -1,0 +1,29 @@
+title: EFA Annual Meeting
+title_zh: 欧洲金融学会年会
+description: European Finance Association Annual Meeting
+society: European Finance Association
+sub: FIN
+tier: 2
+link: https://www.efa-finance.org/efa-annual-meeting/
+confs:
+  - year: 2027
+    date: August 18-21, 2027
+    place: Aarhus University, Aarhus, Denmark
+    link: https://efa2027.efa-finance.org/
+    source: https://efa2027.efa-finance.org/aarhus/venue/
+    checked: 2026-12-03
+    timezone: America/Los_Angeles
+    timeline:
+      - deadline: '2027-02-01 12:00:00'
+        comment: Paper submission; the page says "February 1, 2027 at midnight Standard Pacific Time" and "Midnight is 12pm or 24:00", so the earlier, noon, is listed
+        source: https://efa2027.efa-finance.org/submission/
+  - year: 2028
+    date: TBD
+    place: Frankfurt, Germany
+    link: https://www.efa-finance.org/efa-annual-meeting/
+    source: https://www.efa-finance.org/efa-annual-meeting/
+    checked: 2026-12-22
+    timezone: unstated
+    timeline:
+      - deadline: '2028-02-01'
+        comment: Paper submissions

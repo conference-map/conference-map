@@ -17,17 +17,13 @@ import argparse
 import html
 import json
 import os
+import sys
 
-ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+from curated import ROOT, text  # noqa: E402
+
 DEFAULT = "cs"
 SITE_DESC = "学术会议的举办城市、会期和投稿截止时间，标在一张世界地图上。学科："
-
-# Short names for the discipline bar.
-NAV_ZH = {"cs": "计算机", "medicine": "医学", "life": "生命科学", "physics": "物理与天文", "chemistry": "化学与材料",
-          "math": "数学与统计", "earth": "地球与环境", "engineering": "工程技术", "econ": "经济管理", "social": "人文社科"}
-NAV_EN = {"cs": "CS", "medicine": "Medicine", "life": "Life Sciences", "physics": "Physics", "chemistry": "Chemistry",
-          "math": "Mathematics", "earth": "Earth Sciences", "engineering": "Engineering", "econ": "Economics",
-          "social": "Social Sciences"}
 
 LOGO = ('<svg viewBox="0 0 32 32" aria-hidden="true"><circle cx="16" cy="16" r="13" fill="#0f2d4d" stroke="#3a7ec2" stroke-width="1.5"/>'
         '<path d="M3 16h26M16 3c-5 4-5 22 0 26M16 3c5 4 5 22 0 26" fill="none" stroke="#3a7ec2" stroke-width="1"/>'
@@ -59,7 +55,7 @@ e = html.escape
 def nav(items, current, prefix, index=""):
     out = []
     for d in items:
-        zh, en = NAV_ZH.get(d["slug"], d["name"]), NAV_EN.get(d["slug"], d["name_en"])
+        zh, en = d["short"]["zh"], d["short"]["en"]
         cur = ' aria-current="page"' if d["slug"] == current else ""
         out.append(f'<a href="{prefix}{e(d["slug"])}/{index}"{cur} data-zh="{e(zh)}" data-en="{e(en)}">{e(zh)}</a>')
     return "".join(out)
@@ -98,11 +94,11 @@ def main():
                     help="public base URL, e.g. https://user.github.io/repo/ (enables canonical links + sitemap)")
     args = ap.parse_args()
 
-    manifest = json.load(open(os.path.join(args.site, "data", "manifest.json"), encoding="utf-8"))
+    manifest = json.loads(text(os.path.join(args.site, "data", "manifest.json")))
     pub = [d for d in manifest["disciplines"] if d["slug"] == DEFAULT or d.get("series", 0) >= args.min_series]
     skipped = [d["slug"] for d in manifest["disciplines"] if d not in pub]
     ix = "index.html" if args.explicit_index else ""
-    tpl = open(os.path.join(args.templates, "discipline.html"), encoding="utf-8").read()
+    tpl = text(os.path.join(args.templates, "discipline.html"))
 
     for d in pub:
         name, name_en = d["name"], d["name_en"]
@@ -134,7 +130,7 @@ def main():
     with open(os.path.join(args.site, "index.html"), "w", encoding="utf-8") as fh:
         fh.write(REDIRECT.format(target=target, canonical=canonical(args.site_url, f"{DEFAULT}/"),
                                  social=social(args.site_url, ""),
-                                 desc=e(SITE_DESC + "、".join(NAV_ZH.get(d["slug"], d["name"]) for d in pub) + "。")))
+                                 desc=e(SITE_DESC + "、".join(d["short"]["zh"] for d in pub) + "。")))
 
     if args.site_url:
         base = args.site_url.rstrip("/") + "/"

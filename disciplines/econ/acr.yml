@@ -1,0 +1,20 @@
+title: ACR Conference
+title_zh: 消费者研究协会年会
+description: Association for Consumer Research Annual Conference
+society: Association for Consumer Research
+sub: MKT
+tier: 2
+link: https://acrwebsite.org/events/future/
+confs:
+  # The accommodation page gives October 28-30:
+  # https://acrwebsite.org/events/anaheim-acr-2027/accommodation-acr2027/
+  - year: 2027
+    date: October 28-31, 2027
+    place: Anaheim Marriott Hotel, Anaheim, California, USA
+    link: https://acrwebsite.org/events/anaheim-acr-2027/
+    source: https://acrwebsite.org/events/anaheim-acr-2027/
+    checked: 2026-12-03
+    timezone: America/New_York
+    timeline:
+      - abstract_deadline: '2027-03-15 23:59:00'
+        comment: All tracks and sessions

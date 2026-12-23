@@ -1,0 +1,32 @@
+title: IMS
+title_zh: 国际微波研讨会
+description: IEEE MTT-S International Microwave Symposium
+society: IEEE Microwave Theory and Technology Society (MTT-S)
+sub: PHOT
+tier: 1
+link: https://ims-ieee.org/
+confs:
+  - year: 2026
+    date: June 7-12, 2026
+    place: Thomas M. Menino Convention and Exhibition Center, Boston, Massachusetts, USA
+    link: https://ims-ieee.org/about-ims/past-and-future-ims
+    source: https://ims-ieee.org/about-ims/past-and-future-ims
+  - year: 2027
+    date: May 23-28, 2027
+    place: Henry B. Gonzalez Convention Center, San Antonio, Texas, USA
+    link: https://ims-ieee.org/ims2027-sanantonio
+    source: https://ims-ieee.org/ims2027-sanantonio
+    checked: 2026-12-22
+    timezone: unstated
+    timeline:
+      - deadline: '2026-12-08'
+        comment: RFSA and RFTT papers; the call gives 2026, the MTT-S calendar 2027
+        source: https://ims-ieee.org/sites/ims/files/ims2027-call-for-papers_16september2026.pdf
+      - deadline: '2027-01-06'
+        comment: RFIC papers
+        source: https://ims-ieee.org/sites/ims/files/ims2027-call-for-papers_16september2026.pdf
+  - year: 2028
+    date: May 21-26, 2028
+    place: Phoenix, Arizona, USA
+    link: https://ims-ieee.org/about-ims/past-and-future-ims
+    source: https://ims-ieee.org/about-ims/past-and-future-ims

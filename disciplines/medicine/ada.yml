@@ -1,0 +1,31 @@
+title: ADA Scientific Sessions
+title_zh: 美国糖尿病协会科学年会
+description: American Diabetes Association Scientific Sessions
+society: American Diabetes Association
+sub: ENDO
+tier: 1
+link: https://professional.diabetes.org/scientific-sessions
+confs:
+  - year: 2026
+    date: June 5-8, 2026
+    place: Ernest N. Morial Convention Center, New Orleans, Louisiana, USA
+    link: https://professional.diabetes.org/scientific-sessions
+    source: https://professional.diabetes.org/sites/dpro/files/2025-09/2026-Abstract-Submission-Guidelines-09-25.pdf
+    timezone: America/New_York
+    timeline:
+      - abstract_deadline: '2026-01-05 17:00:00'
+        comment: Abstract submission
+  - year: 2027
+    date: June 18-21, 2027
+    place: Washington, D.C., USA
+    link: https://professional.diabetes.org/scientific-sessions
+    source: https://professional.diabetes.org/sites/dpro/files/2026-09/2027-Abstract-Submission-Guidelines.pdf
+    timezone: America/New_York
+    timeline:
+      - abstract_deadline: '2027-01-05 17:00:00'
+        comment: Abstract submission
+  - year: 2028
+    date: June 9-12, 2028
+    place: George R. Brown Convention Center, Houston, Texas, USA
+    link: https://professional.diabetes.org/scientific-sessions
+    source: https://professional.diabetes.org/scientific-sessions

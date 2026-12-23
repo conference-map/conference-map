@@ -1,0 +1,19 @@
+title: NASM
+title_zh: 计量经济学会北美夏季会议
+description: North American Summer Meeting of the Econometric Society
+society: The Econometric Society
+sub: ECON
+tier: 2
+link: https://www.econometricsociety.org/
+confs:
+  # The Econometric Society meeting page was inaccessible; the host lists the closing date.
+  - year: 2027
+    date: June 10-13, 2027
+    place: Johns Hopkins University, Baltimore, Maryland, USA
+    link: https://econ.jhu.edu/events/nasmes-2027/
+    source: https://econ.jhu.edu/events/nasmes-2027/
+    checked: 2026-12-22
+    timezone: unstated
+    timeline:
+      - deadline: '2027-02-01'
+        comment: Paper submissions

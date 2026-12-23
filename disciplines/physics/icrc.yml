@@ -1,0 +1,19 @@
+# Biennial (odd years).
+title: ICRC
+title_zh: 国际宇宙线大会
+description: International Cosmic Ray Conference
+society: IUPAP Commission C4 (Astroparticle Physics)
+sub: ASTRO
+tier: 2
+link: https://www.icrc2027.ar/
+confs:
+  - year: 2027
+    date: July 20-29, 2027
+    place: Universidad Católica Argentina, Buenos Aires, Argentina
+    link: https://www.icrc2027.ar/
+    source: https://www.icrc2027.ar/
+    checked: 2026-12-22
+    timezone: unstated
+    timeline:
+      - abstract_deadline: '2027-02-08'
+        comment: Abstract submission

@@ -1,0 +1,27 @@
+title: CDC
+title_zh: IEEE 决策与控制会议
+description: IEEE Conference on Decision and Control
+society: IEEE Control Systems Society
+sub: CTRL
+tier: 1
+link: https://ieeecss.org/conferences/full-conference-listing
+confs:
+  - year: 2026
+    date: December 15-18, 2026
+    place: Hilton Hawaiian Village, Honolulu, Hawaii, USA
+    link: https://cdc2026.ieeecss.org/
+    source: https://cdc2026.ieeecss.org/
+  - year: 2027
+    date: December 14-17, 2027
+    place: Lisbon Congress Center, Lisbon, Portugal
+    link: https://cdc2027.ieeecss.org/
+    source: https://cdc2027.ieeecss.org/
+    checked: 2026-12-22
+    timezone: unstated
+    timeline:
+      - deadline: '2027-03-17 23:59:00'
+        timezone: America/Los_Angeles
+        comment: Joint L-CSS and CDC papers
+        source: https://ieeecss.org/publication/ieee-control-systems-letters/author-information
+      - deadline: '2027-03-31'
+        comment: CDC-only papers

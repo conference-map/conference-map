@@ -1,0 +1,19 @@
+# Every two years (even years).
+title: Ocean Sciences Meeting
+title_zh: 海洋科学大会
+description: Ocean Sciences Meeting (AGU, ASLO and The Oceanography Society)
+society: American Geophysical Union; Association for the Sciences of Limnology and Oceanography; The Oceanography Society
+sub: OCEAN
+tier: 1
+link: https://www.agu.org/ocean-sciences-meeting
+confs:
+  - year: 2026
+    date: February 22-27, 2026
+    place: Glasgow, UK
+    link: https://www.agu.org/ocean-sciences-meeting-2026
+    source: https://www.aslo.org/meetings/
+  - year: 2028
+    date: February 27-March 3, 2028
+    place: Vancouver, British Columbia, Canada
+    link: https://www.agu.org/ocean-sciences-meeting
+    source: https://www.agu.org/ocean-sciences-meeting

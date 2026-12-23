@@ -1,0 +1,18 @@
+title: ICM
+title_zh: 国际数学家大会
+description: International Congress of Mathematicians
+society: International Mathematical Union
+sub: PURE
+tier: 1
+link: https://www.mathunion.org/icm/past-icms
+confs:
+  - year: 2026
+    date: July 23-30, 2026
+    place: Pennsylvania Convention Center, Philadelphia, Pennsylvania, USA
+    link: https://www.mathunion.org/icm/icm-2026
+    source: https://www.mathunion.org/icm/icm-2026
+  - year: 2030
+    date: TBD
+    place: Glasgow, UK
+    link: https://www.mathunion.org/icm/icm-2030
+    source: https://www.mathunion.org/icm/icm-2030

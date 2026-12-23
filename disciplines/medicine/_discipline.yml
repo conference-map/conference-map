@@ -1,0 +1,10 @@
+name: 医学
+name_en: Medicine
+order: 10
+subs:
+  ONC: {zh: "肿瘤", en: "Oncology"}
+  HEM: {zh: "血液", en: "Hematology"}
+  CARD: {zh: "心血管", en: "Cardiology"}
+  ENDO: {zh: "内分泌与代谢", en: "Endocrinology & Metabolism"}
+  RESP: {zh: "呼吸", en: "Respiratory Medicine"}
+  GI: {zh: "消化", en: "Gastroenterology"}

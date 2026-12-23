@@ -1,0 +1,18 @@
+title: ICAP
+title_zh: 国际应用心理学大会
+description: International Congress of Applied Psychology
+society: International Association of Applied Psychology
+sub: PSY
+tier: 2
+link: https://iaapsy.org/icap
+confs:
+  - year: 2026
+    date: July 21-25, 2026
+    place: Florence, Italy
+    link: https://www.iaapsy.org/events/icap-2026
+    source: https://www.iaapsy.org/events/icap-2026
+  - year: 2030
+    date: July 8-12, 2030
+    place: Zurich, Switzerland
+    link: https://icap2030.org/
+    source: https://www.iaapsy.org/icap

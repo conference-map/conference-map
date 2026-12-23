@@ -1,0 +1,17 @@
+title: IPSA World Congress
+title_zh: 世界政治学大会
+description: IPSA World Congress of Political Science
+society: International Political Science Association
+sub: POL
+tier: 1
+link: https://www.ipsa.org/
+confs:
+  - year: 2027
+    date: July 24-28, 2027
+    place: Luiss Guido Carli University, Rome, Italy
+    link: https://wc2027.ipsa.org/
+    source: https://www.ipsa.org/na/news/mark-your-calendar-ipsa2027-world-congress-24-28-july
+    timezone: America/Toronto
+    timeline:
+      - abstract_deadline: '2026-11-11 23:59:59'
+        comment: Paper and closed-panel proposals; extended

@@ -1,0 +1,15 @@
+# The call for hosts allows 2029 or early 2030. No confirmed dates or venue were found: https://focm-society.org/FoCM-2029/call-for-venues.html
+title: FoCM
+title_zh: 计算数学基础大会
+description: Foundations of Computational Mathematics Conference
+society: Society for the Foundations of Computational Mathematics
+sub: APPL
+tier: 2
+link: https://focm-society.org/
+checked: 2026-12-02
+confs:
+  - year: 2026
+    date: July 8-18, 2026
+    place: University of Vienna, Vienna, Austria
+    link: https://focm2026.univie.ac.at/
+    source: https://focm2026.univie.ac.at/

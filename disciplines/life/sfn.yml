@@ -1,0 +1,28 @@
+title: SfN Annual Meeting
+title_zh: 美国神经科学学会年会
+description: Society for Neuroscience Annual Meeting (Neuroscience 2026, Neuroscience 2027, ...)
+society: Society for Neuroscience
+sub: NEURO
+tier: 1
+link: https://www.sfn.org/meetings
+confs:
+  - year: 2026
+    date: November 14-18, 2026
+    place: Walter E. Washington Convention Center, Washington, DC, USA
+    link: https://www.sfn.org/meetings/neuroscience-2026
+    source: https://www.sfn.org/meetings/neuroscience-2026/housing-and-travel
+  - year: 2027
+    date: October 23-27, 2027
+    place: McCormick Place, Chicago, Illinois, USA
+    link: https://www.sfn.org/meetings/neuroscience-2027
+    source: https://www.sfn.org/meetings/neuroscience-2027/housing-and-travel
+    timezone: America/New_York
+    timeline:
+      - abstract_deadline: '2027-05-25 17:00:00'
+        comment: Abstract submission
+        source: https://www.sfn.org/meetings/neuroscience-2027/general-information/dates-and-deadlines
+  - year: 2028
+    date: November 11-15, 2028
+    place: San Diego, California, USA
+    link: https://www.sfn.org/meetings/past-and-future-sfn-meetings
+    source: https://www.sfn.org/meetings/past-and-future-sfn-meetings

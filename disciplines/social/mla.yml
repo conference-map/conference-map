@@ -1,0 +1,20 @@
+title: MLA Annual Convention
+title_zh: 美国现代语言协会年会
+description: Modern Language Association Annual Convention
+society: Modern Language Association
+sub: HUM
+tier: 1
+link: https://www.mla.org/Events
+confs:
+  # The MLA guide (p. 15) directs authors to individual calls; April 1 was for session organizers. No convention-wide paper deadline was found.
+  - year: 2027
+    date: January 7-10, 2027
+    place: Los Angeles Convention Center, Los Angeles, California, USA
+    link: https://www.mla.org/Events/2027-MLA-Convention
+    source: https://www.mla.org/Events/2027-MLA-Convention
+    checked: 2026-12-22
+  - year: 2028
+    date: January 6-9, 2028
+    place: Denver, Colorado, USA
+    link: https://www.mla.org/Events/Planning-a-Convention-Session/Future-Conventions
+    source: https://www.mla.org/Events/Planning-a-Convention-Session/Future-Conventions

@@ -1,0 +1,21 @@
+title: INFORMS Annual Meeting
+title_zh: 运筹学与管理科学学会年会
+description: Institute for Operations Research and the Management Sciences Annual Meeting
+society: Institute for Operations Research and the Management Sciences
+sub: OM
+tier: 1
+link: https://www.informs.org/Meetings-Conferences/INFORMS-Conference-Calendar
+confs:
+  # The INFORMS calendar entry for the 2027 Annual Meeting lists the dates and venues but no submission deadline.
+  - year: 2027
+    date: October 24-27, 2027
+    place: Seattle Convention Center, Seattle, Washington, USA
+    link: https://www.informs.org/Meetings-Conferences/INFORMS-Conference-Calendar/2027-INFORMS-Annual-Meeting
+    source: https://www.informs.org/Meetings-Conferences/INFORMS-Conference-Calendar/2027-INFORMS-Annual-Meeting
+    checked: 2026-12-22
+  - year: 2028
+    date: TBD
+    place: Phoenix, Arizona, USA
+    link: https://www.informs.org/Meetings-Conferences/INFORMS-Conference-Calendar
+    source: https://connect.informs.org/discussion/a-message-to-all-members-from-the-executive-committees-of-2026-and-2027
+    checked: 2026-12-03

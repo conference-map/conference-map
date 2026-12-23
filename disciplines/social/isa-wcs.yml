@@ -1,0 +1,17 @@
+title: ISA World Congress of Sociology
+title_zh: 世界社会学大会
+description: World Congress of Sociology of the International Sociological Association
+society: International Sociological Association
+sub: SOC
+tier: 1
+link: https://www.isa-sociology.org/
+confs:
+  - year: 2027
+    date: July 4-10, 2027
+    place: Gwangju, South Korea
+    link: https://www.isa-sociology.org/isa-events/xxi-world-congress-of-sociology
+    source: https://www.isa-sociology.org/isa-events/xxi-world-congress-of-sociology/faq
+    timezone: UTC
+    timeline:
+      - abstract_deadline: '2026-10-14 23:59:59'
+        comment: Abstract submission

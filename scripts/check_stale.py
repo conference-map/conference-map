@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Find curated meetings (disciplines/*.yml) whose information needs checking on official pages.
+"""Find curated meetings (disciplines/) whose information needs checking on official pages.
 
 Flags, most urgent first
   * deadline near        - a listed deadline falls within a week either way: look for an extension.
@@ -25,17 +25,14 @@ from __future__ import annotations
 
 import argparse
 import datetime as dt
-import glob
 import os
 import subprocess
 import sys
 
-import yaml
-
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
-from build_data import parse_event_dates  # noqa: E402
+import curated  # noqa: E402
+from times import parse_event_dates  # noqa: E402
 
-ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 LABEL = "data-update"
 TITLE = "需要更新的会议信息（自动生成）"
 RECHECK_DAYS = 30
@@ -89,48 +86,42 @@ def checked_within(x: dict, today: dt.date, days: int) -> bool:
     return isinstance(v, dt.date) and (today - v).days < days
 
 
-def scan(curated: str, today: dt.date, horizon: int = 45, min_series: int = 5):
-    """Return (items, thin). Each item is a dict: kind, file, discipline, series, year, id, sort, text."""
+def scan(root: str, today: dt.date, horizon: int = 45, min_series: int = 5):
+    """Return (items, thin). An item is a dict: kind, file, discipline, series, year (None when the next
+    edition is missing), sort, text."""
     items, thin = [], []
-    for path in sorted(glob.glob(os.path.join(curated, "*.yml"))):
-        doc = yaml.safe_load(open(path, encoding="utf-8")) or {}
-        name = (doc.get("discipline") or {}).get("name", os.path.basename(path))
-        rel = os.path.relpath(path, ROOT)
-        series = doc.get("series") or []
+    for d in curated.load(root):
+        name = d.meta["name"]
         # counted as the site counts them: series with an edition this year or later
-        live = [s for s in series if any(int(c.get("year") or 0) >= today.year for c in s.get("confs") or [])]
+        live = [s for s in d.series if any(int(c["year"]) >= today.year for c in s.data["confs"])]
         if len(live) < min_series:
-            thin.append(f"- **{name}**（`{rel}`）有 {len(live)} 个会议系列，少于 {min_series} 个，暂不发布")
-        for s in series:
-            confs = s.get("confs") or []
-            if not confs:
-                continue
-            title = s.get("title")
+            thin.append(f"- **{name}**（`disciplines/{d.slug}/`）有 {len(live)} 个会议系列，少于 {min_series} 个，暂不发布")
+        for s in d.series:
+            confs, title = s.data["confs"], s.data["title"]
 
             def add(kind, c, sort, text):
-                items.append({"kind": kind, "file": rel, "discipline": name, "series": title,
-                              "year": c.get("year") if c else None, "id": c.get("id") if c else None,
-                              "sort": sort.isoformat(), "text": text})
+                items.append({"kind": kind, "file": s.file, "discipline": name, "series": title,
+                              "year": c["year"] if c else None, "sort": sort.isoformat(), "text": text})
 
-            last = max(confs, key=lambda c: (int(c.get("year") or 0), end_of(c)))
-            if end_of(last) <= today + dt.timedelta(days=horizon) and not checked_within(s, today, RECHECK_DAYS):
+            last = max(confs, key=lambda c: (int(c["year"]), end_of(c)))
+            if end_of(last) <= today + dt.timedelta(days=horizon) and not checked_within(s.data, today, RECHECK_DAYS):
                 add("next", None, end_of(last),
-                    f"**{title}**（{name}，`{rel}`）：最新一届是 {last.get('year')} 年（{last.get('date')}），"
+                    f"**{title}**（{name}，`{s.file}`）：最新一届是 {last['year']} 年（{last.get('date')}），"
                     f"已结束或将在 {horizon} 天内结束，请补充下一届的日期和地点")
             for c in confs:
                 if end_of(c) < today:
                     continue
                 start = span(c)[0]
-                label = f"**{title} {c.get('year')}**（{name}，`{rel}`，`{c.get('id')}`）"
-                near = [d for d in deadlines(c)
-                        if today - dt.timedelta(days=NEAR_AFTER) <= d <= today + dt.timedelta(days=NEAR_BEFORE)]
+                label = f"**{title} {c['year']}**（{name}，`{s.file}`）"
+                near = [x for x in deadlines(c)
+                        if today - dt.timedelta(days=NEAR_AFTER) <= x <= today + dt.timedelta(days=NEAR_BEFORE)]
                 if near and not checked_within(c, today, NEAR_RECHECK_DAYS):
                     add("near", c, min(near), f"{label}：截止时间 {min(near).isoformat()}，请看官方有没有延期")
                     continue
                 if checked_within(c, today, RECHECK_DAYS):
                     continue
                 # only editions due within about a year: an announced ICM 2030 has no date yet, and that is fine
-                if int(c.get("year") or 0) <= today.year + 1 and (is_tbd(c.get("date")) or is_tbd(c.get("place"))):
+                if int(c["year"]) <= today.year + 1 and (is_tbd(c.get("date")) or is_tbd(c.get("place"))):
                     what = "、".join(x for x, v in (("日期", c.get("date")), ("地点", c.get("place"))) if is_tbd(v))
                     add("tbd", c, start or end_of(c), f"{label}：{what}待定，请确认官方是否已公布")
                 elif (start and today + dt.timedelta(days=CALL_FROM) < start <= today + dt.timedelta(days=CALL_TO)
@@ -141,9 +132,9 @@ def scan(curated: str, today: dt.date, horizon: int = 45, min_series: int = 5):
 
 
 def report(items, thin, today) -> str:
-    parts = [f"由 `scripts/check_stale.py` 于 {today.isoformat()} 自动生成。修改对应的 `disciplines/*.yml` 后，"
+    parts = [f"由 `scripts/check_stale.py` 于 {today.isoformat()} 自动生成。改好对应的文件后，"
              "这里会在下一次构建时自动更新；全部处理完后 issue 会自动关闭。\n"
-             "格式说明见 `disciplines/SCHEMA.md`。每一届都请附上官方来源（`source`）。"
+             "格式说明见 `disciplines/README.md`。每一届都请附上官方来源（`source`）。"
              f"核对过、官方还没公布的，在那一届（缺下一届的写在系列上）加 `checked: {today.isoformat()}`，"
              f"{RECHECK_DAYS} 天内不再列出；截稿前后的条目 {NEAR_RECHECK_DAYS} 天后再列出。"]
     for kind, heading in KINDS.items():
@@ -179,7 +170,7 @@ def sync_issue(body: str | None):
 
 def main():
     ap = argparse.ArgumentParser()
-    ap.add_argument("--curated", default=os.path.join(ROOT, "disciplines"))
+    ap.add_argument("--curated", default=curated.CURATED)
     ap.add_argument("--horizon", type=int, default=45, help="flag series whose last edition ends within N days")
     ap.add_argument("--min-series", type=int, default=5)
     ap.add_argument("--github-issue", action="store_true", help="create/update/close the tracking issue via gh")

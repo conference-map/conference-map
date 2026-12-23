@@ -1,0 +1,12 @@
+name: 人文社科
+name_en: Social Sciences & Humanities
+short_en: Social Sciences
+order: 90
+subs:
+  PSY: {zh: "心理学", en: "Psychology"}
+  SOC: {zh: "社会学", en: "Sociology"}
+  POL: {zh: "政治与国际关系", en: "Political Science & International Relations"}
+  COMM: {zh: "传播学", en: "Communication"}
+  EDU: {zh: "教育学", en: "Education"}
+  LING: {zh: "语言学", en: "Linguistics"}
+  HUM: {zh: "文史哲", en: "Humanities"}

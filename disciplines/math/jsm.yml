@@ -1,0 +1,22 @@
+title: JSM
+title_zh: 联合统计会议
+description: Joint Statistical Meetings
+society: American Statistical Association
+sub: STAT
+tier: 1
+link: https://www.amstat.org/meetings/joint-statistical-meetings
+confs:
+  - year: 2026
+    date: August 1-6, 2026
+    place: Boston, Massachusetts, USA
+    link: https://ww2.amstat.org/meetings/jsm/2026/conferenceinfo.cfm
+    source: https://ww2.amstat.org/meetings/jsm/2026/onlineprogram/index.cfm
+  - year: 2027
+    date: August 8-12, 2027
+    place: McCormick Place, Chicago, Illinois, USA
+    link: https://ww2.amstat.org/meetings/jsm/2027/
+    source: https://ww2.amstat.org/meetings/jsm/2027/submissions.cfm
+    timezone: America/New_York
+    timeline:
+      - abstract_deadline: '2027-02-01 23:59:00'
+        comment: Abstracts for all session types

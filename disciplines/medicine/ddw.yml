@@ -1,0 +1,23 @@
+title: DDW
+title_zh: 美国消化疾病周
+description: Digestive Disease Week
+society: AASLD, AGA, ASGE and SSAT
+sub: GI
+tier: 1
+link: https://ddw.org/
+confs:
+  - year: 2026
+    date: May 2-5, 2026
+    place: McCormick Place, Chicago, Illinois, USA
+    link: https://ddw.org/
+    source: https://news.ddw.org/news/mark-your-calendar-dates-for-ddw-2026-you-need-to-know/
+  - year: 2027
+    date: May 15-18, 2027
+    place: Washington, D.C., USA
+    link: https://ddw.org/
+    source: https://news.ddw.org/news/save-the-date-for-ddw-2027/
+    checked: 2026-12-07
+    timezone: America/New_York
+    timeline:
+      - abstract_deadline: '2026-12-02 21:00:00'
+        comment: General abstract submission

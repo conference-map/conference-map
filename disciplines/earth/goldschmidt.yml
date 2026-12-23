@@ -1,0 +1,29 @@
+title: Goldschmidt
+title_zh: Goldschmidt 国际地球化学大会
+description: Goldschmidt Conference (Geochemical Society and European Association of Geochemistry)
+society: Geochemical Society; European Association of Geochemistry
+sub: GEO
+tier: 1
+link: https://goldschmidt.info/
+confs:
+  - year: 2026
+    date: July 12-17, 2026
+    place: Palais des congrès de Montréal, Montreal, Quebec, Canada
+    link: https://conf.goldschmidt.info/goldschmidt/2026/meetingapp.cgi
+    source: https://geochemsoc.org/events/goldschmidt-conference
+  - year: 2027
+    date: July 11-16, 2027
+    place: Palais des Congrès de Paris, Paris, France
+    link: https://conf.goldschmidt.info/goldschmidt/2027/meetingapp.cgi
+    source: https://geochemsoc.org/events/goldschmidt-conference
+    checked: 2026-12-22
+    timezone: unstated
+    timeline:
+      - abstract_deadline: '2027-02-25'
+        comment: Abstract submission
+        source: https://www.eag.org/events/conferences/
+  - year: 2028
+    date: July 9-14, 2028
+    place: Tokyo International Forum, Tokyo, Japan
+    link: https://geochemsoc.org/news/announcing-goldschmidt-2028
+    source: https://geochemsoc.org/news/announcing-goldschmidt-2028

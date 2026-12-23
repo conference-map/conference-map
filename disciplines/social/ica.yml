@@ -1,0 +1,22 @@
+title: ICA Annual Conference
+title_zh: 国际传播学会年会
+description: International Communication Association Annual Conference
+society: International Communication Association
+sub: COMM
+tier: 1
+link: https://www.icahdq.org/general/custom.asp?page=annual-conference
+confs:
+  - year: 2026
+    date: June 4-8, 2026
+    place: Cape Town International Convention Centre, Cape Town, South Africa
+    link: https://www.icahdq.org/mpage/ICA26
+    source: https://www.icahdq.org/mpage/ICA26
+  - year: 2027
+    date: June 3-7, 2027
+    place: Glasgow, Scotland, United Kingdom
+    link: https://www.icahdq.org/mpage/ICA27-calls-for-papers
+    source: https://cdn.ymaws.com/www.icahdq.org/resource/resmgr/conference/2027/ica27_cfp.pdf
+    timezone: America/New_York
+    timeline:
+      - deadline: '2026-11-02 12:00:00'
+        comment: Paper submission

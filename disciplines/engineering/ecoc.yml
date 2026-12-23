@@ -1,0 +1,29 @@
+title: ECOC
+title_zh: 欧洲光通信会议
+description: European Conference on Optical Communication
+society: ECOC Steering Committee
+sub: PHOT
+tier: 2
+link: https://www.ecocexhibition.com/future-dates/
+confs:
+  - year: 2026
+    date: September 20-24, 2026
+    place: FYCMA, Málaga, Spain
+    link: https://www.ecoc2026.org/ECOC2026
+    source: https://www.ecoc2026.org/ECOC2026
+  - year: 2027
+    date: October 10-14, 2027
+    place: MiCo Milano Convention Centre, Milan, Italy
+    link: https://www.ecocexhibition.com/future-dates/
+    source: https://www.ecocexhibition.com/future-dates/
+    checked: 2026-12-22
+    timezone: unstated
+    timeline:
+      - deadline: '2027-04-25'
+        comment: Regular and demo papers
+        source: https://ecoc2027.org/important-dates/
+  - year: 2028
+    date: September 24-28, 2028
+    place: Rotterdam Ahoy Convention Centre, Rotterdam, Netherlands
+    link: https://www.ecocexhibition.com/future-dates/
+    source: https://www.ecocexhibition.com/future-dates/

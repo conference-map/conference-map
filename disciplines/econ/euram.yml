@@ -1,0 +1,18 @@
+title: EURAM Conference
+title_zh: 欧洲管理学会年会
+description: European Academy of Management Annual Conference
+society: European Academy of Management
+sub: MGT
+tier: 2
+link: https://euram.academy/euram?service=euramEvents
+confs:
+  - year: 2027
+    date: June 22-25, 2027
+    place: Vrije Universiteit Amsterdam, Amsterdam, Netherlands
+    link: https://conferences.euram.academy/2027conference/
+    source: https://conferences.euram.academy/2027conference/call-for-papers-2/
+    checked: 2026-12-03
+    timezone: Europe/Brussels
+    timeline:
+      - deadline: '2027-01-12 13:00:00'
+        comment: Full papers; the calendar (https://conferences.euram.academy/2027conference/) says 2 pm CEST, the call 2 pm Belgian time, and the earlier, 2 pm CEST, is 13:00 in Brussels in January

@@ -1,0 +1,32 @@
+title: GSA Connects
+title_zh: 美国地质学会年会
+description: Geological Society of America Annual Meeting (GSA Connects)
+society: Geological Society of America
+sub: GEO
+tier: 1
+link: https://connects.geosociety.org/
+confs:
+  - year: 2026
+    date: October 11-14, 2026
+    place: Colorado Convention Center, Denver, Colorado, USA
+    link: https://connects.geosociety.org/
+    source: https://www.geosociety.org/news/media-invitation-gsa-connects-2026-cover-the-conversations-shaping-the-future-of-earth-science
+  - year: 2027
+    date: October 17-20, 2027
+    place: Montréal, Quebec, Canada
+    link: https://connects.geosociety.org/future-meetings
+    source: https://connects.geosociety.org/future-meetings
+    checked: 2026-12-22
+    timezone: unstated
+    timeline:
+      - abstract_deadline: '2027-05-18'
+        comment: Early decision abstracts
+        source: https://connects.geosociety.org/
+      - abstract_deadline: '2027-08-05'
+        comment: Regular abstracts
+        source: https://connects.geosociety.org/
+  - year: 2028
+    date: October 8-11, 2028
+    place: Portland, Oregon, USA
+    link: https://connects.geosociety.org/future-meetings
+    source: https://connects.geosociety.org/future-meetings

@@ -1,0 +1,20 @@
+title: APS DPP
+title_zh: 美国物理学会等离子体物理分会年会
+description: Annual Meeting of the APS Division of Plasma Physics
+society: American Physical Society
+sub: PLASMA
+tier: 1
+link: https://engage.aps.org/dpp/meetings/annual-meeting
+confs:
+  - year: 2026
+    date: November 2-6, 2026
+    place: Hilton Chicago, Chicago, Illinois, USA
+    link: https://www.aps.org/events/2026/68th-annual-meeting-dpp-gec
+    source: https://engage.aps.org/dpp/meetings/annual-meeting
+  # The DPP abstract submission page still covers the 2026 meeting: https://engage.aps.org/dpp/meetings/annual-meeting/abstract-submission
+  - year: 2027
+    date: November 15-19, 2027
+    place: Louisville, Kentucky, USA
+    link: https://www.aps.org/events/2027/division-plasma-physics-meeting-2027
+    source: https://www.aps.org/events/2027/division-plasma-physics-meeting-2027
+    checked: 2026-12-22

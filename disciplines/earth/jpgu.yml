@@ -1,0 +1,24 @@
+# 2026 was the JpGU-AGU Joint Meeting.
+title: JpGU Meeting
+title_zh: 日本地球惑星科学联合会大会
+description: Japan Geoscience Union Meeting
+society: Japan Geoscience Union
+sub: GEN
+tier: 2
+link: https://www.jpgu.org/en/
+confs:
+  - year: 2026
+    date: May 24-29, 2026
+    place: Makuhari Messe, Chiba, Japan
+    link: https://www.jpgu.org/meeting_e2026/
+    source: https://www.jpgu.org/meeting_e2026/about.php
+  - year: 2027
+    date: May 23-28, 2027
+    place: Makuhari Messe, Chiba, Japan
+    link: https://www.jpgu.org/meeting_e2027/
+    source: https://www.jpgu.org/meeting_e2027/about.php
+    timezone: Asia/Tokyo
+    timeline:
+      - abstract_deadline: '2027-02-16 17:00:00'
+        comment: Abstract submission; the early deadline, with a lower fee, is February 3, 23:59 JST
+        source: https://www.jpgu.org/meeting_e2027/submission.php

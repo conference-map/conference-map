@@ -1,0 +1,26 @@
+title: ASCO Annual Meeting
+title_zh: 美国临床肿瘤学会年会
+description: American Society of Clinical Oncology Annual Meeting
+society: American Society of Clinical Oncology
+sub: ONC
+tier: 1
+link: https://www.asco.org/annual-meeting
+confs:
+  - year: 2026
+    date: May 29-June 2, 2026
+    place: McCormick Place, Chicago, Illinois, USA
+    link: https://www.asco.org/annual-meeting
+    source: https://www.asco.org/about-asco/press-center/news-releases/new-research-highlights-lifestyle-treatment-strategies-2026-annual-meeting
+    timezone: America/New_York
+    timeline:
+      - abstract_deadline: '2026-01-27 23:59:59'
+        comment: Abstract submission
+  - year: 2027
+    date: June 4-8, 2027
+    place: McCormick Place, Chicago, Illinois, USA
+    link: https://www.asco.org/annual-meeting
+    source: https://asco.confex.com/asco/2027/cfp.cgi
+    timezone: UTC
+    timeline:
+      - abstract_deadline: '2027-01-26 23:59:59'
+        comment: Abstract submission; the submission system says 11:59 PM UTC, the asco.org overview 11:59 PM ET, and the earlier is listed

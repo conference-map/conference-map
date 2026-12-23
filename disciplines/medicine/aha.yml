@@ -1,0 +1,29 @@
+title: AHA Scientific Sessions
+title_zh: 美国心脏协会科学年会
+description: American Heart Association Scientific Sessions
+society: American Heart Association
+sub: CARD
+tier: 1
+link: https://professional.heart.org/en/meetings/scientific-sessions
+confs:
+  - year: 2026
+    date: November 6-9, 2026
+    place: McCormick Place, Chicago, Illinois, USA
+    link: https://professional.heart.org/en/meetings/scientific-sessions
+    source: https://professional.heart.org/en/-/media/PHD-Files/Meetings/Scientific-Sessions/2026/Abstract-docs/AHA26-General-Abstract-Submission-Guidelines-2026.pdf
+    timezone: America/Chicago
+    timeline:
+      - abstract_deadline: '2026-06-08 18:00:00'
+        comment: Abstract submission; extended
+  # January 4, 2027 is the deadline for session ideas; no abstract deadline is listed: https://professional.heart.org/en/meetings/scientific-sessions
+  - year: 2027
+    date: November 5-8, 2027
+    place: Thomas M. Menino Convention & Exhibition Center, Boston, Massachusetts, USA
+    link: https://professional.heart.org/en/meetings/scientific-sessions
+    source: https://exhibitatsessions.org/scientific-sessions/future-meetings/
+    checked: 2026-12-22
+  - year: 2028
+    date: November 10-13, 2028
+    place: Ernest N. Morial Convention Center, New Orleans, Louisiana, USA
+    link: https://professional.heart.org/en/meetings/scientific-sessions
+    source: https://exhibitatsessions.org/scientific-sessions/future-meetings/

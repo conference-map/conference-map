@@ -1,0 +1,22 @@
+title: ASM Microbe
+title_zh: 美国微生物学会年会
+description: ASM Microbe, the annual meeting of the American Society for Microbiology
+society: American Society for Microbiology
+sub: MICRO
+tier: 1
+link: https://asm.org/events/asm-microbe/home
+confs:
+  - year: 2026
+    date: June 4-7, 2026
+    place: Walter E. Washington Convention Center, Washington, DC, USA
+    link: https://asm.org/events/asm-microbe/home
+    source: https://asm.org/articles/2026/july/synthetic-biology-sheds-light-on-microbial-evoluti
+  - year: 2027
+    date: June 22-25, 2027
+    place: McCormick Place West, Chicago, Illinois, USA
+    link: https://asm.org/events/asm-microbe/home
+    source: https://asm.org/events/asm-microbe/home
+    timezone: America/New_York
+    timeline:
+      - abstract_deadline: '2027-01-20 14:00:00'
+        comment: Regular abstracts

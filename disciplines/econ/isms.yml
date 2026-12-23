@@ -1,0 +1,23 @@
+title: ISMS Marketing Science Conference
+title_zh: 营销科学年会
+description: INFORMS Society for Marketing Science (ISMS) Marketing Science Conference
+society: INFORMS Society for Marketing Science
+sub: MKT
+tier: 2
+link: https://connect.informs.org/isms/conferences/marketing-science-conference
+confs:
+  # The conference submission page was inaccessible. The ISMS December newsletter publishes the call below.
+  - year: 2027
+    date: June 24-26, 2027
+    place: Sheraton Seattle, Seattle, Washington, USA
+    link: https://www.informs.org/Meetings-Conferences/INFORMS-Conference-Calendar/2027-ISMS-Marketing-Science-Conference
+    source: https://www.informs.org/Meetings-Conferences/INFORMS-Conference-Calendar/2027-ISMS-Marketing-Science-Conference
+    checked: 2026-12-22
+    timezone: unstated
+    timeline:
+      - deadline: '2027-02-17'
+        comment: Full papers
+        source: https://mailchi.mp/mcp.ucr.edu/december-2026-isms-newsletter-14213001
+      - abstract_deadline: '2027-02-17'
+        comment: Extended abstracts
+        source: https://mailchi.mp/mcp.ucr.edu/december-2026-isms-newsletter-14213001

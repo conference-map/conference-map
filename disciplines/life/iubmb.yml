@@ -1,0 +1,20 @@
+# Every three years.
+title: IUBMB Congress
+title_zh: 国际生物化学与分子生物学大会
+description: Congress of the International Union of Biochemistry and Molecular Biology
+society: International Union of Biochemistry and Molecular Biology
+sub: CELL
+tier: 2
+link: https://iubmb.org/
+confs:
+  - year: 2027
+    date: September 19-23, 2027
+    place: Cape Town International Convention Centre, Cape Town, South Africa
+    link: https://www.iubmbcongress2027.co.za/
+    source: https://www.iubmbcongress2027.co.za/
+    checked: 2026-12-22
+    timezone: unstated
+    timeline:
+      - abstract_deadline: '2027-02-12'
+        comment: Congress abstracts
+        source: https://www.iubmbcongress2027.co.za/abstracts/

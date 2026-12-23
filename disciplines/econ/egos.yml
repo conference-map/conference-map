@@ -1,0 +1,24 @@
+title: EGOS Colloquium
+title_zh: 欧洲组织研究学会年会
+description: European Group for Organizational Studies Colloquium
+society: European Group for Organizational Studies
+sub: MGT
+tier: 2
+link: https://www.egos.org/home
+confs:
+  - year: 2027
+    date: July 8-10, 2027
+    place: University of Liverpool Management School, Liverpool, UK
+    link: https://www.egos.org/2027_Liverpool/CALL_for_short_papers
+    source: https://www.egos.org/2027_Liverpool/CALL_for_short_papers
+    checked: 2026-12-03
+    timezone: Europe/Berlin
+    timeline:
+      - abstract_deadline: '2027-01-15 12:00:00'
+        comment: Short paper of about 3,000 words; full papers of accepted submissions follow in June
+  - year: 2028
+    date: July 6-8, 2028
+    place: ZHAW School of Management and Law, Winterthur, Switzerland
+    link: https://www.egos.org/2028_Winterthur/CALL_for_Sub-Themes
+    source: https://www.egos.org/egos/about_egos/Would_you_like_to_organize_an_EGOS_Colloquium
+    checked: 2026-12-03

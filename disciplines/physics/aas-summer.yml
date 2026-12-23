@@ -1,0 +1,25 @@
+title: AAS Summer Meeting
+title_zh: 美国天文学会夏季会议
+description: Summer Meeting of the American Astronomical Society
+society: American Astronomical Society
+sub: ASTRO
+tier: 2
+link: https://aas.org/meetings
+confs:
+  - year: 2026
+    date: June 14-18, 2026
+    place: Pasadena Convention Center, Pasadena, California, USA
+    link: https://aas.org/meetings/aas248
+    source: https://aas.org/meetings/aas248
+  # No AAS 250 abstract deadline was found in the AAS meetings listing or the board update: https://aas.org/meetings and https://aas.org/board-trustees-meeting-highlights
+  - year: 2027
+    date: June 21-25, 2027
+    place: Online
+    link: https://aas.org/meetings/future-aas-meetings
+    source: https://aas.org/meetings/future-aas-meetings
+    checked: 2026-12-22
+  - year: 2028
+    date: June 11-15, 2028
+    place: Monona Terrace, Madison, Wisconsin, USA
+    link: https://aas.org/meetings/future-aas-meetings
+    source: https://aas.org/meetings/future-aas-meetings

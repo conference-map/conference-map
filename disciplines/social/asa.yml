@@ -1,0 +1,27 @@
+title: ASA Annual Meeting
+title_zh: 美国社会学会年会
+description: American Sociological Association Annual Meeting
+society: American Sociological Association
+sub: SOC
+tier: 1
+link: https://www.asanet.org/annual-meeting/future-annual-meetings1/
+confs:
+  - year: 2026
+    date: August 7-11, 2026
+    place: New York, New York, USA
+    link: https://www.asanet.org/annual-meeting/previous-annual-meetings-2/
+    source: https://www.asanet.org/annual-meeting/previous-annual-meetings-2/
+  - year: 2027
+    date: August 6-10, 2027
+    place: Chicago, Illinois, USA
+    link: https://www.asanet.org/annual-meeting/2027-annual-meeting-overview/
+    source: https://www.asanet.org/annual-meeting/2027-annual-meeting-overview/
+    timezone: America/New_York
+    timeline:
+      - abstract_deadline: '2027-02-25 23:59:59'
+        comment: Full paper or extended abstract submission
+  - year: 2028
+    date: August 11-15, 2028
+    place: Baltimore, Maryland, USA
+    link: https://www.asanet.org/annual-meeting/future-annual-meetings1/
+    source: https://www.asanet.org/annual-meeting/future-annual-meetings1/

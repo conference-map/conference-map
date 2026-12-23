@@ -1,0 +1,32 @@
+title: Evolution Meeting
+title_zh: 进化生物学联合年会
+description: Evolution, the joint annual meeting of the Society for the Study of Evolution, the American Society of Naturalists and the Society of Systematic Biologists
+society: Society for the Study of Evolution; American Society of Naturalists; Society of Systematic Biologists
+sub: EVO
+tier: 1
+link: https://www.evolutionmeetings.org/
+confs:
+  - year: 2026
+    date: June 20-24, 2026
+    place: Cleveland, Ohio, USA
+    link: https://www.systbio.org/evolution-2026.html
+    source: https://www.systbio.org/meetings.html
+  - year: 2027
+    date: June 25-29, 2027
+    place: Puerto Rico Convention Center, San Juan, Puerto Rico, USA
+    link: https://www.evolutionmeetings.org/
+    source: https://www.evolutionmeetings.org/
+    checked: 2026-12-22
+    timezone: unstated
+    timeline:
+      - abstract_deadline: '2027-04-01'
+        comment: Virtual and Hamilton & Mayr talks
+      - abstract_deadline: '2027-05-01'
+        comment: In-person talks
+      - abstract_deadline: '2027-06-01'
+        comment: Posters
+  - year: 2028
+    date: June 24-28, 2028
+    place: Tacoma, Washington, USA
+    link: https://www.evolutionmeetings.org/past--future-meetings.html
+    source: https://www.evolutionmeetings.org/past--future-meetings.html

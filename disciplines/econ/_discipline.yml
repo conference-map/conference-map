@@ -1,0 +1,12 @@
+name: 经济管理
+name_en: Economics & Management
+short_en: Economics
+order: 80
+subs:
+  ECON: {zh: "经济学", en: "Economics"}
+  FIN: {zh: "金融学", en: "Finance"}
+  ACC: {zh: "会计学", en: "Accounting"}
+  MGT: {zh: "管理学", en: "Management"}
+  MKT: {zh: "市场营销", en: "Marketing"}
+  OM: {zh: "运营与管理科学", en: "Operations & Management Science"}
+  IS: {zh: "信息系统", en: "Information Systems"}

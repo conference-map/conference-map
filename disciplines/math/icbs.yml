@@ -1,0 +1,20 @@
+title: ICBS
+title_zh: 国际基础科学大会
+description: International Congress of Basic Science
+society: Beijing Institute of Mathematical Sciences and Applications (BIMSA)
+sub: GEN
+tier: 2
+link: https://www.icbs.cn/
+confs:
+  - year: 2026
+    date: August 9-21, 2026
+    place: Beijing, China
+    link: https://www.bimsa.cn/research_detail/ICBS2026.html
+    source: https://www.bimsa.cn/news/info/ICBS2026.html
+  # The ICBS website lists the 2026 congress. No 2027 dates or location were found.
+  - year: 2027
+    date: TBD
+    place: TBD
+    link: https://www.icbs.cn/
+    source: https://www.icbs.cn/
+    checked: 2026-12-02

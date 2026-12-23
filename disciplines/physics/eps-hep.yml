@@ -1,0 +1,21 @@
+# Biennial (odd years), alternating with ICHEP.
+title: EPS-HEP
+title_zh: 欧洲物理学会高能物理大会
+description: European Physical Society Conference on High Energy Physics
+society: European Physical Society, High Energy and Particle Physics Division
+sub: HEP
+tier: 2
+link: https://eps-hepp.web.cern.ch/
+confs:
+  # The conference site lists a 2027-07-26 start, while Indico lists 2027-07-25. https://www.eps-hep2027.eu/registration.html and https://indico.cern.ch/event/1748914/overview
+  - year: 2027
+    date: July 26-30, 2027
+    place: University of Bucharest, Bucharest, Romania
+    link: https://indico.cern.ch/event/1748914/
+    source: https://eps-hepp.web.cern.ch/
+    checked: 2026-12-22
+    timezone: unstated
+    timeline:
+      - abstract_deadline: '2027-04-29'
+        comment: Conference abstracts
+        source: https://www.eps-hep2027.eu/registration.html

@@ -1,0 +1,19 @@
+title: EEA-ESEM Congress
+title_zh: 欧洲经济学会年会暨计量经济学会欧洲会议
+description: European Economic Association Annual Congress and European Meeting of the Econometric Society
+society: European Economic Association and the Econometric Society
+sub: ECON
+tier: 1
+link: https://eeassoc.org/congress
+confs:
+  - year: 2027
+    date: August 23-27, 2027
+    place: Prague University of Economics and Business, Prague, Czech Republic
+    link: https://eeassoc.org/events/eea-esem-prague-2027
+    source: https://eeassoc.org/events/eea-esem-prague-2027
+    checked: 2026-12-03
+    timezone: America/Los_Angeles
+    timeline:
+      - deadline: '2027-02-23 23:59:59'
+        comment: Full papers
+        source: https://www.eea-esem-congresses.org/submit-your-paper

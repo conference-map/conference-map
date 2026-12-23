@@ -1,0 +1,18 @@
+title: EMAC Annual Conference
+title_zh: 欧洲市场营销学会年会
+description: Annual Conference of the European Marketing Academy
+society: European Marketing Academy
+sub: MKT
+tier: 2
+link: https://www.emac.academy/emac-spring-conference/
+confs:
+  - year: 2027
+    date: May 25-28, 2027
+    place: Luiss Guido Carli University, Rome, Italy
+    link: https://emac2027.org/
+    source: https://emac2027.org/
+    checked: 2026-12-07
+    timezone: Europe/Rome
+    timeline:
+      - deadline: '2026-12-01 16:00:00'
+        comment: Competitive papers

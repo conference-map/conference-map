@@ -1,0 +1,28 @@
+title: ESA Annual Meeting
+title_zh: 美国生态学会年会
+description: Ecological Society of America Annual Meeting
+society: Ecological Society of America
+sub: EVO
+tier: 1
+link: https://esa.org/events/meetings/future-esa-meetings/
+confs:
+  - year: 2026
+    date: July 26-31, 2026
+    place: Salt Palace Convention Center, Salt Lake City, Utah, USA
+    link: https://esa.org/saltlake2026/
+    source: https://esa.org/events/meetings/past-annual-meetings/
+  - year: 2027
+    date: July 25-30, 2027
+    place: Metro Toronto Convention Centre, Toronto, Ontario, Canada
+    link: https://esa.org/toronto2027/
+    source: https://esa.org/toronto2027/
+    timezone: America/New_York
+    timeline:
+      - abstract_deadline: '2027-02-18 17:00:00'
+        comment: Contributed abstracts; ESA states that all its annual meeting deadlines are 5:00 PM Eastern
+        source: https://esa.org/toronto2027/program/important-dates/
+  - year: 2028
+    date: August 6-11, 2028
+    place: Oregon Convention Center, Portland, Oregon, USA
+    link: https://esa.org/events/meetings/future-esa-meetings/
+    source: https://esa.org/events/meetings/future-esa-meetings/

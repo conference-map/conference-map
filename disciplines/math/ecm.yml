@@ -1,0 +1,15 @@
+title: ECM
+title_zh: 欧洲数学大会
+description: European Congress of Mathematics
+society: European Mathematical Society
+sub: PURE
+tier: 2
+link: https://www.euromathsoc.org/ecm
+confs:
+  # Dates from the organisers' interim website; the EMS pages name only the city so far
+  # (https://euromathsoc.org/news/bologna-will-host-the-10th-edition-of-the-european-congress-of-mathematics-in-2028!-120).
+  - year: 2028
+    date: July 17-21, 2028
+    place: Bologna, Italy
+    link: https://sites.google.com/view/bo-ecm2028/home
+    source: https://sites.google.com/view/bo-ecm2028/home

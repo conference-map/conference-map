@@ -1,0 +1,32 @@
+title: AMS Annual Meeting
+title_zh: 美国气象学会年会
+description: American Meteorological Society Annual Meeting
+society: American Meteorological Society
+sub: ATM
+tier: 1
+link: https://www.ametsoc.org/ams/meetings-events/upcoming-meetings/annual-meeting/
+confs:
+  - year: 2026
+    date: January 25-29, 2026
+    place: Houston, Texas, USA
+    link: https://annual.ametsoc.org/2026/
+    source: https://annual.ametsoc.org/2026/
+  - year: 2027
+    date: January 10-14, 2027
+    place: Denver, Colorado, USA
+    link: https://annual.ametsoc.org/2027/
+    source: https://annual.ametsoc.org/2027/
+    checked: 2026-12-22
+    timezone: America/New_York
+    timeline:
+      - abstract_deadline: '2026-08-11 23:59:00'
+        comment: General abstracts
+        source: https://annual.ametsoc.org/2027/program-events/conferences-and-symposia/26th-conference-on-artificial-intelligence-for-environmental-science/
+      - abstract_deadline: '2026-09-03 17:00:00'
+        comment: Student conference poster abstracts
+        source: https://annual.ametsoc.org/2027/program-events/conferences-and-symposia/26th-annual-student-conference/
+  - year: 2028
+    date: January 30-February 3, 2028
+    place: Baltimore, Maryland, USA
+    link: https://www.ametsoc.org/ams/meetings-events/upcoming-meetings/annual-meeting/
+    source: https://www.ametsoc.org/ams/meetings-events/upcoming-meetings/annual-meeting/

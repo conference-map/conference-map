@@ -1,0 +1,31 @@
+title: ISA Annual Convention
+title_zh: 国际研究协会年会
+description: International Studies Association Annual Convention
+society: International Studies Association
+sub: POL
+tier: 2
+link: https://www.isanet.org/Conferences/Upcoming
+confs:
+  - year: 2026
+    date: March 22-25, 2026
+    place: Greater Columbus Convention Center, Columbus, Ohio, USA
+    link: https://www.isanet.org/Conferences/ISA2026
+    source: https://www.isanet.org/Conferences/ISA2026
+    timezone: America/New_York
+    timeline:
+      - abstract_deadline: '2025-06-01 23:59:59'
+        comment: Proposal submission
+  - year: 2027
+    date: March 21-24, 2027
+    place: Atlanta, Georgia, USA
+    link: https://www.isanet.org/Conferences/ISA2027
+    source: https://www.isanet.org/News/ID/6696/ISA-2027-Convention--Preliminary-Program-Launched
+    timezone: America/New_York
+    timeline:
+      - abstract_deadline: '2026-06-01 23:59:59'
+        comment: Proposal submission
+  - year: 2028
+    date: March 1-4, 2028
+    place: New Orleans, Louisiana, USA
+    link: https://www.isanet.org/Conferences/Upcoming
+    source: https://www.isanet.org/Conferences/Upcoming

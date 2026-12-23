@@ -1,0 +1,8 @@
+name: 工程技术
+name_en: Engineering
+order: 70
+subs:
+  IC: {zh: "集成电路与器件", en: "Circuits & Devices"}
+  PHOT: {zh: "光电、微波与通信", en: "Photonics, Microwaves & Communications"}
+  EE: {zh: "电力与能源", en: "Power & Energy"}
+  CTRL: {zh: "控制", en: "Control"}

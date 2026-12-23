@@ -1,0 +1,20 @@
+# Every three years.
+title: ECI
+title_zh: 欧洲免疫学大会
+description: European Congress of Immunology (European Federation of Immunological Societies)
+society: European Federation of Immunological Societies
+sub: IMM
+tier: 2
+link: https://www.efis.org/events/eci
+confs:
+  - year: 2027
+    date: September 5-8, 2027
+    place: Fortezza da Basso, Florence, Italy
+    link: https://eci2027.org/
+    source: https://www.efis.org/events/eci
+    checked: 2026-12-22
+    timezone: unstated
+    timeline:
+      - abstract_deadline: '2027-03-15'
+        comment: Oral and poster abstracts
+        source: https://eci2027.org/wp-content/uploads/2026/12/ABSTRACT-SUBMISSION-GUIDELINES-ECI-2027_-OK-3-12.pdf#page=1

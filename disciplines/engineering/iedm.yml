@@ -1,0 +1,30 @@
+title: IEDM
+title_zh: 国际电子器件会议
+description: IEEE International Electron Devices Meeting
+society: IEEE Electron Devices Society
+sub: IC
+tier: 1
+link: https://ieee-iedm.org/
+confs:
+  - year: 2026
+    date: December 12-16, 2026
+    place: Hilton San Francisco Union Square, San Francisco, California, USA
+    link: https://ieee-iedm.org/
+    source: https://ieee-iedm.org/wp-content/uploads/2026/07/IEDM-2026-Call-for-Papers-FINAL.pdf
+    timezone: America/Los_Angeles
+    timeline:
+      - deadline: '2026-07-19 23:59:59'
+        comment: Paper submission; extended from 2026-07-16
+        source: https://ieee-iedm.org/submission-details/
+  # The paper submission deadlines are still for IEDM 2026: https://ieee-iedm.org/submission-details/
+  - year: 2027
+    date: December 4-8, 2027
+    place: Hilton San Francisco Union Square, San Francisco, California, USA
+    link: https://ieee-iedm.org/about/future-conferences/
+    source: https://ieee-iedm.org/about/future-conferences/
+    checked: 2026-12-22
+  - year: 2028
+    date: December 2-6, 2028
+    place: Hilton San Francisco Union Square, San Francisco, California, USA
+    link: https://ieee-iedm.org/about/future-conferences/
+    source: https://ieee-iedm.org/about/future-conferences/

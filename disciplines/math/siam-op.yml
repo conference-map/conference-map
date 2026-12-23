@@ -1,0 +1,15 @@
+# SIAM names 2029 as the next conference year. No dates or location were found: https://www.siam.org/programs-initiatives/prizes-awards/activity-group-prizes/siam-activity-group-on-optimization-best-paper-prize/
+title: SIAM OP
+title_zh: 美国工业与应用数学学会优化会议
+description: SIAM Conference on Optimization
+society: Society for Industrial and Applied Mathematics
+sub: OPT
+tier: 2
+link: https://www.siam.org/get-involved/connect-with-a-community/activity-groups/optimization/
+checked: 2026-12-02
+confs:
+  - year: 2026
+    date: June 2-5, 2026
+    place: University of Edinburgh, Edinburgh, UK
+    link: https://www.siam.org/conferences-events/siam-conferences/op26/
+    source: https://www.siam.org/conferences-events/siam-conferences/op26/

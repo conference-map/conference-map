@@ -1,0 +1,20 @@
+title: ISMP
+title_zh: 国际数学规划大会
+description: International Symposium on Mathematical Programming
+society: Mathematical Optimization Society
+sub: OPT
+tier: 1
+link: https://www.mathopt.org/
+confs:
+  - year: 2027
+    date: July 25-30, 2027
+    place: Amsterdam, Netherlands
+    link: https://ismp2027.mathopt.nl/
+    source: https://ismp2027.mathopt.nl/
+    checked: 2026-12-22
+    timezone: unstated
+    timeline:
+      - abstract_deadline: '2027-01-15'
+        comment: Contributed talk abstracts
+      - abstract_deadline: '2027-03-01'
+        comment: Invited talk abstracts

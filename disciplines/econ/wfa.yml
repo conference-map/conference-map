@@ -1,0 +1,25 @@
+title: WFA Annual Meeting
+title_zh: 美国西部金融学会年会
+description: Western Finance Association Annual Meeting
+society: Western Finance Association
+sub: FIN
+tier: 1
+link: https://westernfinance.org/conference/
+confs:
+  - year: 2027
+    date: June 27-30, 2027
+    place: Grand Hyatt Indian Wells Resort & Villas, Indian Wells, California, USA
+    link: https://westernfinance.org/conference/
+    source: https://westernfinance.org/conference/
+    checked: 2026-12-03
+    timezone: America/Los_Angeles
+    timeline:
+      - deadline: '2026-11-18 23:59:00'
+        comment: Paper submission
+        source: https://westernfinance.org/submit-a-paper/
+  - year: 2028
+    date: June 18-21, 2028
+    place: Hyatt Regency Seattle, Seattle, Washington, USA
+    link: https://westernfinance.org/future/
+    source: https://westernfinance.org/future/
+    checked: 2026-12-03

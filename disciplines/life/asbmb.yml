@@ -1,0 +1,31 @@
+title: ASBMB Annual Meeting
+title_zh: 美国生物化学与分子生物学学会年会
+description: American Society for Biochemistry and Molecular Biology Annual Meeting
+society: American Society for Biochemistry and Molecular Biology
+sub: CELL
+tier: 2
+link: https://www.asbmb.org/annual-meeting
+confs:
+  - year: 2026
+    date: March 7-10, 2026
+    place: Gaylord National Harbor Resort and Convention Center, National Harbor, Maryland, USA
+    link: https://www.asbmb.org/annual-meeting/2026
+    source: https://www.asbmb.org/annual-meeting/2026
+  - year: 2027
+    date: April 3-6, 2027
+    place: John B. Hynes Veterans Memorial Convention Center, Boston, Massachusetts, USA
+    link: https://www.asbmb.org/annual-meeting
+    source: https://www.asbmb.org/annual-meeting/general-information/future-meetings
+    checked: 2026-12-22
+    timezone: unstated
+    timeline:
+      - abstract_deadline: '2026-10-30'
+        comment: Early-decision abstracts
+        source: https://www.asbmb.org/getmedia/75e7e3f4-fc1e-4cf1-b56a-2699c58117ad/ASBMBToday-2026-Fall.pdf#page=44
+      - abstract_deadline: '2026-12-08 23:59:00'
+        timezone: America/New_York
+        comment: Regular abstracts
+        source: https://www.asbmb.org/annual-meeting/travel-awards/undergraduate-faculty/
+      - abstract_deadline: '2027-01-27'
+        comment: Late-breaking abstracts
+        source: https://www.asbmb.org/getmedia/75e7e3f4-fc1e-4cf1-b56a-2699c58117ad/ASBMBToday-2026-Fall.pdf#page=44

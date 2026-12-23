@@ -1,0 +1,10 @@
+name: 数学与统计
+name_en: Mathematics & Statistics
+short_en: Mathematics
+order: 50
+subs:
+  PURE: {zh: "基础数学", en: "Pure Mathematics"}
+  APPL: {zh: "应用与计算数学", en: "Applied & Computational Mathematics"}
+  STAT: {zh: "统计与概率", en: "Statistics & Probability"}
+  OPT: {zh: "运筹优化", en: "Optimization & Operations Research"}
+  GEN: {zh: "综合", en: "General"}

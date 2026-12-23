@@ -1,0 +1,31 @@
+title: ESC Congress
+title_zh: 欧洲心脏病学会年会
+description: European Society of Cardiology Congress
+society: European Society of Cardiology
+sub: CARD
+tier: 1
+link: https://www.escardio.org/events/congresses/esc-congress/
+confs:
+  - year: 2026
+    date: August 28-31, 2026
+    place: Messe München, Munich, Germany
+    link: https://www.escardio.org/events/congresses/past-congresses/esc-congress-2026/
+    source: https://www.escardio.org/events/congresses/esc-congress/call-for-science/abstracts/rules/
+    timezone: Europe/Paris
+    timeline:
+      - abstract_deadline: '2026-03-01 12:00:00'
+        comment: Abstract submission
+  - year: 2027
+    date: August 27-30, 2027
+    place: Milan, Italy
+    link: https://www.escardio.org/events/congresses/esc-congress/
+    source: https://www.escardio.org/events/congresses/esc-congress/
+    timezone: Europe/Paris
+    timeline:
+      - abstract_deadline: '2027-03-01 12:00:00'
+        comment: Abstract submission; only the date is given for 2027, and in 2026 submission closed at 12:00 noon CET, so that hour is listed until ESC gives one
+  - year: 2028
+    date: August 25-28, 2028
+    place: Paris, France
+    link: https://www.escardio.org/events/congresses/esc-congress/future-destinations/
+    source: https://www.escardio.org/events/congresses/esc-congress/future-destinations/

@@ -1,0 +1,26 @@
+title: ERS Congress
+title_zh: 欧洲呼吸学会年会
+description: European Respiratory Society International Congress
+society: European Respiratory Society
+sub: RESP
+tier: 1
+link: https://www.ersnet.org/congress-and-events/congress/
+confs:
+  - year: 2026
+    date: September 5-9, 2026
+    place: Fira Gran Via, Barcelona, Spain
+    link: https://www.ersnet.org/congress-and-events/congress/
+    source: https://www.ersnet.org/news-and-features/news/registration-opens-for-ers-congress-2026-barcelona/
+    timezone: Europe/Zurich
+    timeline:
+      - abstract_deadline: '2026-02-12 23:59:59'
+        comment: Abstract and clinical case submission
+  - year: 2027
+    date: September 11-14, 2027
+    place: Allianz MiCo, Milan, Italy
+    link: https://www.ersnet.org/congress-and-events/congress/
+    source: https://www.ersnet.org/congress-and-events/congress/abstract-and-clinical-case-submission/
+    timezone: Europe/Zurich
+    timeline:
+      - abstract_deadline: '2027-02-04 23:59:59'
+        comment: Abstract and clinical case submission

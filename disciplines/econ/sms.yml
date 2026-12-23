@@ -1,0 +1,18 @@
+title: SMS Annual Conference
+title_zh: 战略管理学会年会
+description: Strategic Management Society Annual Conference
+society: Strategic Management Society
+sub: MGT
+tier: 2
+link: https://www.strategicmanagement.net/conferences-events/sms-conferences/
+confs:
+  - year: 2027
+    date: October 16-19, 2027
+    place: Sheraton Vancouver Wall Center, Vancouver, British Columbia, Canada
+    link: https://www.strategicmanagement.net/conferences-events/annual-conference-2027/
+    source: https://www.strategicmanagement.net/conferences-events/annual-conference-2027/
+    checked: 2026-12-22
+    timezone: unstated
+    timeline:
+      - abstract_deadline: '2027-02-24'
+        comment: Conference proposals

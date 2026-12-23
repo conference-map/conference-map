@@ -1,0 +1,27 @@
+title: LSA Annual Meeting
+title_zh: 美国语言学会年会
+description: Linguistic Society of America Annual Meeting
+society: Linguistic Society of America
+sub: LING
+tier: 1
+link: https://www.lsadc.org/lsa-annual-meeting
+confs:
+  - year: 2026
+    date: January 8-11, 2026
+    place: New Orleans Marriott, New Orleans, Louisiana, USA
+    link: https://www.lsadc.org/ev_calendar_day.asp?eventid=63&date=1%2F11%2F2026
+    source: https://www.lsadc.org/ev_calendar_day.asp?eventid=63&date=1%2F11%2F2026
+  - year: 2027
+    date: January 6-9, 2027
+    place: San Francisco, California, USA
+    link: https://www.lsadc.org/lsa-annual-meeting
+    source: https://www.lsadc.org/abstracts
+    timezone: America/New_York
+    timeline:
+      - abstract_deadline: '2026-07-09 23:59:59'
+        comment: Papers, posters and Five-Minute Linguist abstracts
+  - year: 2028
+    date: January 5-7, 2028
+    place: Washington Hilton, Washington, DC, USA
+    link: https://www.lsadc.org/content.asp?contentid=335
+    source: https://www.lsadc.org/content.asp?contentid=335

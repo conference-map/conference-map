@@ -1,0 +1,27 @@
+title: EGU General Assembly
+title_zh: 欧洲地球科学联合会大会
+description: European Geosciences Union General Assembly
+society: European Geosciences Union
+sub: GEN
+tier: 1
+link: https://www.egu.eu/meetings/general-assembly/meetings/
+confs:
+  - year: 2026
+    date: May 3-8, 2026
+    place: Austria Center Vienna, Vienna, Austria
+    link: https://www.egu26.eu/
+    source: https://www.egu.eu/meetings/general-assembly/meetings/
+  - year: 2027
+    date: April 4-9, 2027
+    place: Austria Center Vienna, Vienna, Austria
+    link: https://www.egu27.eu/
+    source: https://www.egu27.eu/
+    timezone: Europe/Vienna
+    timeline:
+      - abstract_deadline: '2027-01-12 13:00:00'
+        comment: Abstract submission
+  - year: 2028
+    date: April 23-28, 2028
+    place: Vienna, Austria
+    link: https://www.egu.eu/meetings/general-assembly/meetings/
+    source: https://www.egu.eu/meetings/general-assembly/meetings/

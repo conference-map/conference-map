@@ -1,0 +1,20 @@
+# Biennial (even years). ICHEP 2028: dates from the organisers' Indico page; the ICHEP 2026
+# closing talk had given tentative dates of 19-26 July 2028.
+title: ICHEP
+title_zh: 国际高能物理大会
+description: International Conference on High Energy Physics
+society: International Union of Pure and Applied Physics (IUPAP)
+sub: HEP
+tier: 1
+link: https://ictp-saifr.org/ichep2026/ichep.html
+confs:
+  - year: 2026
+    date: July 30-August 5, 2026
+    place: Natal, Brazil
+    link: https://indico.cern.ch/event/1522800/
+    source: https://indico.cern.ch/event/1522800/overview
+  - year: 2028
+    date: July 20-26, 2028
+    place: Chulalongkorn University, Bangkok, Thailand
+    link: https://indico.cern.ch/event/1751285/
+    source: https://indico.cern.ch/event/1751285/

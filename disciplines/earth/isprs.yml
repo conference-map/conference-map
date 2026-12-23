@@ -1,0 +1,19 @@
+# Every four years until 2026; from 2029 the Congress is held every year.
+title: ISPRS Congress
+title_zh: 国际摄影测量与遥感学会大会
+description: Congress of the International Society for Photogrammetry and Remote Sensing
+society: International Society for Photogrammetry and Remote Sensing
+sub: RS
+tier: 2
+link: https://www.isprs.org/society/congress.aspx
+confs:
+  - year: 2026
+    date: July 4-11, 2026
+    place: Metro Toronto Convention Centre, Toronto, Ontario, Canada
+    link: https://www.isprs2026toronto.com/
+    source: https://www.isprs.org/society/congress.aspx
+  - year: 2029
+    date: TBD
+    place: Sydney, New South Wales, Australia
+    link: https://www.isprs2029.com/
+    source: https://www.isprs.org/news/announcements/

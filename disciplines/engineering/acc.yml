@@ -1,0 +1,25 @@
+title: ACC
+title_zh: 美国控制会议
+description: American Control Conference
+society: American Automatic Control Council (AACC)
+sub: CTRL
+tier: 2
+link: https://a2c2.org/events/acc
+confs:
+  - year: 2026
+    date: May 26-29, 2026
+    place: Hilton New Orleans Riverside, New Orleans, Louisiana, USA
+    link: https://acc2026.a2c2.org/
+    source: https://acc2026.a2c2.org/
+  - year: 2027
+    date: July 7-9, 2027
+    place: Philadelphia Marriott Downtown, Philadelphia, Pennsylvania, USA
+    link: https://acc2027.a2c2.org/
+    source: https://acc2027.a2c2.org/
+    checked: 2026-12-22
+    timezone: unstated
+    timeline:
+      - deadline: '2026-09-11'
+        comment: Joint ACC and L-CSS papers; the invited-session author page gives September 23
+      - deadline: '2026-10-02'
+        comment: ACC papers; extended from 2026-09-25

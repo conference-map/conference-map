@@ -1,0 +1,28 @@
+title: APS Annual Convention
+title_zh: 美国心理科学协会年会
+description: Association for Psychological Science Annual Convention
+society: Association for Psychological Science
+sub: PSY
+tier: 1
+link: https://www.psychologicalscience.org/
+confs:
+  - year: 2026
+    date: May 28-30, 2026
+    place: Barcelona International Convention Centre (CCIB), Barcelona, Spain
+    link: https://www.psychologicalscience.org/conventions/2026-aps-annual-convention
+    source: https://www.psychologicalscience.org/conventions/2026-aps-annual-convention/venue-information
+  - year: 2027
+    date: May 27-30, 2027
+    place: Seattle, Washington, USA
+    link: https://www.psychologicalscience.org/conventions/2027-aps-annual-convention
+    source: https://www.psychologicalscience.org/conventions/2027-aps-annual-convention/call-for-submissions
+    checked: 2026-12-07
+    timezone: America/New_York
+    timeline:
+      - abstract_deadline: '2026-12-03 17:00:00'
+        comment: Submissions; extended
+  - year: 2028
+    date: May 25-28, 2028
+    place: Washington, DC, USA
+    link: https://www.psychologicalscience.org/conventions/archive
+    source: https://www.psychologicalscience.org/conventions/2026-aps-annual-convention/aps-2026-faqs

@@ -1,0 +1,28 @@
+title: ASSA Annual Meeting
+title_zh: 美国经济学年会
+description: Allied Social Science Associations Annual Meeting
+society: American Economic Association
+sub: ECON
+tier: 1
+link: https://www.aeaweb.org/conference/
+confs:
+  - year: 2027
+    date: January 3-5, 2027
+    place: Marriott Marquis, Washington, DC, USA
+    link: https://www.aeaweb.org/conference/2027-general-information
+    source: https://www.aeaweb.org/conference/2027-general-information
+    checked: 2026-12-22
+    timezone: unstated
+    timeline:
+      - abstract_deadline: '2026-04-01'
+        comment: AEA individual papers
+        source: https://www.aeaweb.org/news/member-announcements/2026-feb-17
+      - abstract_deadline: '2026-04-15'
+        comment: AEA complete sessions
+        source: https://www.aeaweb.org/news/member-announcements/2026-feb-17
+  - year: 2028
+    date: January 7-9, 2028
+    place: Atlanta Marriott Marquis, Atlanta, Georgia, USA
+    link: https://www.aeaweb.org/conference/future-annual-meetings
+    source: https://www.aeaweb.org/conference/future-annual-meetings
+    checked: 2026-12-03

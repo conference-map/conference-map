@@ -1,0 +1,27 @@
+title: ATS International Conference
+title_zh: 美国胸科学会国际会议
+description: American Thoracic Society International Conference
+society: American Thoracic Society
+sub: RESP
+tier: 1
+link: https://site.thoracic.org/events/ats-international-conference
+confs:
+  - year: 2026
+    date: May 15-20, 2026
+    place: Orange County Convention Center, Orlando, Florida, USA
+    link: https://site.thoracic.org/events/ats-2026-international-conference
+    source: https://site.thoracic.org/events/ats-2026-international-conference
+  - year: 2027
+    date: May 14-19, 2027
+    place: New Orleans, Louisiana, USA
+    link: https://site.thoracic.org/events/ats-international-conference
+    source: https://site.thoracic.org/conference/program/call-for-scientific-abstracts-and-case-reports
+    timezone: America/New_York
+    timeline:
+      - abstract_deadline: '2026-11-04 17:00:00'
+        comment: Scientific abstracts and case reports
+  - year: 2028
+    date: May 19-24, 2028
+    place: San Francisco, California, USA
+    link: https://site.thoracic.org/conference/attendees/future-conferences
+    source: https://site.thoracic.org/conference/attendees/future-conferences

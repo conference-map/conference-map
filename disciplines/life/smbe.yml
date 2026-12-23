@@ -1,0 +1,24 @@
+# From 2027 the global meeting is held in odd years; even years have regional meetings.
+title: SMBE Annual Meeting
+title_zh: 分子生物学与进化学会年会
+description: Annual Meeting of the Society for Molecular Biology and Evolution
+society: Society for Molecular Biology and Evolution
+sub: EVO
+tier: 2
+link: https://www.smbe.org/
+confs:
+  - year: 2026
+    date: June 28-July 2, 2026
+    place: Tivoli Hotel & Congress Center, Copenhagen, Denmark
+    link: https://smbe2026.org/
+    source: https://smbe2026.org/
+  - year: 2027
+    date: June 20-24, 2027
+    place: Québec City Convention Centre, Québec City, Quebec, Canada
+    link: https://smbe2027.org/
+    source: https://smbe2027.org/
+    timezone: America/Toronto
+    timeline:
+      - abstract_deadline: '2027-02-01 23:59:00'
+        comment: Abstract submission
+        source: https://www.smbe2027.org/abstracts

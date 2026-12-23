@@ -1,0 +1,28 @@
+title: OFC
+title_zh: 光纤通信会议
+description: Optical Fiber Communication Conference and Exhibition
+society: Optica, IEEE Communications Society and IEEE Photonics Society
+sub: PHOT
+tier: 1
+link: https://www.ofcconference.org/
+confs:
+  - year: 2026
+    date: March 15-19, 2026
+    place: Los Angeles Convention Center, Los Angeles, California, USA
+    link: https://www.ofcconference.org/
+    source: https://www.ofcconference.org/news-media/news-releases/2026/ofc-2026-opens-next-week-in-los-angeles-with-sold-out-exhibition-as-ai-driven-network-demand-fuels/
+  - year: 2027
+    date: March 7-11, 2027
+    place: Los Angeles Convention Center, Los Angeles, California, USA
+    link: https://www.ofcconference.org/
+    source: https://www.ofcconference.org/about/
+    timezone: America/New_York
+    timeline:
+      - deadline: '2026-10-20 12:00:00'
+        comment: Abstract and summary submission
+        source: https://www.ofcconference.org/submit-a-paper/author-timeline
+  - year: 2028
+    date: March 26-30, 2028
+    place: Los Angeles Convention Center, Los Angeles, California, USA
+    link: https://www.ofcconference.org/about/
+    source: https://www.ofcconference.org/about/

@@ -1,0 +1,28 @@
+title: ESMO Congress
+title_zh: 欧洲肿瘤内科学会年会
+description: European Society for Medical Oncology Congress
+society: European Society for Medical Oncology
+sub: ONC
+tier: 1
+link: https://www.esmo.org/meeting-calendar
+confs:
+  - year: 2026
+    date: October 23-27, 2026
+    place: IFEMA Madrid, Madrid, Spain
+    link: https://www.esmo.org/meeting-calendar/esmo-congress-2026
+    source: https://www.esmo.org/meeting-calendar/esmo-congress-2026
+  # esmo.org shows its text only in a browser; a script sees the footer.
+  - year: 2027
+    date: September 17-21, 2027
+    place: Fira Barcelona Gran Via, Barcelona, Spain
+    link: https://www.esmo.org/meeting-calendar/esmo-congress-2027
+    source: https://www.esmo.org/meeting-calendar/esmo-congress-2027
+    checked: 2026-12-22
+    timezone: UTC
+    timeline:
+      - abstract_deadline: '2027-05-11 14:00:00'
+        comment: Abstracts, trials in progress and late-breaking placeholders
+        source: https://www.esmo.org/meeting-calendar/esmo-congress-2027/abstracts
+      - abstract_deadline: '2027-08-03 14:00:00'
+        comment: Late-breaking abstracts, final data
+        source: https://www.esmo.org/meeting-calendar/esmo-congress-2027/abstracts

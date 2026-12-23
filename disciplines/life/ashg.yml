@@ -1,0 +1,25 @@
+title: ASHG Annual Meeting
+title_zh: 美国人类遗传学会年会
+description: American Society of Human Genetics Annual Meeting
+society: American Society of Human Genetics
+sub: GEN
+tier: 1
+link: https://www.ashg.org/meetings/future-past/
+confs:
+  - year: 2026
+    date: October 20-24, 2026
+    place: Palais des Congrès de Montréal, Montreal, Quebec, Canada
+    link: https://www.ashg.org/publications-news/press-releases/ashg-2026-press-registration-announcement/
+    source: https://www.ashg.org/publications-news/press-releases/ashg-2026-press-registration-announcement/
+  # Scientific abstract submissions are still marked "May 18 (TBD)" at https://www.ashg.org/wp-content/uploads/2026/10/2027ASHG-Exhibit-Hours-Deadlines.pdf#page=2
+  - year: 2027
+    date: October 26-30, 2027
+    place: Nashville, Tennessee, USA
+    link: https://ashgmeeting.ashg.org/
+    source: https://www.ashg.org/meetings/future-past/
+    checked: 2026-12-22
+  - year: 2028
+    date: October 25-29, 2028
+    place: San Diego, California, USA
+    link: https://www.ashg.org/meetings/future-past/
+    source: https://www.ashg.org/meetings/future-past/

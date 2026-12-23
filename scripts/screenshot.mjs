@@ -2,11 +2,11 @@
 // picture in the README. Needs Node 22+ (built-in WebSocket) and Google Chrome; no npm packages.
 //
 //   python3 -m http.server -d site 8766 &
-//   node scripts/screenshot.mjs "http://localhost:8766/cs/?lang=zh" /tmp/shot.png 1440 756 2
+//   node scripts/screenshot.mjs "http://localhost:8766/cs/?lang=zh" /tmp/shot.png 1520 798 2
 //   sips -s format jpeg -s formatOptions 82 --resampleWidth 1200 /tmp/shot.png --out site/assets/og.jpg
 //
 // usage: node scripts/screenshot.mjs <url> <out.png> <width> <height> <device-pixel-ratio>
-// The star count is hidden: in a picture it would go out of date.
+// The star count is hidden: in a picture it would go out of date. Times are shown in Beijing time.
 import {spawn} from 'node:child_process';
 import {mkdtempSync, rmSync, writeFileSync} from 'node:fs';
 import {tmpdir} from 'node:os';
@@ -33,6 +33,7 @@ try {
   const send = (method, params = {}) => new Promise(res => { waiting.set(++id, res); ws.send(JSON.stringify({id, method, params})); });
   const evaluate = async expression => (await send('Runtime.evaluate', {expression, returnByValue: true})).result?.result?.value;
   await send('Emulation.setDeviceMetricsOverride', {width: +w, height: +h, deviceScaleFactor: +dpr, mobile: false});
+  await send('Emulation.setTimezoneOverride', {timezoneId: 'Asia/Shanghai'});
   await send('Page.navigate', {url});
   let ready = false;
   for (let i = 0; i < 120 && !ready; i++) { await sleep(250); ready = await evaluate("document.readyState === 'complete' && !document.getElementById('loading')"); }
@@ -44,7 +45,8 @@ try {
   console.log('wrote', out);
   ws.close();
 } finally {
+  const gone = new Promise(r => chrome.once('exit', r));
   chrome.kill();
-  await sleep(300);
-  rmSync(profile, {recursive: true, force: true});
+  await gone;
+  rmSync(profile, {recursive: true, force: true, maxRetries: 10, retryDelay: 200});  // its helpers may still be writing
 }

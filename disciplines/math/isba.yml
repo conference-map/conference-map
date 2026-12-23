@@ -1,0 +1,18 @@
+title: ISBA World Meeting
+title_zh: 国际贝叶斯分析学会世界大会
+description: World Meeting of the International Society for Bayesian Analysis
+society: International Society for Bayesian Analysis
+sub: STAT
+tier: 2
+link: https://bayesian.org/
+confs:
+  - year: 2026
+    date: June 28-July 3, 2026
+    place: WINC AICHI, Nagoya, Japan
+    link: https://isba2026.github.io/
+    source: https://isba2026.github.io/
+  - year: 2028
+    date: June 18-23, 2028
+    place: Baird Center, Milwaukee, Wisconsin, USA
+    link: https://bayesian.org/
+    source: https://bayesian.org/wp-content/uploads/2025/07/IB-2506.pdf

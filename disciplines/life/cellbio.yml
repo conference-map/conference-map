@@ -1,0 +1,25 @@
+title: ASCB|EMBO Cell Bio
+title_zh: 美国细胞生物学会年会
+description: Cell Bio, the joint annual meeting of the American Society for Cell Biology and EMBO
+society: American Society for Cell Biology; EMBO
+sub: CELL
+tier: 1
+link: https://www.ascb.org/meetings-events/future-ascb-meetings/
+confs:
+  - year: 2026
+    date: December 12-15, 2026
+    place: San Diego Convention Center, San Diego, California, USA
+    link: https://www.ascb.org/cellbio2026/
+    source: https://www.ascb.org/cellbio2026/
+  # The 2027 meeting page lists dates and venue but no abstract deadline: https://www.ascb.org/cellbio2027/
+  - year: 2027
+    date: December 11-14, 2027
+    place: Philadelphia, Pennsylvania, USA
+    link: https://www.ascb.org/meetings-events/future-ascb-meetings/
+    source: https://www.ascb.org/meetings-events/future-ascb-meetings/
+    checked: 2026-12-22
+  - year: 2028
+    date: December 9-13, 2028
+    place: Washington, DC, USA
+    link: https://www.ascb.org/meetings-events/future-ascb-meetings/
+    source: https://www.ascb.org/meetings-events/future-ascb-meetings/

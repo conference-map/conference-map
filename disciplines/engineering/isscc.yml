@@ -1,0 +1,22 @@
+title: ISSCC
+title_zh: 国际固态电路会议
+description: IEEE International Solid-State Circuits Conference
+society: IEEE Solid-State Circuits Society
+sub: IC
+tier: 1
+link: https://www.isscc.org/
+confs:
+  - year: 2026
+    date: February 15-19, 2026
+    place: San Francisco Marriott Marquis, San Francisco, California, USA
+    link: https://www.isscc.org/
+    source: https://www.isscc.org/s/isscc2026call_for_papers_final.pdf
+  - year: 2027
+    date: February 14-18, 2027
+    place: San Francisco Marriott Marquis, San Francisco, California, USA
+    link: https://www.isscc.org/
+    source: https://www.isscc.org/call-for-papers-overview-26
+    timezone: America/New_York
+    timeline:
+      - deadline: '2026-09-09 15:00:00'
+        comment: Paper submission

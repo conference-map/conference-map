@@ -1,0 +1,27 @@
+title: VLSI Symposium
+title_zh: VLSI 技术与电路研讨会
+description: Symposium on VLSI Technology and Circuits
+society: IEEE and Japan Society of Applied Physics (JSAP)
+sub: IC
+tier: 2
+link: https://www.vlsisymposium.org/
+confs:
+  - year: 2026
+    date: June 14-18, 2026
+    place: Hilton Hawaiian Village, Honolulu, Hawaii, USA
+    link: https://archive.vlsisymposium.org/26web/overview-about/
+    source: https://archive.vlsisymposium.org/26web/overview-about/
+  - year: 2027
+    date: June 20-24, 2027
+    place: Rihga Royal Hotel Kyoto, Kyoto, Japan
+    link: https://www.vlsisymposium.org/
+    source: https://www.vlsisymposium.org/assets/pdf/VLSI2027_1stCFP.pdf
+    timezone: Asia/Tokyo
+    timeline:
+      - deadline: '2027-01-25 23:59:59'
+        comment: Paper submission
+  - year: 2028
+    date: June 11-15, 2028
+    place: Hilton Hawaiian Village, Honolulu, Hawaii, USA
+    link: https://archive.vlsisymposium.org/26web/future-symposia/
+    source: https://archive.vlsisymposium.org/26web/future-symposia/

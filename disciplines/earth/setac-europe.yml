@@ -1,0 +1,28 @@
+title: SETAC Europe Annual Meeting
+title_zh: 国际环境毒理学与化学学会欧洲年会
+description: Society of Environmental Toxicology and Chemistry Europe Annual Meeting
+society: Society of Environmental Toxicology and Chemistry
+sub: ECO
+tier: 2
+link: https://www.setac.org/discover-events/global-meetings.html
+confs:
+  - year: 2026
+    date: May 17-21, 2026
+    place: MECC Maastricht, Maastricht, Netherlands
+    link: https://www.setac.org/discover-events/global-meetings/setac-europe-36th-annual-meeting.html
+    source: https://www.setac.org/discover-events/global-meetings/setac-europe-36th-annual-meeting.html
+  # Late-breaking abstracts open on 15 January; the Important Dates page lists no closing date.
+  - year: 2027
+    date: April 25-29, 2027
+    place: Palexpo, Geneva, Switzerland
+    link: https://www.setac.org/discover-events/global-meetings/setac-europe-37th-annual-meeting.html
+    source: https://www.setac.org/discover-events/global-meetings/setac-europe-37th-annual-meeting.html
+    checked: 2026-12-22
+    timezone: unstated
+    timeline:
+      - abstract_deadline: '2026-11-10'
+        comment: Regular abstracts
+        source: https://www.setac.org/discover-events/global-meetings/setac-europe-37th-annual-meeting/general-info.html
+      - abstract_deadline: '2027-01-15'
+        comment: Poster-only abstracts
+        source: https://www.setac.org/discover-events/global-meetings/setac-europe-37th-annual-meeting/general-info.html

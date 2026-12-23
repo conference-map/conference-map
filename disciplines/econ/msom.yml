@@ -1,0 +1,28 @@
+title: MSOM Conference
+title_zh: 制造与服务运营管理学会年会
+description: INFORMS Manufacturing and Service Operations Management (MSOM) Annual Conference
+society: INFORMS Manufacturing and Service Operations Management Society
+sub: OM
+tier: 2
+link: https://connect.informs.org/msom/conferences
+confs:
+  # The call gives "11:59 PM Alberta Time (UTC-6; US Central Time)". Alberta is UTC-7 in
+  # January, so the earlier, UTC-6, is listed.
+  - year: 2027
+    date: June 20-22, 2027
+    place: Banff Centre for Arts and Creativity, Banff, Alberta, Canada
+    link: https://haskayne.ucalgary.ca/msom
+    source: https://haskayne.ucalgary.ca/msom
+    checked: 2026-12-03
+    timezone: Etc/GMT+6
+    timeline:
+      - deadline: '2027-01-04 23:59:00'
+        comment: Full paper for the SIG Day mini-conferences
+      - abstract_deadline: '2027-01-18 23:59:00'
+        comment: Extended abstract for the main conference
+  - year: 2028
+    date: June 30-July 3, 2028
+    place: Tilburg University, Tilburg, Netherlands
+    link: https://www.tilburguniversity.edu/current/events/2028-informs-msom-conference
+    source: https://www.tilburguniversity.edu/current/events/2028-informs-msom-conference
+    checked: 2026-12-03

@@ -1,0 +1,24 @@
+title: ASH Annual Meeting
+title_zh: 美国血液学会年会
+description: American Society of Hematology Annual Meeting and Exposition
+society: American Society of Hematology
+sub: HEM
+tier: 1
+link: https://www.hematology.org/meetings/annual-meeting
+confs:
+  - year: 2026
+    date: December 12-15, 2026
+    place: Ernest N. Morial Convention Center, New Orleans, Louisiana, USA
+    link: https://www.hematology.org/meetings/annual-meeting
+    source: https://www.hematology.org/meetings/annual-meeting/abstracts/call-for-abstracts
+    timezone: America/Los_Angeles
+    timeline:
+      - abstract_deadline: '2026-08-04 23:59:59'
+        comment: Abstract submission
+  # The ASH call still covers 2026 and the 2027 meeting announcement gives no abstract deadlines: https://www.hematology.org/meetings/annual-meeting/abstracts/call-for-abstracts
+  - year: 2027
+    date: December 4-7, 2027
+    place: San Diego, California, USA
+    link: https://www.hematology.org/meetings/annual-meeting
+    source: https://www.hematology.org/meetings/annual-meeting
+    checked: 2026-12-22

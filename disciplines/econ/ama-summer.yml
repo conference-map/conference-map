@@ -1,0 +1,19 @@
+title: AMA Summer Academic Conference
+title_zh: 美国市场营销协会夏季学术会议
+description: American Marketing Association Summer Academic Conference
+society: American Marketing Association
+sub: MKT
+tier: 1
+link: https://www.ama.org/events/?event_type=academic
+confs:
+  - year: 2027
+    date: August 6-8, 2027
+    place: National Harbor, Maryland, USA
+    link: https://www.ama.org/events/academic/2027-ama-summer-academic-conference/
+    source: https://www.ama.org/events/academic/2027-ama-summer-academic-conference/
+    checked: 2026-12-22
+    timezone: unstated
+    timeline:
+      - deadline: '2027-01-27'
+        comment: Competitive papers and poster abstracts
+        source: https://www.ama.org/2027-ama-summer-academic-conference-call-for-papers/

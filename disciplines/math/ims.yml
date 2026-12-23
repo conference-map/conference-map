@@ -1,0 +1,28 @@
+title: IMS Annual Meeting
+title_zh: 国际数理统计学会年会
+description: Institute of Mathematical Statistics Annual Meeting
+society: Institute of Mathematical Statistics
+sub: STAT
+tier: 2
+link: https://imstat.org/meetings-calendar/
+confs:
+  - year: 2026
+    date: July 6-9, 2026
+    place: Salzburg Congress, Salzburg, Austria
+    link: https://imstat.org/2025/12/14/see-you-in-salzburg/
+    source: https://imstat.org/2025/12/14/see-you-in-salzburg/
+  - year: 2027
+    date: August 8-12, 2027
+    place: McCormick Place, Chicago, Illinois, USA
+    link: https://imstat.org/meetings-calendar/2027-joint-statistical-meetings-ims-annual-meeting/
+    source: https://imstat.org/meetings-calendar/2027-joint-statistical-meetings-ims-annual-meeting/
+    timezone: America/New_York
+    timeline:
+      - abstract_deadline: '2027-02-01 23:59:00'
+        comment: Contributed abstracts; held with JSM 2027
+  # 2028: held as the Bernoulli-IMS 12th World Congress in Probability and Statistics.
+  - year: 2028
+    date: July 24-28, 2028
+    place: National University of Singapore, Singapore
+    link: https://wc2028.com/
+    source: https://imstat.org/meetings-calendar/bernoulli-ims-12th-world-congress-in-probability-and-statistics/

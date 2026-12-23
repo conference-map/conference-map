@@ -1,0 +1,25 @@
+title: CLEO
+title_zh: 激光与电光学会议
+description: Conference on Lasers and Electro-Optics
+society: Optica, IEEE Photonics Society and American Physical Society
+sub: AMO
+tier: 1
+link: https://www.cleoconference.org/
+confs:
+  - year: 2026
+    date: May 17-21, 2026
+    place: Charlotte Convention Center, Charlotte, North Carolina, USA
+    link: https://www.optica.org/events/global_calendar/events/2026/charlotte_convention_center/
+    source: https://www.optica.org/events/global_calendar/events/2026/charlotte_convention_center/
+  # The call lists submissions as closed without confirming an extended deadline or a postdeadline paper date: https://cleoconference.org/2027-call-for-papers/
+  - year: 2027
+    date: May 2-7, 2027
+    place: Long Beach Convention & Entertainment Center, Long Beach, California, USA
+    link: https://www.cleoconference.org/
+    source: https://www.optica.org/events/global_calendar/events/2027/conference_on_lasers_and_electro-optics_(1)
+    checked: 2026-12-22
+    timezone: America/Los_Angeles
+    timeline:
+      - deadline: '2026-11-23 23:59:00'
+        comment: Contributed papers; original deadline, no confirmed extension
+        source: https://cleoconference.org/positioning-your-research-for-cleo-2027/

@@ -1,0 +1,25 @@
+title: POMS Annual Conference
+title_zh: 生产与运营管理学会年会
+description: Production and Operations Management Society Annual Conference
+society: Production and Operations Management Society
+sub: OM
+tier: 2
+link: https://www.poms.org/conferences
+confs:
+  - year: 2027
+    date: April 22-26, 2027
+    place: Hyatt Regency Orlando, Orlando, Florida, USA
+    link: https://pomsmeetings.org/conf-2027/
+    source: https://pomsmeetings.org/conf-2027/
+    checked: 2026-12-03
+    timezone: America/New_York
+    timeline:
+      - abstract_deadline: '2026-11-16 23:59:00'
+        comment: Abstract submission; extended
+        source: https://www.poms.org/node/1820
+  - year: 2028
+    date: April 27-May 1, 2028
+    place: Hyatt Regency Dallas, Dallas, Texas, USA
+    link: https://www.poms.org/conferences
+    source: https://www.poms.org/conferences
+    checked: 2026-12-03

@@ -1,0 +1,24 @@
+# Annual; no permanent series homepage, so the series link is the latest edition.
+title: Lattice
+title_zh: 国际格点场论研讨会
+description: International Symposium on Lattice Field Theory
+sub: HEP
+tier: 2
+link: https://indico.global/event/16853/
+confs:
+  - year: 2026
+    date: July 26-August 1, 2026
+    place: University of Maryland, College Park, Maryland, USA
+    link: https://indico.global/event/16565/
+    source: https://indico.global/event/16565/
+  - year: 2027
+    date: June 20-26, 2027
+    place: European University Cyprus, Nicosia, Cyprus
+    link: https://indico.global/event/16853/
+    source: https://indico.global/event/16853/
+    checked: 2026-12-22
+    timezone: unstated
+    timeline:
+      - abstract_deadline: '2027-05-06'
+        comment: Abstract submission
+        source: https://indico.global/event/16853/page/6626-important-dates

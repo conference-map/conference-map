@@ -1,0 +1,24 @@
+title: SFS Cavalcade North America
+title_zh: 金融研究学会北美年会
+description: Society for Financial Studies Cavalcade North America
+society: Society for Financial Studies
+sub: FIN
+tier: 2
+link: https://sfs.org/financecavalcades/sfs-cavalcade-north-america/
+confs:
+  - year: 2027
+    date: May 18-21, 2027
+    place: University of Notre Dame, Notre Dame, Indiana, USA
+    link: https://sfs.org/sfs-cavalcade-north-america-2027/
+    source: https://sfs.org/sfs-cavalcade-north-america-2027/
+    checked: 2026-12-14
+    timezone: America/New_York
+    timeline:
+      - deadline: '2026-12-10 23:59:00'
+        comment: Paper submission
+  - year: 2028
+    date: May 23-25, 2028
+    place: Boston College, Chestnut Hill, Massachusetts, USA
+    link: https://sfs.org/sfs-cavalcade-north-america-2028/
+    source: https://sfs.org/sfs-cavalcade-north-america-2028/
+    checked: 2026-12-03

@@ -1,0 +1,28 @@
+title: IGARSS
+title_zh: 国际地球科学与遥感大会
+description: IEEE International Geoscience and Remote Sensing Symposium
+society: IEEE Geoscience and Remote Sensing Society
+sub: RS
+tier: 1
+link: https://www.grss-ieee.org/conferences/future-igarss/
+confs:
+  - year: 2026
+    date: August 9-14, 2026
+    place: Washington Hilton, Washington, DC, USA
+    link: https://2026.ieeeigarss.org/
+    source: https://2026.ieeeigarss.org/
+  - year: 2027
+    date: July 11-16, 2027
+    place: Harpa Concert Hall & Conference Centre, Reykjavík, Iceland
+    link: https://2027.ieeeigarss.org/
+    source: https://2027.ieeeigarss.org/
+    timezone: AoE
+    timeline:
+      - deadline: '2027-01-11 23:59:00'
+        comment: Full papers and abstracts
+        source: https://2027.ieeeigarss.org/papers.php
+  - year: 2028
+    date: TBD
+    place: Auckland, New Zealand
+    link: https://www.grss-ieee.org/conferences/future-igarss/
+    source: https://www.grss-ieee.org/conferences/future-igarss/

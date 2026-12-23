@@ -1,0 +1,19 @@
+title: RES Annual Conference
+title_zh: 英国皇家经济学会年会
+description: Royal Economic Society Annual Conference
+society: Royal Economic Society
+sub: ECON
+tier: 2
+link: https://res.org.uk/event-listing/res-conference-overview/
+confs:
+  - year: 2027
+    date: June 28-30, 2027
+    place: University of Reading, Reading, UK
+    link: https://res.org.uk/event-listing/res2027/
+    source: https://res.org.uk/event-listing/res2027/
+    checked: 2026-12-03
+    timezone: UTC
+    timeline:
+      - deadline: '2027-01-18 23:55:00'
+        comment: General sessions, fully developed papers
+        source: https://res.org.uk/event-listing/res-2026-annual-conference/submissions/

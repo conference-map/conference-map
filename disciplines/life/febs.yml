@@ -1,0 +1,28 @@
+title: FEBS Congress
+title_zh: 欧洲生物化学学会联合会大会
+description: Congress of the Federation of European Biochemical Societies
+society: Federation of European Biochemical Societies
+sub: CELL
+tier: 2
+link: https://www.febs.org/events/congress/
+confs:
+  - year: 2026
+    date: July 4-8, 2026
+    place: MECC Maastricht, Maastricht, Netherlands
+    link: https://2026.febscongress.org/
+    source: https://www.febs.org/announcements/the-50th-febs-congress-celebrates-scientific-excellence-and-looks-ahead-to-the-next-50-years/
+  - year: 2027
+    date: July 3-7, 2027
+    place: Radisson Blu Latvija Conference & Spa Hotel, Riga, Latvia
+    link: https://febscongress.org/
+    source: https://febscongress.org/
+    timezone: CET
+    timeline:
+      - abstract_deadline: '2027-03-01 23:59:00'
+        comment: Abstract submission
+        source: https://www.febscongress.org/call-for-abstracts
+  - year: 2028
+    date: July 1-5, 2028
+    place: Belfast, UK
+    link: https://www.febs.org/events/congress/
+    source: https://www.febs.org/events/congress/

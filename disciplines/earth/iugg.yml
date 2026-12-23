@@ -1,0 +1,18 @@
+# Every four years.
+title: IUGG General Assembly
+title_zh: 国际大地测量与地球物理学联合会大会
+description: General Assembly of the International Union of Geodesy and Geophysics
+society: International Union of Geodesy and Geophysics
+sub: GEN
+tier: 1
+link: https://iugg.org/meetings/iugg-general-assemblies/
+confs:
+  - year: 2027
+    date: July 16-22, 2027
+    place: Songdo ConvensiA, Incheon, South Korea
+    link: https://iugg2027korea.org/
+    source: https://iugg2027korea.org/fairContents.do?FAIRMENU_IDX=23482&hl=ENG
+    timezone: Pacific/Honolulu
+    timeline:
+      - abstract_deadline: '2027-02-16 23:59:00'
+        comment: Abstract submission

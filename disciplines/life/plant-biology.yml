@@ -1,0 +1,31 @@
+# 2026 was held jointly with the Canadian Society of Plant Biologists.
+title: ASPB Plant Biology
+title_zh: 美国植物生物学家学会年会
+description: Plant Biology, the annual meeting of the American Society of Plant Biologists
+society: American Society of Plant Biologists
+sub: PLANT
+tier: 1
+link: https://plantbiology.aspb.org/
+confs:
+  - year: 2026
+    date: July 18-22, 2026
+    place: Ottawa, Ontario, Canada
+    link: https://blog.aspb.org/aspb-presidents-update-plant-biology-2026-recap/
+    source: https://aspb.org/wp-content/uploads/2026/03/ASPB-26_ASPBNews-Q2_v3_Web.pdf
+  - year: 2027
+    date: July 31-August 3, 2027
+    place: Albuquerque Convention Center, Albuquerque, New Mexico, USA
+    link: https://plantbiology.aspb.org/
+    source: https://plantbiology.aspb.org/hotel-and-travel/
+    checked: 2026-12-22
+    timezone: unstated
+    timeline:
+      - abstract_deadline: '2027-01-08'
+        comment: Oral presentation consideration
+        source: https://plantbiology.aspb.org/submit-a-proposal-or-abstract/
+      - abstract_deadline: '2027-06-30'
+        comment: In-person poster abstracts
+        source: https://plantbiology.aspb.org/submit-a-proposal-or-abstract/
+      - abstract_deadline: '2027-07-20'
+        comment: Virtual poster abstracts
+        source: https://plantbiology.aspb.org/submit-a-proposal-or-abstract/

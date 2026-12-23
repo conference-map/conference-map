@@ -1,0 +1,27 @@
+# 2028: the AGU28 page (header and FAQ) gives 11-15 December; agu.org/meetings/all-meetings
+# says 9-16 December. The edition page is followed.
+title: AGU Annual Meeting
+title_zh: 美国地球物理联合会年会
+description: American Geophysical Union Annual Meeting (formerly AGU Fall Meeting)
+society: American Geophysical Union
+sub: GEN
+tier: 1
+link: https://www.agu.org/annual-meeting
+confs:
+  - year: 2026
+    date: December 7-11, 2026
+    place: Moscone Center, San Francisco, California, USA
+    link: https://www.agu.org/annual-meeting
+    source: https://www.agu.org/annual-meeting
+  # AGU27 abstracts close in August 2027; no day is listed: https://www.agu.org/meetings/all-meetings/agu27
+  - year: 2027
+    date: December 13-17, 2027
+    place: Washington, D.C., USA
+    link: https://www.agu.org/agu27
+    source: https://www.agu.org/agu27
+    checked: 2026-12-22
+  - year: 2028
+    date: December 11-15, 2028
+    place: San Diego Convention Center, San Diego, California, USA
+    link: https://www.agu.org/agu28
+    source: https://www.agu.org/agu28

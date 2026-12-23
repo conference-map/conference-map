@@ -1,0 +1,25 @@
+title: AOM Annual Meeting
+title_zh: 美国管理学会年会
+description: Annual Meeting of the Academy of Management
+society: Academy of Management
+sub: MGT
+tier: 1
+link: https://www.aom.org/events/annual-meeting/future-and-past-annual-meetings/
+confs:
+  - year: 2027
+    date: July 30-August 3, 2027
+    place: Vienna, Austria
+    link: https://www.aom.org/events/annual-meeting/
+    source: https://www.aom.org/events/annual-meeting/
+    checked: 2026-12-03
+    timezone: America/New_York
+    timeline:
+      - deadline: '2027-01-12 17:00:00'
+        comment: Paper submission
+        source: https://www.aom.org/wp-content/uploads/2026/11/2027_Call_for_Submissions.pdf
+  - year: 2028
+    date: August 4-8, 2028
+    place: Toronto, Canada
+    link: https://www.aom.org/events/annual-meeting/future-and-past-annual-meetings/
+    source: https://www.aom.org/events/annual-meeting/future-and-past-annual-meetings/
+    checked: 2026-12-03

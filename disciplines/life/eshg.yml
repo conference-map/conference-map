@@ -1,0 +1,30 @@
+# 2028: the ESHG 2027 site and the ESHG 2026 programme name Helsinki; the society's
+# future-meetings page still says "venue to be announced" (same dates).
+title: ESHG Conference
+title_zh: 欧洲人类遗传学会年会
+description: European Human Genetics Conference (European Society of Human Genetics)
+society: European Society of Human Genetics
+sub: GEN
+tier: 2
+link: https://www.eshg.org/conferences/future-eshg-meetings
+confs:
+  - year: 2026
+    date: June 13-16, 2026
+    place: Svenska Mässan, Gothenburg, Sweden
+    link: https://2026.eshg.org/
+    source: https://2026.eshg.org/
+  - year: 2027
+    date: June 12-15, 2027
+    place: Rotterdam Ahoy, Rotterdam, Netherlands
+    link: https://2027.eshg.org/
+    source: https://2027.eshg.org/
+    timezone: CET
+    timeline:
+      - abstract_deadline: '2027-02-04 23:59:00'
+        comment: Abstract submission
+        source: https://2027.eshg.org/abstracts/
+  - year: 2028
+    date: June 17-20, 2028
+    place: Helsinki, Finland
+    link: https://www.eshg.org/conferences/future-eshg-meetings
+    source: https://2027.eshg.org/myconference/e-literature-and-future-meetings/

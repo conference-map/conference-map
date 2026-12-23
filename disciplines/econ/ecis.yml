@@ -1,0 +1,29 @@
+title: ECIS
+title_zh: 欧洲信息系统会议
+description: European Conference on Information Systems
+society: Association for Information Systems
+sub: IS
+tier: 2
+link: https://aisnet.org/conferences/ecis/
+confs:
+  - year: 2027
+    date: May 24-26, 2027
+    place: European Convention Center Luxembourg, Luxembourg, Luxembourg
+    link: https://ecis2027.uni.lu/
+    source: https://ecis2027.uni.lu/
+    checked: 2026-12-22
+    timezone: Europe/Luxembourg
+    timeline:
+      - deadline: '2026-10-30 23:59:00'
+        comment: Research papers
+        source: https://ecis2027.uni.lu/important-dates/
+      - abstract_deadline: '2027-02-17 23:59:00'
+        comment: TREO forum abstracts
+        source: https://ecis2027.uni.lu/important-dates/
+  # AIS gives June 2028, days to be announced.
+  - year: 2028
+    date: TBD
+    place: Dublin, Ireland
+    link: https://aisnet.org/conferences/ecis/
+    source: https://aisnet.org/conferences/ecis/
+    checked: 2026-12-03

@@ -1,0 +1,19 @@
+# Roughly every 1.5-2 years: QM2025 Frankfurt (April 2025), none in 2026, QM2027 Jeju.
+title: Quark Matter
+title_zh: 夸克物质国际会议
+description: International Conference on Ultra-relativistic Nucleus-Nucleus Collisions (Quark Matter)
+sub: HEP
+tier: 2
+link: https://indico.cern.ch/event/1622375/
+confs:
+  - year: 2027
+    date: March 21-27, 2027
+    place: Jeju International Convention Center, Jeju, South Korea
+    link: https://indico.cern.ch/event/1622375/
+    source: https://indico.cern.ch/event/1622375/
+    checked: 2026-12-22
+    timezone: Asia/Seoul
+    timeline:
+      - abstract_deadline: '2026-09-30 23:59:00'
+        comment: Abstract submission
+        source: https://indico.cern.ch/event/1622375/page/41198-important-dates

@@ -1,0 +1,19 @@
+# Every two years (odd years); called the FEMS Congress of European Microbiologists until 2023.
+title: FEMS MICRO
+title_zh: 欧洲微生物学会联合会大会
+description: FEMS MICRO Congress & Exhibition (Federation of European Microbiological Societies)
+society: Federation of European Microbiological Societies
+sub: MICRO
+tier: 2
+link: https://fems-microbiology.org/about_fems/network-and-activities/congress/
+confs:
+  - year: 2027
+    date: July 5-8, 2027
+    place: GR - Ljubljana Exhibition and Convention Centre, Ljubljana, Slovenia
+    link: https://www.femsmicro.org/
+    source: https://fems-microbiology.org/opportunities/fems-micro-2027-congress-exhibition/
+    checked: 2026-12-21
+    timezone: CET
+    timeline:
+      - abstract_deadline: '2026-12-15 23:59:00'
+        comment: Abstract submission

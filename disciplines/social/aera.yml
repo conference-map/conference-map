@@ -1,0 +1,26 @@
+title: AERA Annual Meeting
+title_zh: 美国教育研究协会年会
+description: American Educational Research Association Annual Meeting
+society: American Educational Research Association
+sub: EDU
+tier: 1
+link: https://www.aera.net/Events-Meetings/Annual-Meeting
+confs:
+  - year: 2026
+    date: April 8-12, 2026
+    place: Los Angeles Convention Center, Los Angeles, California, USA
+    link: https://www.aera.net/Events-Meetings/Annual-Meeting/2026-Annual-Meeting
+    source: https://www.aera.net/Events-Meetings/Annual-Meeting/2026-Annual-Meeting
+    timezone: America/Los_Angeles
+    timeline:
+      - abstract_deadline: '2025-08-01 23:59:59'
+        comment: Paper and session submission; extended
+  - year: 2027
+    date: April 14-18, 2027
+    place: Toronto Convention Centre, Toronto, Ontario, Canada
+    link: https://www.aera.net/Events-Meetings/Annual-Meeting/2027-Annual-Meeting
+    source: https://www.aera.net/Events-Meetings/Annual-Meeting/2027-Annual-Meeting
+    timezone: America/Los_Angeles
+    timeline:
+      - abstract_deadline: '2026-07-24 23:59:59'
+        comment: Paper and session submission

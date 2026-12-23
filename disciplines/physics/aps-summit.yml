@@ -1,0 +1,26 @@
+# Since 2025 the APS March Meeting and April Meeting are held together as the
+# Global Physics Summit, so there is no separate April Meeting series any more.
+title: APS Global Physics Summit
+title_zh: 美国物理学会全球物理峰会（三月会议与四月会议合办）
+description: American Physical Society Global Physics Summit (joint March Meeting and April Meeting)
+society: American Physical Society
+sub: GEN
+tier: 1
+link: https://summit.aps.org/
+confs:
+  - year: 2026
+    date: March 15-20, 2026
+    place: Colorado Convention Center, Denver, Colorado, USA
+    link: https://schedule.aps.org/smt/2026/
+    source: https://www.aps.org/about/news/2026/01/largest-conference-denver-online-march
+  - year: 2027
+    date: April 11-16, 2027
+    place: Georgia World Congress Center, Atlanta, Georgia, USA
+    link: https://www.aps.org/events/2027/summit
+    source: https://www.aps.org/events/2027/summit
+    checked: 2026-12-22
+    timezone: unstated
+    timeline:
+      - abstract_deadline: '2026-10-29'
+        comment: Contributed oral and poster abstracts
+        source: https://summit.aps.org/attend/abstracts/

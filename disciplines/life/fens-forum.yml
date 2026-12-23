@@ -1,0 +1,20 @@
+# Biennial (even years). FENS moved the 2028 Forum from Glasgow (8-12 July) to London on
+# 12 November 2026; some FENS pages still show Glasgow.
+title: FENS Forum
+title_zh: 欧洲神经科学学会联合会论坛
+description: FENS Forum of Neuroscience (Federation of European Neuroscience Societies)
+society: Federation of European Neuroscience Societies
+sub: NEURO
+tier: 2
+link: https://www.fens.org/meetings/fens-forum
+confs:
+  - year: 2026
+    date: July 6-10, 2026
+    place: Fira Gran Via, Barcelona, Spain
+    link: https://fensforum.org/
+    source: https://www.fens.org/meetings/fens-forum/upcoming-fens-forums
+  - year: 2028
+    date: July 1-5, 2028
+    place: London, UK
+    link: https://www.fens.org/news-activities/news/fens-forum-2028-see-you-in-london
+    source: https://www.fens.org/news-activities/news/fens-forum-2028-see-you-in-london

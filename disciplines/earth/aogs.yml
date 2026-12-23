@@ -1,0 +1,22 @@
+title: AOGS Annual Meeting
+title_zh: 亚洲大洋洲地球科学学会年会
+description: Asia Oceania Geosciences Society Annual Meeting
+society: Asia Oceania Geosciences Society
+sub: GEN
+tier: 2
+link: https://www.asiaoceania.org/
+confs:
+  - year: 2026
+    date: August 2-7, 2026
+    place: Fukuoka International Congress Centre, Fukuoka, Japan
+    link: https://www.asiaoceania.org/AOGS2026/Home
+    source: https://www.asiaoceania.org/society/public.asp?page=annual_meetings_2026.asp
+  - year: 2027
+    date: July 25-30, 2027
+    place: Sands Expo & Convention Centre, Singapore
+    link: https://www.asiaoceania.org/AOGS2027/Home
+    source: https://www.asiaoceania.org/AOGS2027/Home
+    timezone: Asia/Singapore
+    timeline:
+      - abstract_deadline: '2027-01-15 23:59:00'
+        comment: Abstracts and funding requests

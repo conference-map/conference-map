@@ -1,0 +1,27 @@
+title: APSA Annual Meeting
+title_zh: 美国政治学会年会
+description: American Political Science Association Annual Meeting & Exhibition
+society: American Political Science Association
+sub: POL
+tier: 1
+link: https://apsanet.org/events/annual-meeting-exhibition/
+confs:
+  - year: 2026
+    date: September 3-6, 2026
+    place: Hynes Convention Center, Boston, Massachusetts, USA
+    link: https://connect.apsanet.org/apsa2026/
+    source: https://connect.apsanet.org/apsa2026/
+  - year: 2027
+    date: September 2-5, 2027
+    place: Washington, DC, USA
+    link: https://connect.apsanet.org/apsa2027/
+    source: https://connect.apsanet.org/apsa2027/
+    timezone: America/Los_Angeles
+    timeline:
+      - abstract_deadline: '2027-01-13 23:59:59'
+        comment: Proposal submission
+  - year: 2028
+    date: September 14-17, 2028
+    place: Denver, Colorado, USA
+    link: https://apsanet.org/events/upcoming-apsa-conferences/
+    source: https://apsanet.org/events/upcoming-apsa-conferences/

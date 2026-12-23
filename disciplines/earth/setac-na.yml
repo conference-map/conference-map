@@ -1,0 +1,30 @@
+title: SETAC North America Annual Meeting
+title_zh: 国际环境毒理学与化学学会北美年会
+description: Society of Environmental Toxicology and Chemistry North America Annual Meeting
+society: Society of Environmental Toxicology and Chemistry
+sub: ECO
+tier: 2
+link: https://www.setac.org/discover-events/global-meetings.html
+confs:
+  - year: 2026
+    date: November 2-5, 2026
+    place: Palais des congrès de Montréal, Montreal, Quebec, Canada
+    link: https://www.setac.org/discover-events/global-meetings/setac-north-america-47th-annual-meeting.html
+    source: https://www.setac.org/discover-events/global-meetings/setac-north-america-47th-annual-meeting.html
+  - year: 2027
+    date: November 1-4, 2027
+    place: Long Beach Convention and Entertainment Center, Long Beach, California, USA
+    link: https://www.setac.org/discover-events/global-meetings/setac-north-america-48th-annual-meeting.html
+    source: https://www.setac.org/discover-events/global-meetings/setac-north-america-48th-annual-meeting/general-info/important-dates.html
+    checked: 2026-12-14
+    timezone: America/Los_Angeles
+    timeline:
+      - abstract_deadline: '2027-06-02 17:00:00'
+        comment: Abstract submission (free)
+      - abstract_deadline: '2027-06-09 17:00:00'
+        comment: Abstract submission ($50 fee)
+  - year: 2028
+    date: October 30-November 2, 2028
+    place: Phoenix Convention Center, Phoenix, Arizona, USA
+    link: https://www.setac.org/discover-events/ems-event-calendar/setac-north-america-49th-annual-meeting.html
+    source: https://www.setac.org/discover-events/ems-event-calendar/setac-north-america-49th-annual-meeting.html

@@ -1,0 +1,23 @@
+title: IEEE PES GM
+title_zh: IEEE 电力与能源学会年会
+description: IEEE Power & Energy Society General Meeting
+society: IEEE Power & Energy Society
+sub: EE
+tier: 1
+link: https://pes-gm.org/
+confs:
+  - year: 2026
+    date: July 19-23, 2026
+    place: Palais des congrès de Montréal, Montréal, Quebec, Canada
+    link: https://pes-gm.org/2026-montreal/
+    source: https://pes-gm.org/2026-montreal/
+  - year: 2027
+    date: July 25-29, 2027
+    place: San Francisco, California, USA
+    link: https://pes-gm.org/2027-san-francisco/
+    source: https://pes-gm.org/2027-san-francisco/2027-call-for-papers/
+    checked: 2026-12-22
+    timezone: America/New_York
+    timeline:
+      - deadline: '2026-11-13 23:59:00'
+        comment: Papers; extended from 2026-11-10

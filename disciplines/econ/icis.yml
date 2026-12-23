@@ -1,0 +1,27 @@
+title: ICIS
+title_zh: 国际信息系统会议
+description: International Conference on Information Systems
+society: Association for Information Systems
+sub: IS
+tier: 1
+link: https://aisnet.org/conferences/the-international-conference-on-information-systems/
+confs:
+  - year: 2026
+    date: December 13-16, 2026
+    place: Lisbon Congress Centre, Lisbon, Portugal
+    link: https://icis2026.aisconferences.org/
+    source: https://icis2026.aisconferences.org/about/first-time-attendee/
+    checked: 2026-12-03
+  # The 2027 call for papers lists no deadlines yet: https://icis2027.aisconferences.org/submissions/call-for-papers/
+  - year: 2027
+    date: December 12-15, 2027
+    place: Orlando, Florida, USA
+    link: https://aisnet.org/conferences/the-international-conference-on-information-systems/
+    source: https://aisnet.org/conferences/the-international-conference-on-information-systems/
+    checked: 2026-12-22
+  - year: 2028
+    date: December 10-13, 2028
+    place: Cape Town, South Africa
+    link: https://aisnet.org/conferences/the-international-conference-on-information-systems/
+    source: https://aisnet.org/conferences/the-international-conference-on-information-systems/
+    checked: 2026-12-03

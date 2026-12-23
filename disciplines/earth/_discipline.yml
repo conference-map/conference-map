@@ -1,0 +1,11 @@
+name: 地球与环境
+name_en: Earth & Environmental Sciences
+short_en: Earth Sciences
+order: 60
+subs:
+  GEO: {zh: "地质与地球化学", en: "Geology & Geochemistry"}
+  ATM: {zh: "大气与气候", en: "Atmosphere & Climate"}
+  OCEAN: {zh: "海洋", en: "Ocean Sciences"}
+  ECO: {zh: "生态与环境", en: "Ecology & Environment"}
+  RS: {zh: "遥感与地理", en: "Remote Sensing & Geography"}
+  GEN: {zh: "综合地球科学", en: "General Earth Sciences"}

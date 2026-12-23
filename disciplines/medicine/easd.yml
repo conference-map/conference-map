@@ -1,0 +1,27 @@
+title: EASD Annual Meeting
+title_zh: 欧洲糖尿病研究协会年会
+description: Annual Meeting of the European Association for the Study of Diabetes
+society: European Association for the Study of Diabetes
+sub: ENDO
+tier: 1
+link: https://www.easd.org/annual-meeting/
+confs:
+  - year: 2026
+    date: September 28-October 2, 2026
+    place: Allianz MiCo, Milan, Italy
+    link: https://www.easd.org/annual-meeting/easd-2026/
+    source: https://www.easd.org/annual-meeting/easd-2026/scientific-submissions/
+    timezone: Europe/Berlin
+    timeline:
+      - abstract_deadline: '2026-04-01 18:00:00'
+        comment: General abstract submission
+  - year: 2027
+    date: September 20-24, 2027
+    place: HUNGEXPO Budapest Congress and Exhibition Centre, Budapest, Hungary
+    link: https://www.easd.org/annual-meeting/easd-2027/
+    source: https://www.easd.org/annual-meeting/easd-2027/
+    checked: 2026-12-22
+    timezone: unstated
+    timeline:
+      - abstract_deadline: '2027-04-01'
+        comment: Abstract submission

@@ -1,0 +1,29 @@
+title: PACIS
+title_zh: 亚太信息系统会议
+description: Pacific Asia Conference on Information Systems
+society: Association for Information Systems
+sub: IS
+tier: 2
+link: https://aisnet.org/conferences/pacis/
+confs:
+  - year: 2027
+    date: July 5-9, 2027
+    place: University of Auckland, Auckland, New Zealand
+    link: https://pacis2027.aisconferences.org/
+    source: https://pacis2027.aisconferences.org/
+    checked: 2026-12-22
+    timezone: unstated
+    timeline:
+      - deadline: '2027-03-01'
+        comment: Paper submissions
+        source: https://pacis2027.aisconferences.org/submissions/call-for-papers/
+      - abstract_deadline: '2027-05-07'
+        comment: TREO abstracts
+        source: https://pacis2027.aisconferences.org/submissions/call-for-papers/
+  # AIS lists July 3-4 separately as the pre-conference events.
+  - year: 2028
+    date: July 4-7, 2028
+    place: Kaohsiung, Taiwan
+    link: https://aisnet.org/conferences/pacis/
+    source: https://aisnet.org/conferences/pacis/
+    checked: 2026-12-03

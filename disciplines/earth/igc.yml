@@ -1,0 +1,14 @@
+# Every four years. The scientific programme runs 14-18 August, with field trips around it.
+title: IGC
+title_zh: 国际地质大会
+description: International Geological Congress
+society: International Union of Geological Sciences
+sub: GEO
+tier: 1
+link: https://www.iugs.org/about-igc/
+confs:
+  - year: 2028
+    date: August 12-20, 2028
+    place: BMO Centre, Calgary, Alberta, Canada
+    link: https://www.igc2028canada.org/
+    source: https://www.iugs.org/about-igc/next-igc/

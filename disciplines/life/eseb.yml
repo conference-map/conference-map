@@ -1,0 +1,21 @@
+# Every two years. 2027 is a "hub congress" held at the same time in four cities (Munich is
+# the lead hub); 2029 is the joint congress with the Evolution societies in Belgium. It is not listed
+# yet, because the official pages disagree on the city (Bruges or Ghent).
+title: ESEB Congress
+title_zh: 欧洲进化生物学学会大会
+description: Congress of the European Society for Evolutionary Biology
+society: European Society for Evolutionary Biology
+sub: EVO
+tier: 2
+link: https://eseb.org/congresses/
+confs:
+  - year: 2027
+    date: August 16-20, 2027
+    place: Munich, Germany; London, UK; Gothenburg, Sweden; Istanbul, Turkey
+    link: https://eseb2027.org/
+    source: https://eseb2027.org/about-us/hub-information/
+    timezone: UTC
+    timeline:
+      - abstract_deadline: '2027-01-15 16:59:00'
+        comment: Abstract submission; written there as "4:59 pm GMT"
+        source: https://www.eseb2027.org/abstracts
