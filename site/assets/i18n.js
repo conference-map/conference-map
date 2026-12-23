@@ -13,7 +13,7 @@
  * Language: ?lang=zh|en, else the visitor's last choice, else the browser. */
 (() => {
 const STORE = 'conf-map:lang';
-const REPO = 'https://github.com/xzx34/conference-map';
+const REPO = 'https://github.com/conference-map/conference-map';
 const REPORT = `${REPO}/issues/new?template=report.yml`;  // form in .github/ISSUE_TEMPLATE/report.yml
 const MON = ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'];
 const s = (n, one, many) => n === 1 ? one : many;

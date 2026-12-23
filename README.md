@@ -1,6 +1,6 @@
 # Conference Map
 
-[![Sync data & deploy](https://github.com/xzx34/conference-map/actions/workflows/deploy.yml/badge.svg)](https://github.com/xzx34/conference-map/actions/workflows/deploy.yml)
+[![Sync data & deploy](https://github.com/conference-map/conference-map/actions/workflows/deploy.yml/badge.svg)](https://github.com/conference-map/conference-map/actions/workflows/deploy.yml)
 
 <https://confmap.xiangzi34.com/>
 
@@ -65,7 +65,7 @@ GitHub Actions 每天 02:23 UTC 运行一次，push 到 main 时也会运行。�
 ## 补充或修正
 
 - 计算机会议：请直接给 ccf-deadlines 提 PR，这里会在下一次同步后更新。
-- 其他学科：修改 `disciplines/<slug>.yml`，或者[提 issue](https://github.com/xzx34/conference-map/issues/new?template=report.yml)并附上官方页面链接（网页底部的“报错”也通向这里）。每一届都要有 `source`，不确定的信息写 TBD，不要猜。
+- 其他学科：修改 `disciplines/<slug>.yml`，或者[提 issue](https://github.com/conference-map/conference-map/issues/new?template=report.yml)并附上官方页面链接（网页底部的“报错”也通向这里）。每一届都要有 `source`，不确定的信息写 TBD，不要猜。
 - 一个学科至少要有 5 个会议系列才会上线。
 
 ## 许可

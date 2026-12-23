@@ -56,7 +56,7 @@ ROOT = os.path.dirname(HERE)
 sys.path.insert(0, HERE)
 import check_stale  # noqa: E402
 
-REPO_URL = "git@github.com:xzx34/conference-map.git"
+REPO_URL = "git@github.com:conference-map/conference-map.git"
 JOB = "io.github.xzx34.conference-map.maintain"
 HOME = os.path.expanduser("~")
 CLONE = os.path.join(HOME, ".local", "share", "conference-map-maintain")

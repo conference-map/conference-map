@@ -4,7 +4,9 @@
 
 2026-12-01，仓库所有者（GitHub `xzx34`）把本项目交给 Claude 作为**总负责人**，负责维护、调整和更新。所有者当时定下：
 
-- 仓库公开：<https://github.com/xzx34/conference-map>，站点 <https://confmap.xiangzi34.com/>（GitHub Pages，由 Actions 部署；旧网址 <https://xzx34.github.io/conference-map/> 会跳转过来）。
+- 仓库公开：<https://github.com/conference-map/conference-map>。2026-12-22 从所有者名下搬到 GitHub 组织 `conference-map`，所有者是组织管理员。旧仓库地址由 GitHub 自动跳转，所以 `xzx34` 名下不要再建叫 `conference-map` 的仓库，否则跳转会失效。
+- 站点 <https://confmap.xiangzi34.com/>（GitHub Pages，由 Actions 部署）。域名 `xiangzi34.com` 是所有者买的（Cloudflare，自动续费），所有者的项目都挂在它的子域名下。解析是一条 CNAME，`confmap` 指向 `conference-map.github.io`，不要开 Cloudflare 代理，否则 GitHub 没法给证书续期。CI 用的站点地址是仓库变量 `SITE_URL`。
+- 旧网址 <https://xzx34.github.io/conference-map/> 靠所有者主页仓库 `xzx34/xzx34.github.io` 里 `conference-map/` 下的跳转页跳过来，每个学科一页。以后新增的学科没有旧网址，不用加。
 - 许可：代码 MIT（`LICENSE`），整理的数据 CC BY 4.0（`disciplines/LICENSE.md`）。
 - **改动直接提交并推送到 `main`**，不需要走 PR。推送后 Actions 会自动重建并部署。
 
@@ -77,10 +79,7 @@
 
 ## 当前待办（2026-12-22）
 
-- **独立成正式的开源项目**（所有者 2026-12-22 定）：
-  - 域名：所有者买了 `xiangzi34.com`（Cloudflare，自动续费），所有项目都挂在它的子域名下，不为每个项目单独买。本站用 `confmap.xiangzi34.com`，解析是一条 CNAME，指向 `conference-map.github.io`，不开 Cloudflare 代理（开了 GitHub 签不了证书）。
-  - 组织：GitHub 组织 `conference-map` 已经建好，所有者是管理员。仓库搬过去以后，GitHub 不会替旧网址 `xzx34.github.io/conference-map/` 跳转，要靠主页仓库 `xzx34.github.io` 里的跳转页，先放跳转页再搬。`xzx34` 名下不要再建叫 `conference-map` 的仓库，否则 GitHub 会删掉旧仓库地址的跳转。
-  - 还没定：打开根目录是继续跳到 `/cs/`，还是改成全部学科的地图。
+- **独立成正式的开源项目**（所有者 2026-12-22 定）：域名和组织已经办好。还没定的：打开根目录是继续跳到 `/cs/`，还是改成全部学科的地图。
 - `data-update` issue 里还剩：SIAM OP 和 FoCM 的下一届还没公布（FoCM 还在征集 2029 年的主办方）；ICBS 2027 仍为 TBD。
 - 2026-12-22 补齐了没写时区的和已经截止的截稿时间。未来 12 个月的 107 场会议（计算机除外）里，还剩 12 场没有截稿信息：AGU、INFORMS、ICIS、IEDM、Cell Bio、ASHG、ASH、AHA（心脏协会）、AAS 夏季会议、DAMOP、APS DPP 的 2027 届，官方还没公布具体日期；MLA 没有全会统一的截稿日。
 - 经济管理 2026-12-03 上线，27 个系列，由 GPT 查官网、另一个 GPT 引原文复核，脚本再在现行页面上逐字查找原文。没收的：CICF（2027 年还没公布）、计量经济学会世界大会（下一届还没公布，学会网站拒绝脚本访问）。SMS 官网要先过人机验证，SMS 2027 的会期和会场只由两个 GPT 读到，没能用脚本或浏览器核对。
