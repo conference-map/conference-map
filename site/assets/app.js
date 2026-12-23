@@ -221,10 +221,10 @@ const scale = (() => {
   }
   /* As many names as there is room for: every month, every third, or only the years. */
   function label(){
-    const w = W / (keys.length || 1), step = w >= (zh() ? 34 : 30) ? 1 : w >= 11 ? 3 : 12;
+    const w = W / (keys.length || 1), step = w >= (zh() ? 34 : 30) ? 1 : w >= 11 ? 3 : 12, full = w >= (zh() ? 78 : 62);   // full: room for the year too
     row.querySelectorAll('.mbtn').forEach((b, i) => {
       const m = +b.dataset.m, year = m === 1 || !i;
-      b.firstChild.textContent = step === 12 ? (m === 1 ? b.dataset.y : '') : (m - 1) % step && i ? '' : year && w >= 62 ? tr('ym', b.dataset.y, m) : year && m === 1 && step > 1 ? b.dataset.y : tr('month', m);
+      b.firstChild.textContent = step === 12 ? (m === 1 ? b.dataset.y : '') : (m - 1) % step && i ? '' : year && full ? tr('ym', b.dataset.y, m) : m === 1 && i && !full ? b.dataset.y : tr('month', m);
       b.lastChild.hidden = w < 22;
     });
   }
