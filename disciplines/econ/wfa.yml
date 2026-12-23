@@ -5,6 +5,19 @@ society: Western Finance Association
 sub: FIN
 tier: 1
 link: https://westernfinance.org/conference/
+past:
+  source: https://westernfinance.org/past/
+  places:
+    2026: Denver, Colorado, USA
+    2025: Snowbird, Utah, United States
+    2024: Honolulu, Hawaii, USA
+    2023: San Francisco, California, USA
+    2022: Portland, Oregon, USA
+    2021: Online
+    2020: Online
+    2019: Huntington Beach, California, USA
+    2018: Coronado, California, USA
+    2017: Whistler, British Columbia, Canada
 confs:
   - year: 2027
     date: June 27-30, 2027

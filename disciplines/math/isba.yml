@@ -5,6 +5,19 @@ society: International Society for Bayesian Analysis
 sub: STAT
 tier: 2
 link: https://bayesian.org/
+past:
+  source: https://bayesian.org/events/world-meetings/
+  places:
+    2024: Venice, Italy
+    2022: Montreal, Quebec, Canada
+    2021: {place: "Online", source: https://bayesian.org/wp-content/uploads/2021/03/2103.pdf}
+    2018: Edinburgh, UK
+    2016: {place: "Santa Margherita di Pula, Italy", source: https://bayesian.org/wp-content/uploads/2016/09/1503.pdf}
+    2014: Cancun, Mexico
+    2012: Kyoto, Japan
+    2010: Benidorm, Spain
+    2008: {place: "Hamilton Island, Australia", source: "https://bayesian.org/events/past-meetings/?sf_paged=10"}
+    2006: {place: "Benidorm, Spain", source: "https://bayesian.org/events/past-meetings/?sf_paged=10"}
 confs:
   - year: 2026
     date: June 28-July 3, 2026

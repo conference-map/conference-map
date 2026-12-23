@@ -5,6 +5,10 @@ society: Optica, IEEE Communications Society and IEEE Photonics Society
 sub: PHOT
 tier: 1
 link: https://www.ofcconference.org/
+past:
+  places:
+    2025: {place: "San Francisco, California, USA", source: "https://www.ofcconference.org/news-media/news-releases/2025/ofc-2025-concludes-in-san-francisco-five-days-of-breakthrough-technologies%2C-global-collaboration-an/"}
+    2024: {place: "San Diego, California, USA", source: "https://opg.optica.org/conference.cfm?meetingid=5&yr=2024"}
 confs:
   - year: 2026
     date: March 15-19, 2026

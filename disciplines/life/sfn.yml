@@ -5,6 +5,19 @@ society: Society for Neuroscience
 sub: NEURO
 tier: 1
 link: https://www.sfn.org/meetings
+past:
+  source: https://www.sfn.org/meetings/past-and-future-sfn-meetings
+  places:
+    2025: San Diego, California, USA
+    2024: Chicago, Illinois, USA
+    2023: Washington, DC, USA
+    2022: San Diego, California, USA
+    2021: Online
+    2020: {place: "Cancelled", source: https://www.sfn.org/meetings/neuroscience-2020}
+    2019: Chicago, Illinois, USA
+    2018: San Diego, California, USA
+    2017: Washington, DC, USA
+    2016: San Diego, California, USA
 confs:
   - year: 2026
     date: November 14-18, 2026

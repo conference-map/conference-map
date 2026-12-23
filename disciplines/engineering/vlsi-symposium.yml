@@ -5,6 +5,10 @@ society: IEEE and Japan Society of Applied Physics (JSAP)
 sub: IC
 tier: 2
 link: https://www.vlsisymposium.org/
+past:
+  places:
+    2025: {place: "Kyoto, Japan", source: "https://archive.vlsisymposium.org/25web/index.html"}
+    2024: {place: "Honolulu, Hawaii, USA", source: "https://archive.vlsisymposium.org/24web/about/"}
 confs:
   - year: 2026
     date: June 14-18, 2026

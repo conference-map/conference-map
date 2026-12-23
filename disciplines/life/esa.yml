@@ -5,6 +5,19 @@ society: Ecological Society of America
 sub: EVO
 tier: 1
 link: https://esa.org/events/meetings/future-esa-meetings/
+past:
+  source: https://esa.org/events/meetings/past-annual-meetings/
+  places:
+    2025: Baltimore, Maryland, USA
+    2024: Long Beach, California, USA
+    2023: Portland, Oregon, USA
+    2022: Montreal, Quebec, Canada
+    2021: Online
+    2020: Online
+    2019: Louisville, Kentucky, USA
+    2018: New Orleans, Louisiana, USA
+    2017: Portland, Oregon, USA
+    2016: Fort Lauderdale, Florida, USA
 confs:
   - year: 2026
     date: July 26-31, 2026

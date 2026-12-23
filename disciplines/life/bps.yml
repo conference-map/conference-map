@@ -5,6 +5,19 @@ society: Biophysical Society
 sub: BIOPHYS
 tier: 1
 link: https://www.biophysics.org/upcoming-annual-meetings
+past:
+  source: https://www.biophysics.org/past-annual-meetings
+  places:
+    2025: Los Angeles, California, USA
+    2024: Philadelphia, Pennsylvania, USA
+    2023: San Diego, California, USA
+    2022: San Francisco, California, USA
+    2021: Online
+    2020: San Diego, California, USA
+    2019: Baltimore, Maryland, USA
+    2018: San Francisco, California, USA
+    2017: New Orleans, Louisiana, USA
+    2016: Los Angeles, California, USA
 confs:
   - year: 2026
     date: February 21-25, 2026

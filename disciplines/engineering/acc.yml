@@ -5,6 +5,19 @@ society: American Automatic Control Council (AACC)
 sub: CTRL
 tier: 2
 link: https://a2c2.org/events/acc
+past:
+  source: https://acc2027.a2c2.org/history/
+  places:
+    2025: Denver, Colorado, USA
+    2024: Toronto, Ontario, Canada
+    2023: San Diego, California, USA
+    2022: Atlanta, Georgia, USA
+    2021: Online
+    2020: Online
+    2019: Philadelphia, Pennsylvania, USA
+    2018: Milwaukee, Wisconsin, USA
+    2017: Seattle, Washington, USA
+    2016: Boston, Massachusetts, USA
 confs:
   - year: 2026
     date: May 26-29, 2026

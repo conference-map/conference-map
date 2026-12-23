@@ -5,6 +5,19 @@ society: ECOC Steering Committee
 sub: PHOT
 tier: 2
 link: https://www.ecocexhibition.com/future-dates/
+past:
+  source: https://www.ecoc2022.org/about-ecoc/past-and-future-conferences
+  places:
+    2025: {place: "Copenhagen, Denmark", source: "https://www.ecoc2024.org/about-ecoc/future-conferences/"}
+    2024: {place: "Frankfurt, Germany", source: "https://www.ecoc2024.org/about-ecoc/future-conferences/"}
+    2023: Glasgow, United Kingdom
+    2022: Basel, Switzerland
+    2021: Bordeaux, France
+    2020: {place: "Online", source: "https://www.ecocexhibition.com/blog/ecoc-exhibition-2020-goes-virtual/"}
+    2019: Dublin, Ireland
+    2018: Rome, Italy
+    2017: Gothenburg, Sweden
+    2016: Düsseldorf, Germany
 confs:
   - year: 2026
     date: September 20-24, 2026

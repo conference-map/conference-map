@@ -5,6 +5,10 @@ society: IEEE Solid-State Circuits Society
 sub: IC
 tier: 1
 link: https://www.isscc.org/
+past:
+  places:
+    2025: {place: "San Francisco, California, USA", source: "https://www.isscc.org/s/ISSCC2025AdvanceProgram.pdf"}
+    2024: {place: "San Francisco, California, USA", source: "https://www.isscc.org/s/ISSCC2024AdvanceProgram-Final.pdf"}
 confs:
   - year: 2026
     date: February 15-19, 2026

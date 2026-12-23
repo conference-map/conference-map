@@ -6,6 +6,19 @@ society: American Society of Plant Biologists
 sub: PLANT
 tier: 1
 link: https://plantbiology.aspb.org/
+past:
+  source: https://aspb.org/wp-content/uploads/2021/09/ASPB-Annual-Meeting-Locations.pdf
+  places:
+    2025: {place: "Milwaukee, Wisconsin, USA", source: https://plantbiology.aspb.org/wp-content/uploads/2025/01/ASPB_PB25_Prospectus_Without-Prices-1-7-25.pdf}
+    2024: {place: "Honolulu, Hawaii, USA", source: https://aspb.org/committee-files/ASPB-PB24-Treasurer%20Report_Final.pdf}
+    2023: {place: "Savannah, Georgia, USA", source: https://blog.aspb.org/workshop-proposals-plant-biology-2023/}
+    2022: {place: "Portland, Oregon, USA", source: https://aspb.org/newsletter/archive/2022/ASPBNews_Q3_Summer.pdf}
+    2021: Online
+    2020: Online
+    2019: San Jose, California, USA
+    2018: Montreal, Quebec, Canada
+    2017: Honolulu, Hawaii, USA
+    2016: Austin, Texas, USA
 confs:
   - year: 2026
     date: July 18-22, 2026

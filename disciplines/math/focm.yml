@@ -7,6 +7,19 @@ sub: APPL
 tier: 2
 link: https://focm-society.org/
 checked: 2026-12-02
+past:
+  source: https://focm-society.org/conferences.html
+  places:
+    2023: Paris, France
+    2020: Cancelled
+    2017: Barcelona, Spain
+    2014: Montevideo, Uruguay
+    2011: Budapest, Hungary
+    2008: Hong Kong, China
+    2005: Santander, Spain
+    2002: Minneapolis, Minnesota, USA
+    1999: Oxford, UK
+    1997: Rio de Janeiro, Brazil
 confs:
   - year: 2026
     date: July 8-18, 2026

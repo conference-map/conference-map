@@ -5,6 +5,13 @@ society: American Society for Biochemistry and Molecular Biology
 sub: CELL
 tier: 2
 link: https://www.asbmb.org/annual-meeting
+past:
+  source: https://www.asbmb.org/meetings-events/past-meetings
+  places:
+    2025: Chicago, Illinois, USA
+    2024: {place: "San Antonio, Texas, USA", source: "https://www.asbmb.org/Asbmb.Web/media/files/atoday/ASBMBToday-2023-12.pdf#page=60"}
+    2023: {place: "Seattle, Washington, USA", source: "https://www.asbmb.org/Asbmb.Web/media/files/atoday/ASBMBToday-2022-12.pdf#page=56"}
+    2022: Philadelphia, Pennsylvania, USA
 confs:
   - year: 2026
     date: March 7-10, 2026

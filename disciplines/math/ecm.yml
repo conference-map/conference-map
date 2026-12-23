@@ -5,6 +5,18 @@ society: European Mathematical Society
 sub: PURE
 tier: 2
 link: https://www.euromathsoc.org/ecm
+past:
+  source: https://preview.euromathsoc.org/ecm
+  places:
+    2024: Seville, Spain
+    2021: {place: "Online", source: https://8ecm.eu/news/82}
+    2016: Berlin, Germany
+    2012: Kraków, Poland
+    2008: Amsterdam, Netherlands
+    2004: Stockholm, Sweden
+    2000: Barcelona, Spain
+    1996: Budapest, Hungary
+    1992: Paris, France
 confs:
   # Dates from the organisers' interim website; the EMS pages name only the city so far
   # (https://euromathsoc.org/news/bologna-will-host-the-10th-edition-of-the-european-congress-of-mathematics-in-2028!-120).

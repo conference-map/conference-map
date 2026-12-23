@@ -5,6 +5,19 @@ society: International Statistical Institute
 sub: STAT
 tier: 2
 link: https://isi-web.org/congresses
+past:
+  source: https://isi-web.org/scientific-congresses/past-wscs
+  places:
+    2025: The Hague, Netherlands
+    2023: Ottawa, Ontario, Canada
+    2021: Online
+    2019: Kuala Lumpur, Malaysia
+    2017: Marrakech, Morocco
+    2015: Rio de Janeiro, Brazil
+    2013: {place: "Hong Kong, China", source: "https://isi-web.org/proceedings-abstracts?page=2"}
+    2011: {place: "Dublin, Ireland", source: "https://isi-web.org/proceedings-abstracts?page=2"}
+    2009: {place: "Durban, South Africa", source: "https://isi-web.org/proceedings-abstracts?page=2"}
+    2007: {place: "Lisbon, Portugal", source: "https://isi-web.org/proceedings-abstracts?page=2"}
 confs:
   - year: 2027
     date: July 11-15, 2027

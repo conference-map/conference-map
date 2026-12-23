@@ -5,6 +5,12 @@ society: Institute of Mathematical Statistics
 sub: STAT
 tier: 2
 link: https://imstat.org/meetings-calendar/
+past:
+  places:
+    2025: {place: "Nashville, Tennessee, USA", source: https://imstat.org/wp-content/uploads/2021/02/Bulletin50_3.pdf}
+    2024: {place: "Bochum, Germany", source: https://imstat.org/wp-content/uploads/2024/05/Bulletin53_5.pdf}
+    2023: {place: "Toronto, Ontario, Canada", source: https://imstat.org/wp-content/uploads/2021/02/Bulletin50_3.pdf}
+    2022: {place: "London, UK", source: https://imstat.org/wp-content/uploads/2021/02/Bulletin50_3.pdf}
 confs:
   - year: 2026
     date: July 6-9, 2026

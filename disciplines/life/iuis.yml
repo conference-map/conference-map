@@ -7,6 +7,13 @@ society: International Union of Immunological Societies
 sub: IMM
 tier: 1
 link: https://iuis.org/
+past:
+  source: https://iuis.org/iuis-congresses/
+  places:
+    2025: {place: "Vienna, Austria", source: "https://iuis.org/events/iuis-2025-congress/"}
+    2023: Cape Town, South Africa
+    2019: Beijing, China
+    2016: {place: "Melbourne, Australia", source: "https://iuis.org/events/16th-international-congress-of-immunology-ici-2016/"}
 confs:
   - year: 2028
     date: TBD

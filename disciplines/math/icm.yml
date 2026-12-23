@@ -5,6 +5,19 @@ society: International Mathematical Union
 sub: PURE
 tier: 1
 link: https://www.mathunion.org/icm/past-icms
+past:
+  source: https://www.mathunion.org/icm/past-icms
+  places:
+    2022: Online
+    2018: Rio de Janeiro, Brazil
+    2014: Seoul, South Korea
+    2010: Hyderabad, India
+    2006: Madrid, Spain
+    2002: Beijing, China
+    1998: Berlin, Germany
+    1994: Zurich, Switzerland
+    1990: Kyoto, Japan
+    1986: Berkeley, California, USA
 confs:
   - year: 2026
     date: July 23-30, 2026

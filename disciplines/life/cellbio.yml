@@ -5,6 +5,19 @@ society: American Society for Cell Biology; EMBO
 sub: CELL
 tier: 1
 link: https://www.ascb.org/meetings-events/future-ascb-meetings/
+past:
+  source: https://www.ascb.org/meetings-events/past-annual-meetings/
+  places:
+    2025: Philadelphia, Pennsylvania, USA
+    2024: San Diego, California, USA
+    2023: Boston, Massachusetts, USA
+    2022: Washington, DC, USA
+    2021: Online
+    2020: Online
+    2019: Washington, DC, USA
+    2018: San Diego, California, USA
+    2017: Philadelphia, Pennsylvania, USA
+    2016: San Francisco, California, USA
 confs:
   - year: 2026
     date: December 12-15, 2026

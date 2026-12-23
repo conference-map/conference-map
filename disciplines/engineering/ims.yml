@@ -5,6 +5,19 @@ society: IEEE Microwave Theory and Technology Society (MTT-S)
 sub: PHOT
 tier: 1
 link: https://ims-ieee.org/
+past:
+  source: https://2024.ims-ieee.org/about-ims/past-and-future-ims/index.html
+  places:
+    2025: San Francisco, California, USA
+    2024: Washington, DC, USA
+    2023: San Diego, California, USA
+    2022: Denver, Colorado, USA
+    2021: Atlanta, Georgia, USA
+    2020: Online
+    2019: Boston, Massachusetts, USA
+    2018: Philadelphia, Pennsylvania, USA
+    2017: Honolulu, Hawaii, USA
+    2016: San Francisco, California, USA
 confs:
   - year: 2026
     date: June 7-12, 2026

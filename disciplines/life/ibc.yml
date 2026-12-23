@@ -6,6 +6,19 @@ society: International Association of Botanical and Mycological Societies
 sub: PLANT
 tier: 1
 link: https://www.iaptglobal.org/iabms
+past:
+  source: https://www.iaptglobal.org/iabms-history
+  places:
+    2024: Madrid, Spain
+    2017: Shenzhen, China
+    2011: Melbourne, Australia
+    2005: Vienna, Austria
+    1999: St. Louis, Missouri, USA
+    1993: {place: "Yokohama, Japan", source: "https://ibcmadrid2024.com/docs/proposalstoamend.pdf#page=78"}
+    1987: Berlin, Germany
+    1981: Sydney, Australia
+    1975: Leningrad, Soviet Union
+    1969: Seattle, Washington, USA
 confs:
   - year: 2029
     date: July 21-28, 2029

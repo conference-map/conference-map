@@ -5,6 +5,10 @@ society: American Society for Microbiology
 sub: MICRO
 tier: 1
 link: https://asm.org/events/asm-microbe/home
+past:
+  places:
+    2025: {place: "Los Angeles, California, USA", source: "https://asm.org/getcontentasset/7f507826-e985-4276-967f-4fe6e090eeef/dfc3d011-8f63-43f6-9ed8-4b444333a1d0/microbe-2025-sag-1.pdf#page=1"}
+    2024: {place: "Atlanta, Georgia, USA", source: "https://asm.org/getmedia/cad1cf1e-9f53-4287-9163-901ff7505b2e/asm-microbe-2024-final-program-comp-compressed.pdf#page=1"}
 confs:
   - year: 2026
     date: June 4-7, 2026

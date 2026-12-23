@@ -5,6 +5,19 @@ society: Federation of European Biochemical Societies
 sub: CELL
 tier: 2
 link: https://www.febs.org/events/congress/
+past:
+  source: https://www.febs.org/wp-content/uploads/2025/12/FEBS-Congress-host-cities_updated2025.pdf
+  places:
+    2025: Istanbul, Turkey
+    2024: Milan, Italy
+    2023: Tours, France
+    2022: Lisbon, Portugal
+    2021: Online
+    2019: Krakow, Poland
+    2018: Prague, Czech Republic
+    2017: Jerusalem, Israel
+    2016: Cancelled
+    2015: Berlin, Germany
 confs:
   - year: 2026
     date: July 4-8, 2026

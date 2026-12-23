@@ -5,6 +5,19 @@ society: Strategic Management Society
 sub: MGT
 tier: 2
 link: https://www.strategicmanagement.net/conferences-events/sms-conferences/
+past:
+  source: https://www.strategicmanagement.net/conferences-events/previous-conferences/
+  places:
+    2026: Berlin, Germany
+    2025: San Francisco, California, USA
+    2024: Istanbul, Turkey
+    2023: Toronto, Ontario, Canada
+    2022: London, United Kingdom
+    2021: Online
+    2020: Online
+    2019: {place: "Minneapolis, Minnesota, USA", source: "https://www.strategicmanagement.net/conferences-events/previous-conferences/page/2/"}
+    2018: {place: "Paris, France", source: "https://www.strategicmanagement.net/conferences-events/previous-conferences/page/2/"}
+    2017: {place: "Houston, Texas, USA", source: "https://www.strategicmanagement.net/conferences-events/previous-conferences/page/2/"}
 confs:
   - year: 2027
     date: October 16-19, 2027

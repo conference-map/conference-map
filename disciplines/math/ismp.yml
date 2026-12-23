@@ -5,6 +5,19 @@ society: Mathematical Optimization Society
 sub: OPT
 tier: 1
 link: https://www.mathopt.org/
+past:
+  source: https://mathopt.org/confs/ismp
+  places:
+    2024: Montreal, Quebec, Canada
+    2022: Online
+    2018: Bordeaux, France
+    2015: Pittsburgh, Pennsylvania, USA
+    2012: Berlin, Germany
+    2009: Chicago, Illinois, USA
+    2006: Rio de Janeiro, Brazil
+    2003: Copenhagen, Denmark
+    2000: Atlanta, Georgia, USA
+    1997: Lausanne, Switzerland
 confs:
   - year: 2027
     date: July 25-30, 2027

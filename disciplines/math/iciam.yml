@@ -5,6 +5,19 @@ society: International Council for Industrial and Applied Mathematics
 sub: APPL
 tier: 1
 link: https://iciam.org/iciam-congresses
+past:
+  source: https://iciam.org/congresses
+  places:
+    2023: Tokyo, Japan
+    2019: Valencia, Spain
+    2015: Beijing, China
+    2011: Vancouver, British Columbia, Canada
+    2007: Zurich, Switzerland
+    2003: Sydney, Australia
+    1999: Edinburgh, UK
+    1995: Hamburg, Germany
+    1991: Washington, DC, USA
+    1987: Paris, France
 confs:
   - year: 2027
     date: July 12-16, 2027

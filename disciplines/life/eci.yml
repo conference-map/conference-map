@@ -6,6 +6,10 @@ society: European Federation of Immunological Societies
 sub: IMM
 tier: 2
 link: https://www.efis.org/events/eci
+past:
+  places:
+    2024: {place: "Dublin, Ireland", source: "https://eci2024.org/wp-content/uploads/2024/08/ECI_2024_PROGRAMMA_DEF-20.pdf#page=1"}
+    2021: {place: "Online", source: "https://iuis.org/events/6th-european-congress-of-immunology-eci-2021/"}
 confs:
   - year: 2027
     date: September 5-8, 2027

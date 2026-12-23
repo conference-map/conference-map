@@ -5,6 +5,10 @@ society: IEEE Power & Energy Society
 sub: EE
 tier: 1
 link: https://pes-gm.org/
+past:
+  places:
+    2025: {place: "Austin, Texas, USA", source: "https://pes-gm.org/2025-austin/"}
+    2024: {place: "Seattle, Washington, USA", source: "https://pes-gm.org/wp-content/uploads/2024/07/2024-IEEE-PES-GM-Program-14Jul2024.pdf#page=1"}
 confs:
   - year: 2026
     date: July 19-23, 2026

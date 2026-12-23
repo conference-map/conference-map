@@ -5,6 +5,10 @@ society: IEEE Electron Devices Society
 sub: IC
 tier: 1
 link: https://ieee-iedm.org/
+past:
+  places:
+    2025: {place: "San Francisco, California, USA", source: "https://ieee-iedm.org/wp-content/uploads/2026/11/IEDM-2025-Final-Program-v5.pdf#page=1"}
+    2024: {place: "San Francisco, California, USA", source: "https://engage.ieee.org/rs/756-GPH-899/images/ES_TA_1012_2024_08_EDS_Conf_Brief_1012_EDS_Conf_Brief_2024_08.html?version=0"}
 confs:
   - year: 2026
     date: December 12-16, 2026

@@ -5,6 +5,19 @@ society: IEEE Control Systems Society
 sub: CTRL
 tier: 1
 link: https://ieeecss.org/conferences/full-conference-listing
+past:
+  source: https://cdc2024.ieeecss.org/cdc-history/
+  places:
+    2025: {place: "Rio de Janeiro, Brazil", source: "https://cdc2025.ieeecss.org/"}
+    2024: {place: "Milan, Italy", source: "https://cdc2024.ieeecss.org/"}
+    2023: Singapore, Singapore
+    2022: Cancún, Mexico
+    2021: Online
+    2020: Online
+    2019: Nice, France
+    2018: Miami Beach, Florida, USA
+    2017: Melbourne, Australia
+    2016: Las Vegas, Nevada, USA
 confs:
   - year: 2026
     date: December 15-18, 2026

@@ -5,6 +5,19 @@ society: The American Association of Immunologists
 sub: IMM
 tier: 1
 link: https://www.aai.org/Meetings/Future-AAI-Annual-Meetings
+past:
+  source: https://www.aai.org/education-events/events/aai-annual-meeting/
+  places:
+    2025: Honolulu, Hawaii, USA
+    2024: Chicago, Illinois, USA
+    2023: Washington, DC, USA
+    2022: Portland, Oregon, USA
+    2021: Online
+    2020: Cancelled
+    2019: San Diego, California, USA
+    2018: Austin, Texas, USA
+    2017: Washington, DC, USA
+    2016: Seattle, Washington, USA
 confs:
   - year: 2026
     date: April 15-19, 2026

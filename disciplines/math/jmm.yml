@@ -5,6 +5,10 @@ society: American Mathematical Society
 sub: GEN
 tier: 1
 link: https://jointmathematicsmeetings.org/
+past:
+  places:
+    2025: {place: "Seattle, Washington, USA", source: https://jointmathematicsmeetings.org/meetings/national/jmm2025/JMM25-ProgramoftheSessions-12-19.pdf}
+    2024: {place: "San Francisco, California, USA", source: https://jointmathematicsmeetings.org/meetings/national/jmm2024/2024_Invitation_to_Exhibit-e.pdf}
 confs:
   - year: 2026
     date: January 4-7, 2026

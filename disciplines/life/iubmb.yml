@@ -6,6 +6,19 @@ society: International Union of Biochemistry and Molecular Biology
 sub: CELL
 tier: 2
 link: https://iubmb.org/
+past:
+  source: https://iubmb.org/activities/events-archive/past-congresses/
+  places:
+    2024: Melbourne, Australia
+    2022: Lisbon, Portugal
+    2018: Seoul, South Korea
+    2015: Foz do Iguaçu, Brazil
+    2012: Seville, Spain
+    2009: Shanghai, China
+    2006: Kyoto, Japan
+    2003: Montreal, Quebec, Canada
+    2000: Birmingham, UK
+    1997: San Francisco, California, USA
 confs:
   - year: 2027
     date: September 19-23, 2027

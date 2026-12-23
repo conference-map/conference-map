@@ -6,6 +6,19 @@ society: Federation of European Microbiological Societies
 sub: MICRO
 tier: 2
 link: https://fems-microbiology.org/about_fems/network-and-activities/congress/
+past:
+  source: https://fems-microbiology.org/about_fems/network-and-activities/congress/past-congresses/
+  places:
+    2025: Milan, Italy
+    2023: Hamburg, Germany
+    2021: Online
+    2019: Glasgow, UK
+    2017: Valencia, Spain
+    2015: Maastricht, Netherlands
+    2013: Leipzig, Germany
+    2011: Geneva, Switzerland
+    2009: Gothenburg, Sweden
+    2006: Madrid, Spain
 confs:
   - year: 2027
     date: July 5-8, 2027

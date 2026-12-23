@@ -7,6 +7,12 @@ society: Federation of European Neuroscience Societies
 sub: NEURO
 tier: 2
 link: https://www.fens.org/meetings/fens-forum
+past:
+  places:
+    2024: {place: "Vienna, Austria", source: "https://www.fens.org/wp-content/uploads/2024/07/FENS-Strategic-Plan_2024-2028_Approved.pdf#page=24"}
+    2022: {place: "Paris, France", source: "https://www.fens.org/wp-content/uploads/2024/07/FENS-Strategic-Plan_2024-2028_Approved.pdf#page=24"}
+    2020: {place: "Online", source: "https://forum2020.fens.org/wp-content/uploads/sites/51/2020/05/FENS-Forum-2020-Prospectus-Updated-May-14th.pdf#page=7"}
+    2018: {place: "Berlin, Germany", source: "https://www.fens.org/wp-content/uploads/2024/07/FENS-Strategic-Plan_2024-2028_Approved.pdf#page=24"}
 confs:
   - year: 2026
     date: July 6-10, 2026

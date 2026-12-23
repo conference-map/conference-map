@@ -5,6 +5,19 @@ society: American Society of Human Genetics
 sub: GEN
 tier: 1
 link: https://www.ashg.org/meetings/future-past/
+past:
+  source: https://www.ashg.org/meetings/future-past/
+  places:
+    2025: Boston, Massachusetts, USA
+    2024: Denver, Colorado, USA
+    2023: Washington, DC, USA
+    2022: Los Angeles, California, USA
+    2021: Online
+    2020: Online
+    2019: Houston, Texas, USA
+    2018: San Diego, California, USA
+    2017: Orlando, Florida, USA
+    2016: Vancouver, British Columbia, Canada
 confs:
   - year: 2026
     date: October 20-24, 2026

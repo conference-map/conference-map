@@ -26,3 +26,5 @@
 "Sandton, South Africa":                {city: Sandton, cc: ZA, lat: -26.1060, lon: 28.0534}
 # ATBC 2026 in Jinghong: https://www.atbc2026.org/meeting-venue
 "Xishuangbanna, China":                 {city: Jinghong (Xishuangbanna), cc: CN, lat: 22.00265, lon: 100.7697}
+"Santa Margherita di Pula, Italy":      {city: Santa Margherita di Pula, cc: IT, lat: 38.9581, lon: 8.9592}
+"Hamilton Island, Australia":           {city: Hamilton Island, cc: AU, lat: -20.3533, lon: 148.9620}

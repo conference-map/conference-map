@@ -6,6 +6,19 @@ society: Society for Molecular Biology and Evolution
 sub: EVO
 tier: 2
 link: https://www.smbe.org/
+past:
+  source: https://www.smbe.org/annual-conference-archive/
+  places:
+    2025: Beijing, China
+    2024: Puerto Vallarta, Mexico
+    2023: Ferrara, Italy
+    2022: Online
+    2021: Online
+    2020: Online
+    2019: Manchester, UK
+    2018: Yokohama, Japan
+    2017: Austin, Texas, USA
+    2016: Gold Coast, Australia
 confs:
   - year: 2026
     date: June 28-July 2, 2026

@@ -5,6 +5,11 @@ society: Beijing Institute of Mathematical Sciences and Applications (BIMSA)
 sub: GEN
 tier: 2
 link: https://www.icbs.cn/
+past:
+  places:
+    2025: {place: "Beijing, China", source: https://2025.icbs.cn/}
+    2024: {place: "Beijing, China", source: https://2024.icbs.cn/}
+    2023: {place: "Beijing, China", source: https://2023.icbs.cn/}
 confs:
   - year: 2026
     date: August 9-21, 2026

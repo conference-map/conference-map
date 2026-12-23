@@ -8,6 +8,19 @@ society: European Society for Evolutionary Biology
 sub: EVO
 tier: 2
 link: https://eseb.org/congresses/
+past:
+  source: https://eseb.org/congresses-events/
+  places:
+    2025: Barcelona, Spain
+    2024: Montreal, Quebec, Canada
+    2022: Prague, Czech Republic
+    2019: Turku, Finland
+    2018: Montpellier, France
+    2017: Groningen, Netherlands
+    2015: Lausanne, Switzerland
+    2013: Lisbon, Portugal
+    2012: Ottawa, Ontario, Canada
+    2011: Tübingen, Germany
 confs:
   - year: 2027
     date: August 16-20, 2027

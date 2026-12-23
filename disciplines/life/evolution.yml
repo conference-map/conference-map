@@ -5,6 +5,19 @@ society: Society for the Study of Evolution; American Society of Naturalists; So
 sub: EVO
 tier: 1
 link: https://www.evolutionmeetings.org/
+past:
+  source: https://www.evolutionmeetings.org/past--future-meetings.html
+  places:
+    2025: Athens, Georgia, USA
+    2024: Montreal, Quebec, Canada
+    2023: Albuquerque, New Mexico, USA
+    2022: Cleveland, Ohio, USA
+    2021: Online
+    2020: Cancelled
+    2019: Providence, Rhode Island, USA
+    2018: Montpellier, France
+    2017: Portland, Oregon, USA
+    2016: Austin, Texas, USA
 confs:
   - year: 2026
     date: June 20-24, 2026

@@ -7,6 +7,19 @@ society: European Society of Human Genetics
 sub: GEN
 tier: 2
 link: https://www.eshg.org/conferences/future-eshg-meetings
+past:
+  source: https://www.eshg.org/conferences/past-eshg-meetings
+  places:
+    2025: Milan, Italy
+    2024: Berlin, Germany
+    2023: Glasgow, UK
+    2022: Vienna, Austria
+    2021: Online
+    2020: Online
+    2019: Gothenburg, Sweden
+    2018: Milan, Italy
+    2017: Copenhagen, Denmark
+    2016: Barcelona, Spain
 confs:
   - year: 2026
     date: June 13-16, 2026
