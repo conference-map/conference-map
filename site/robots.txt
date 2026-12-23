@@ -1,3 +1,0 @@
-User-agent: *
-Allow: /
-Sitemap: https://confmap.xiangzi34.com/sitemap.xml
