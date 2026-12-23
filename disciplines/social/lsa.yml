@@ -5,6 +5,19 @@ society: Linguistic Society of America
 sub: LING
 tier: 1
 link: https://www.lsadc.org/lsa-annual-meeting
+past:
+  source: https://www.lsadc.org/past_annual_meetings
+  places:
+    2025: Philadelphia, Pennsylvania, USA
+    2024: New York, New York, USA
+    2023: Denver, Colorado, USA
+    2022: Washington, DC, USA
+    2021: Online
+    2020: New Orleans, Louisiana, USA
+    2019: New York, New York, USA
+    2018: Salt Lake City, Utah, USA
+    2017: Austin, Texas, USA
+    2016: Washington, DC, USA
 confs:
   - year: 2026
     date: January 8-11, 2026

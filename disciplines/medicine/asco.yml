@@ -5,6 +5,10 @@ society: American Society of Clinical Oncology
 sub: ONC
 tier: 1
 link: https://www.asco.org/annual-meeting
+past:
+  places:
+    2025: {place: "Chicago, Illinois, USA", source: https://connection.asco.org/do/2025-asco-annual-meeting-forefront-of-change}
+    2024: {place: "Chicago, Illinois, USA", source: https://connection.asco.org/do/2024-asco-annual-meeting-preview-experience-world-inspiration}
 confs:
   - year: 2026
     date: May 29-June 2, 2026

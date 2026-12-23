@@ -5,6 +5,10 @@ society: American Physical Society
 sub: AMO
 tier: 2
 link: https://engage.aps.org/damop/annual
+past:
+  places:
+    2025: {place: "Portland, Oregon, USA", source: https://www.aps.org/events/2025/atomic-molecular-optical-physics}
+    2024: {place: "Fort Worth, Texas, USA", source: https://www.aps.org/events/2024/55th-meeting-damop}
 confs:
   - year: 2026
     date: June 1-5, 2026

@@ -5,6 +5,19 @@ society: American Political Science Association
 sub: POL
 tier: 1
 link: https://apsanet.org/events/annual-meeting-exhibition/
+past:
+  source: https://apsanet.org/events/upcoming-apsa-conferences/past-apsa-conferences/
+  places:
+    2025: Vancouver, British Columbia, Canada
+    2024: Philadelphia, Pennsylvania, USA
+    2023: Los Angeles, California, USA
+    2022: Montreal, Quebec, Canada
+    2021: Seattle, Washington, USA
+    2020: Online
+    2019: Washington, DC, USA
+    2018: Boston, Massachusetts, USA
+    2017: San Francisco, California, USA
+    2016: Philadelphia, Pennsylvania, USA
 confs:
   - year: 2026
     date: September 3-6, 2026

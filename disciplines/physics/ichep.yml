@@ -7,6 +7,19 @@ society: International Union of Pure and Applied Physics (IUPAP)
 sub: HEP
 tier: 1
 link: https://ictp-saifr.org/ichep2026/ichep.html
+past:
+  source: https://www.ichep2022.it/past_editions/
+  places:
+    2024: {place: "Prague, Czech Republic", source: https://indico.cern.ch/event/1291157/overview}
+    2022: {place: "Bologna, Italy", source: https://www.ichep2022.it/}
+    2020: Online
+    2018: Seoul, South Korea
+    2016: Chicago, Illinois, USA
+    2014: Valencia, Spain
+    2012: Melbourne, Australia
+    2010: Paris, France
+    2008: Philadelphia, Pennsylvania, USA
+    2006: Moscow, Russia
 confs:
   - year: 2026
     date: July 30-August 5, 2026

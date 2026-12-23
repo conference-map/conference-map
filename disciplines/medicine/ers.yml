@@ -5,6 +5,19 @@ society: European Respiratory Society
 sub: RESP
 tier: 1
 link: https://www.ersnet.org/congress-and-events/congress/
+past:
+  source: https://channel.ersnet.org/programme-live-310
+  places:
+    2025: Amsterdam, Netherlands
+    2024: Vienna, Austria
+    2023: Milan, Italy
+    2022: Barcelona, Spain
+    2021: Online
+    2020: Online
+    2019: Madrid, Spain
+    2018: Paris, France
+    2017: Milan, Italy
+    2016: London, United Kingdom
 confs:
   - year: 2026
     date: September 5-9, 2026

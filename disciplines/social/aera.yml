@@ -5,6 +5,19 @@ society: American Educational Research Association
 sub: EDU
 tier: 1
 link: https://www.aera.net/Events-Meetings/Annual-Meeting
+past:
+  source: https://www.aera.net/Events-Meetings/Webcasts-of-Lectures-Events/Annual-Meeting-Webcasts
+  places:
+    2025: Denver, Colorado, USA
+    2024: Philadelphia, Pennsylvania, USA
+    2023: Chicago, Illinois, USA
+    2022: San Diego, California, USA
+    2021: {place: "Online", source: https://www.aera.net/Events-Meetings/2021-Annual-Meeting}
+    2020: Cancelled
+    2019: Toronto, Ontario, Canada
+    2018: New York City, New York, USA
+    2017: San Antonio, Texas, USA
+    2016: Washington, DC, USA
 confs:
   - year: 2026
     date: April 8-12, 2026

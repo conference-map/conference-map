@@ -5,6 +5,19 @@ society: American Physical Society
 sub: PLASMA
 tier: 1
 link: https://engage.aps.org/dpp/meetings/annual-meeting
+past:
+  source: https://higherlogicdownload.s3.amazonaws.com/APS/b702bb59-ce08-4ebc-b70c-ab50811fa080/UploadedImages/Annual_Meeting_Dates_and_Locations_from_1959v2.pdf
+  places:
+    2025: Long Beach, California, USA
+    2024: Atlanta, Georgia, USA
+    2023: Denver, Colorado, USA
+    2022: Spokane, Washington, USA
+    2021: Pittsburgh, Pennsylvania, USA
+    2020: Online
+    2019: Fort Lauderdale, Florida, USA
+    2018: Portland, Oregon, USA
+    2017: Milwaukee, Wisconsin, USA
+    2016: San Jose, California, USA
 confs:
   - year: 2026
     date: November 2-6, 2026

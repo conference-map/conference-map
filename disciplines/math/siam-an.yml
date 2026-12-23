@@ -6,6 +6,10 @@ society: Society for Industrial and Applied Mathematics
 sub: APPL
 tier: 2
 link: https://www.siam.org/conferences-events/
+past:
+  places:
+    2025: {place: "Montréal, Québec, Canada", source: https://www.siam.org/conferences-events/past-event-archive/an25/}
+    2024: {place: "Spokane, Washington, USA", source: https://www.siam.org/conferences-events/past-event-archive/an24/}
 confs:
   - year: 2026
     date: July 6-10, 2026

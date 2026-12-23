@@ -6,6 +6,19 @@ society: IUPAP Commission C4 (Astroparticle Physics)
 sub: ASTRO
 tier: 2
 link: https://www.icrc2027.ar/
+past:
+  source: https://www.icrc2023.org/misc/2021/07/13/Past-ICRCs.html
+  places:
+    2025: {place: "Geneva, Switzerland", source: https://indico.cern.ch/event/1258933/page/30489-in-geneva}
+    2023: {place: "Nagoya, Japan", source: https://www.icrc2023.org/}
+    2021: Online
+    2019: Madison, Wisconsin, USA
+    2017: Busan, South Korea
+    2015: The Hague, Netherlands
+    2013: Rio de Janeiro, Brazil
+    2011: Beijing, China
+    2009: Łódź, Poland
+    2007: Mérida, Mexico
 confs:
   - year: 2027
     date: July 20-29, 2027

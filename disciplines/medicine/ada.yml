@@ -5,6 +5,19 @@ society: American Diabetes Association
 sub: ENDO
 tier: 1
 link: https://professional.diabetes.org/scientific-sessions
+past:
+  source: https://professional.diabetes.org/es/node/2661
+  places:
+    2025: Chicago, Illinois, USA
+    2024: Orlando, Florida, USA
+    2023: San Diego, California, USA
+    2022: New Orleans, Louisiana, USA
+    2021: Online
+    2020: Online
+    2019: San Francisco, California, USA
+    2018: Orlando, Florida, USA
+    2017: San Diego, California, USA
+    2016: New Orleans, Louisiana, USA
 confs:
   - year: 2026
     date: June 5-8, 2026

@@ -5,6 +5,19 @@ society: International Sociological Association
 sub: SOC
 tier: 1
 link: https://www.isa-sociology.org/
+past:
+  source: https://www.isa-sociology.org/about-isa/history-and-archive/past-events-archive/past-isa-world-congresses-of-sociology
+  places:
+    2023: Melbourne, Australia
+    2018: Toronto, Ontario, Canada
+    2014: Yokohama, Japan
+    2010: Gothenburg, Sweden
+    2006: Durban, South Africa
+    2002: Brisbane, Australia
+    1998: Montreal, Quebec, Canada
+    1994: Bielefeld, Germany
+    1990: Madrid, Spain
+    1986: New Delhi, India
 confs:
   - year: 2027
     date: July 4-10, 2027

@@ -5,6 +5,11 @@ society: United European Gastroenterology
 sub: GI
 tier: 1
 link: https://ueg.eu/week
+past:
+  places:
+    2025: {place: "Berlin, Germany", source: https://ueg.eu/files/3693/f23d125da1e29e34c552f448610ff25f.pdf}
+    2024: {place: "Vienna, Austria", source: https://ueg.eu/files/2847/fdf1bc5669e8ff5ba45d02fded729feb.pdf#page=18}
+    2023: {place: "Copenhagen, Denmark", source: https://ueg.eu/files/2847/fdf1bc5669e8ff5ba45d02fded729feb.pdf#page=20}
 confs:
   - year: 2026
     date: October 17-20, 2026

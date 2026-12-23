@@ -5,6 +5,10 @@ society: AASLD, AGA, ASGE and SSAT
 sub: GI
 tier: 1
 link: https://ddw.org/
+past:
+  places:
+    2025: {place: "San Diego, California, USA", source: https://ddw.org/wp-content/uploads/2025/04/DDW-2025-Schedule-at-a-Glance.pdf}
+    2024: {place: "Washington, D.C., USA", source: https://ddw.org/wp-content/uploads/2024/04/DDW-2024-Disclosure-Index_Final.pdf}
 confs:
   - year: 2026
     date: May 2-5, 2026

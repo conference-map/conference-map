@@ -5,6 +5,13 @@ society: European Society of Cardiology
 sub: CARD
 tier: 1
 link: https://www.escardio.org/events/congresses/esc-congress/
+past:
+  source: https://esc365.escardio.org/event/2141
+  places:
+    2025: Madrid, Spain
+    2024: London, United Kingdom
+    2023: Amsterdam, Netherlands
+    2022: Barcelona, Spain
 confs:
   - year: 2026
     date: August 28-31, 2026

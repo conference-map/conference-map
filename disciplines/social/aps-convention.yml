@@ -5,6 +5,19 @@ society: Association for Psychological Science
 sub: PSY
 tier: 1
 link: https://www.psychologicalscience.org/
+past:
+  source: https://www.psychologicalscience.org/conventions/archive/
+  places:
+    2025: Washington, DC, USA
+    2024: San Francisco, California, USA
+    2023: Washington, DC, USA
+    2022: Chicago, Illinois, USA
+    2021: Online
+    2020: {place: "Cancelled", source: https://www.psychologicalscience.org/conventions/annual/aps-coronavirus}
+    2019: Washington, DC, USA
+    2018: San Francisco, California, USA
+    2017: Boston, Massachusetts, USA
+    2016: Chicago, Illinois, USA
 confs:
   - year: 2026
     date: May 28-30, 2026

@@ -5,6 +5,19 @@ society: American Society of Hematology
 sub: HEM
 tier: 1
 link: https://www.hematology.org/meetings/annual-meeting
+past:
+  source: https://www.hematology.org/meetings/annual-meeting/past-meetings
+  places:
+    2025: Orlando, Florida, USA
+    2024: San Diego, California, USA
+    2023: San Diego, California, USA
+    2022: New Orleans, Louisiana, USA
+    2021: Atlanta, Georgia, USA
+    2020: Online
+    2019: Orlando, Florida, USA
+    2018: San Diego, California, USA
+    2017: Atlanta, Georgia, USA
+    2016: San Diego, California, USA
 confs:
   - year: 2026
     date: December 12-15, 2026

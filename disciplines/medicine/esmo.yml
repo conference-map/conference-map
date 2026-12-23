@@ -5,6 +5,13 @@ society: European Society for Medical Oncology
 sub: ONC
 tier: 1
 link: https://www.esmo.org/meeting-calendar
+past:
+  source: https://dam.esmo.org/image/upload/ESMO-Congress-2024-Climate-Change-Task-Force-How-to-Build-More-Sustainable-and-Environmentally-Friendly-Oncology-Care.pdf#page=7
+  places:
+    2025: {place: "Berlin, Germany", source: https://www.esmo.org/meeting-calendar/esmo-congress-2025/}
+    2024: Barcelona, Spain
+    2023: Madrid, Spain
+    2022: Paris, France
 confs:
   - year: 2026
     date: October 23-27, 2026

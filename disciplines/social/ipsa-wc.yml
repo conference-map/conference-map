@@ -5,6 +5,19 @@ society: International Political Science Association
 sub: POL
 tier: 1
 link: https://www.ipsa.org/
+past:
+  source: https://www.ipsa.org/events/congress/past-world-congresses
+  places:
+    2025: Seoul, South Korea
+    2023: Buenos Aires, Argentina
+    2021: Online
+    2018: Brisbane, Australia
+    2016: Poznań, Poland
+    2014: Montreal, Quebec, Canada
+    2012: Madrid, Spain
+    2009: Santiago, Chile
+    2006: Fukuoka, Japan
+    2003: Durban, South Africa
 confs:
   - year: 2027
     date: July 24-28, 2027

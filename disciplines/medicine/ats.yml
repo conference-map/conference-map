@@ -5,6 +5,19 @@ society: American Thoracic Society
 sub: RESP
 tier: 1
 link: https://site.thoracic.org/events/ats-international-conference
+past:
+  source: https://site.thoracic.org/conference/about/conference-history/past-annual-meetings-international-conferences
+  places:
+    2025: {place: "San Francisco, California, USA", source: https://conference.thoracic.org/exhibitors/resources/2026/2025-audit.pdf}
+    2024: San Diego, California, USA
+    2023: Washington, D.C., USA
+    2022: San Francisco, California, USA
+    2021: Online
+    2020: Online
+    2019: Dallas, Texas, USA
+    2018: San Diego, California, USA
+    2017: Washington, D.C., USA
+    2016: San Francisco, California, USA
 confs:
   - year: 2026
     date: May 15-20, 2026

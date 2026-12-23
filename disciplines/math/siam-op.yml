@@ -7,6 +7,10 @@ sub: OPT
 tier: 2
 link: https://www.siam.org/get-involved/connect-with-a-community/activity-groups/optimization/
 checked: 2026-12-02
+past:
+  places:
+    2023: {place: "Seattle, Washington, USA", source: https://www.siam.org/conferences-events/past-event-archive/op23/}
+    2021: {place: "Online", source: https://www.siam.org/conferences-events/past-event-archive/op21/}
 confs:
   - year: 2026
     date: June 2-5, 2026

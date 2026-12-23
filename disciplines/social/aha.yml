@@ -5,6 +5,13 @@ society: American Historical Association
 sub: HUM
 tier: 1
 link: https://www.historians.org/events/annual-meeting/
+past:
+  source: https://www.historians.org/events/annual-meeting/past-meetings/
+  places:
+    2026: Chicago, Illinois, USA
+    2025: New York City, New York, USA
+    2024: San Francisco, California, USA
+    2023: Philadelphia, Pennsylvania, USA
 confs:
   - year: 2027
     date: January 7-10, 2027

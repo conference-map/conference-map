@@ -5,6 +5,19 @@ society: International Studies Association
 sub: POL
 tier: 2
 link: https://www.isanet.org/Conferences/Upcoming
+past:
+  source: https://www.isanet.org/Conferences/Archive
+  places:
+    2025: Chicago, Illinois, USA
+    2024: San Francisco, California, USA
+    2023: Montreal, Quebec, Canada
+    2022: Nashville, Tennessee, USA
+    2021: Online
+    2020: Cancelled
+    2019: Toronto, Ontario, Canada
+    2018: San Francisco, California, USA
+    2017: Baltimore, Maryland, USA
+    2016: Atlanta, Georgia, USA
 confs:
   - year: 2026
     date: March 22-25, 2026

@@ -5,6 +5,19 @@ society: American Astronomical Society
 sub: ASTRO
 tier: 2
 link: https://aas.org/meetings
+past:
+  source: https://aas.org/meetings/past-meetings
+  places:
+    2025: Anchorage, Alaska, USA
+    2024: Madison, Wisconsin, USA
+    2023: Albuquerque, New Mexico, USA
+    2022: Pasadena, California, USA
+    2021: Online
+    2020: Online
+    2019: St. Louis, Missouri, USA
+    2018: Denver, Colorado, USA
+    2017: Austin, Texas, USA
+    2016: San Diego, California, USA
 confs:
   - year: 2026
     date: June 14-18, 2026

@@ -5,6 +5,19 @@ society: Optica, IEEE Photonics Society and American Physical Society
 sub: AMO
 tier: 1
 link: https://www.cleoconference.org/
+past:
+  source: https://cleoconference.org/conference-archives/
+  places:
+    2025: Long Beach, California, USA
+    2024: Charlotte, North Carolina, USA
+    2023: San Jose, California, USA
+    2022: San Jose, California, USA
+    2021: Online
+    2020: Online
+    2019: San Jose, California, USA
+    2018: San Jose, California, USA
+    2017: San Jose, California, USA
+    2016: San Jose, California, USA
 confs:
   - year: 2026
     date: May 17-21, 2026

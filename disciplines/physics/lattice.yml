@@ -5,6 +5,19 @@ description: International Symposium on Lattice Field Theory
 sub: HEP
 tier: 2
 link: https://indico.global/event/16853/
+past:
+  source: https://indico.global/event/14504/page/4464-previous-lattice-conferences
+  places:
+    2025: Mumbai, India
+    2024: Liverpool, UK
+    2023: {place: "Batavia, Illinois, USA", source: https://indico.fnal.gov/event/57249/}
+    2022: Bonn, Germany
+    2021: {place: "Online", source: https://indico.cern.ch/event/1006302/}
+    2020: {place: "Cancelled", source: https://indico.hiskp.uni-bonn.de/event/40/page/84-previous-lattice-conferences}
+    2019: Wuhan, China
+    2018: East Lansing, Michigan, USA
+    2017: Granada, Spain
+    2016: Southampton, UK
 confs:
   - year: 2026
     date: July 26-August 1, 2026

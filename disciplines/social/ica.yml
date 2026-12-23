@@ -5,6 +5,19 @@ society: International Communication Association
 sub: COMM
 tier: 1
 link: https://www.icahdq.org/general/custom.asp?page=annual-conference
+past:
+  source: https://www.icahdq.org/general/custom.asp?page=annual-conference
+  places:
+    2025: Denver, Colorado, USA
+    2024: Gold Coast, Australia
+    2023: Toronto, Ontario, Canada
+    2022: Paris, France
+    2021: Online
+    2020: Online
+    2019: Washington, DC, USA
+    2018: Prague, Czech Republic
+    2017: San Diego, California, USA
+    2016: Fukuoka, Japan
 confs:
   - year: 2026
     date: June 4-8, 2026

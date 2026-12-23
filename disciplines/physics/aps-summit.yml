@@ -7,6 +7,9 @@ society: American Physical Society
 sub: GEN
 tier: 1
 link: https://summit.aps.org/
+past:
+  places:
+    2025: {place: "Anaheim, California, USA", source: https://www.aps.org/events/2025/joint-meeting}
 confs:
   - year: 2026
     date: March 15-20, 2026

@@ -5,6 +5,19 @@ society: American Psychological Association
 sub: PSY
 tier: 1
 link: https://convention.apa.org/
+past:
+  source: https://convention.apa.org/past-convention-programs
+  places:
+    2025: Denver, Colorado, USA
+    2024: Seattle, Washington, USA
+    2023: Washington, DC, USA
+    2022: Minneapolis, Minnesota, USA
+    2021: Online
+    2020: Online
+    2019: Chicago, Illinois, USA
+    2018: San Francisco, California, USA
+    2017: Washington, DC, USA
+    2016: {place: "Denver, Colorado, USA", source: https://www.apa.org/about/apa/archives/meeting-directory}
 confs:
   - year: 2026
     date: August 6-8, 2026

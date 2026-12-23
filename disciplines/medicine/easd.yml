@@ -5,6 +5,19 @@ society: European Association for the Study of Diabetes
 sub: ENDO
 tier: 1
 link: https://www.easd.org/annual-meeting/
+past:
+  source: https://www.easd.org/uploads/EASD_folder_21x21_2024.pdf#page=14
+  places:
+    2025: {place: "Vienna, Austria", source: https://www.easd.org/sites/default/files/EASD2025_Media-Guidelines.pdf}
+    2024: Madrid, Spain
+    2023: Hamburg, Germany
+    2022: Stockholm, Sweden
+    2021: {place: Online, source: https://www.easd.org/uploads/EASD_folder_21x21_2021_TBH.pdf#page=5}
+    2020: {place: Online, source: https://www.easd.org/sites/default/files/List%20by%20country%202020Web.pdf}
+    2019: Barcelona, Spain
+    2018: Berlin, Germany
+    2017: Lisbon, Portugal
+    2016: Munich, Germany
 confs:
   - year: 2026
     date: September 28-October 2, 2026

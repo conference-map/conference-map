@@ -5,6 +5,19 @@ description: International Conference on Ultra-relativistic Nucleus-Nucleus Coll
 sub: HEP
 tier: 2
 link: https://indico.cern.ch/event/1622375/
+past:
+  source: https://indico.cern.ch/event/1622375/page/41971-previous-meetings
+  places:
+    2025: Frankfurt, Germany
+    2023: Houston, Texas, USA
+    2022: Kraków, Poland
+    2019: Wuhan, China
+    2018: Venice, Italy
+    2017: Chicago, Illinois, USA
+    2015: Kobe, Japan
+    2014: Darmstadt, Germany
+    2012: Washington, DC, USA
+    2011: Annecy, France
 confs:
   - year: 2027
     date: March 21-27, 2027

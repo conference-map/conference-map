@@ -5,6 +5,19 @@ society: American Astronomical Society
 sub: ASTRO
 tier: 1
 link: https://aas.org/meetings
+past:
+  source: https://aas.org/meetings/past-meetings
+  places:
+    2025: National Harbor, Maryland, USA
+    2024: New Orleans, Louisiana, USA
+    2023: Seattle, Washington, USA
+    2022: Cancelled
+    2021: Online
+    2020: Honolulu, Hawaii, USA
+    2019: Seattle, Washington, USA
+    2018: Washington, DC, USA
+    2017: Grapevine, Texas, USA
+    2016: Kissimmee, Florida, USA
 confs:
   - year: 2026
     date: January 4-8, 2026

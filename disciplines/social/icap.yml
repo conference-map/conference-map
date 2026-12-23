@@ -5,6 +5,19 @@ society: International Association of Applied Psychology
 sub: PSY
 tier: 2
 link: https://iaapsy.org/icap
+past:
+  source: https://iaapsy.org/site/assets/files/1696/centennialbooklet-draft9.pdf
+  places:
+    2023: {place: "Cancelled", source: https://iaapsy.org/site/assets/files/2327/iaap_2022e-newsdiv_17_july2022_27_6_22.pdf}
+    2018: Montreal, Quebec, Canada
+    2014: Paris, France
+    2010: Melbourne, Australia
+    2006: Athens, Greece
+    2002: Singapore, Singapore
+    1998: San Francisco, California, USA
+    1994: Madrid, Spain
+    1990: Kyoto, Japan
+    1986: Jerusalem, Israel
 confs:
   - year: 2026
     date: July 21-25, 2026

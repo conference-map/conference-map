@@ -6,6 +6,19 @@ society: European Physical Society, High Energy and Particle Physics Division
 sub: HEP
 tier: 2
 link: https://eps-hepp.web.cern.ch/
+past:
+  source: https://www.eps-hep2027.eu/
+  places:
+    2025: Marseille, France
+    2023: Hamburg, Germany
+    2021: Online
+    2019: Ghent, Belgium
+    2017: Venice, Italy
+    2015: {place: "Vienna, Austria", source: https://members.eps.org/page/publi_proceedings}
+    2013: {place: "Stockholm, Sweden", source: https://members.eps.org/page/publi_proceedings}
+    2011: {place: "Grenoble, France", source: https://members.eps.org/page/publi_proceedings}
+    2009: {place: "Kraków, Poland", source: https://members.eps.org/page/publi_proceedings}
+    2007: {place: "Manchester, UK", source: https://hep2009.ifj.edu.pl/}
 confs:
   # The conference site lists a 2027-07-26 start, while Indico lists 2027-07-25. https://www.eps-hep2027.eu/registration.html and https://indico.cern.ch/event/1748914/overview
   - year: 2027

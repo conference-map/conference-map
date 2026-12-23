@@ -5,6 +5,12 @@ society: Modern Language Association
 sub: HUM
 tier: 1
 link: https://www.mla.org/Events
+past:
+  places:
+    2026: {place: "Toronto, Ontario, Canada", source: https://www.mla.org/content/download/192668/file/ConventionGuide-2026-WEB.pdf}
+    2025: {place: "New Orleans, Louisiana, USA", source: https://www.mla.org/content/download/191636/file/MLA-Annual-Report-22-23.pdf}
+    2024: {place: "Philadelphia, Pennsylvania, USA", source: https://www.mla.org/content/download/191636/file/MLA-Annual-Report-22-23.pdf}
+    2023: {place: "San Francisco, California, USA", source: https://www.mla.org/content/download/191636/file/MLA-Annual-Report-22-23.pdf}
 confs:
   # The MLA guide (p. 15) directs authors to individual calls; April 1 was for session organizers. No convention-wide paper deadline was found.
   - year: 2027

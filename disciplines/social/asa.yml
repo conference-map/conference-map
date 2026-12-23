@@ -5,6 +5,10 @@ society: American Sociological Association
 sub: SOC
 tier: 1
 link: https://www.asanet.org/annual-meeting/future-annual-meetings1/
+past:
+  places:
+    2025: {place: "Chicago, Illinois, USA", source: "https://my.asanet.org/cv5/cgi-bin/eventsdll.dll/EventInfo?SESSIONALTCD=25AM"}
+    2024: {place: "Montreal, Quebec, Canada", source: https://www.asanet.org/wp-content/uploads/2025/02/2024-ASA-Year-in-Review.pdf}
 confs:
   - year: 2026
     date: August 7-11, 2026
