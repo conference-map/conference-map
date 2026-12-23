@@ -6,7 +6,7 @@
 
 你可以复制、转载、修改并用于任何用途，包括商业用途，只需注明出处，例如：
 
-> 会议数据来自 Conference Map（https://github.com/xzx34/conference-map），CC BY 4.0
+> 会议数据来自 Conference Map（https://confmap.xiangzi34.com），CC BY 4.0
 
 `site/data/cs.json` 来自 [ccfddl/ccf-deadlines](https://github.com/ccfddl/ccf-deadlines)，沿用其 MIT 许可，
 原文见 [`site/data/ccf-deadlines-LICENSE.txt`](../site/data/ccf-deadlines-LICENSE.txt)。

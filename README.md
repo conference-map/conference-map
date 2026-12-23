@@ -2,11 +2,11 @@
 
 [![Sync data & deploy](https://github.com/xzx34/conference-map/actions/workflows/deploy.yml/badge.svg)](https://github.com/xzx34/conference-map/actions/workflows/deploy.yml)
 
-<https://xzx34.github.io/conference-map/>
+<https://confmap.xiangzi34.com/>
 
 学术会议的举办城市、会期和投稿截止时间，标在一张世界地图上。界面有中文和英文两种。
 
-[![Conference Map 的计算机学科页面](site/assets/og.jpg)](https://xzx34.github.io/conference-map/)
+[![Conference Map 的计算机学科页面](site/assets/og.jpg)](https://confmap.xiangzi34.com/)
 
 [English](#english)
 
@@ -22,7 +22,7 @@
 ```bash
 python3 -m venv .venv && .venv/bin/pip install -r requirements.txt
 git clone --depth 1 https://github.com/ccfddl/ccf-deadlines.git vendor/ccf-deadlines
-export SITE_URL=https://xzx34.github.io/conference-map/   # 自己部署时换成你的站点地址
+export SITE_URL=https://confmap.xiangzi34.com/   # 自己部署时换成你的站点地址
 .venv/bin/python scripts/test_build.py     # 构建脚本的回归测试
 .venv/bin/python scripts/build_data.py     # 生成 site/data/*.json
 .venv/bin/python scripts/build_pages.py    # 生成 site/<学科>/index.html

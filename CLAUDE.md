@@ -4,7 +4,7 @@
 
 2026-12-01，仓库所有者（GitHub `xzx34`）把本项目交给 Claude 作为**总负责人**，负责维护、调整和更新。所有者当时定下：
 
-- 仓库公开：<https://github.com/xzx34/conference-map>，站点 <https://xzx34.github.io/conference-map/>（GitHub Pages，由 Actions 部署）。
+- 仓库公开：<https://github.com/xzx34/conference-map>，站点 <https://confmap.xiangzi34.com/>（GitHub Pages，由 Actions 部署；旧网址 <https://xzx34.github.io/conference-map/> 会跳转过来）。
 - 许可：代码 MIT（`LICENSE`），整理的数据 CC BY 4.0（`disciplines/LICENSE.md`）。
 - **改动直接提交并推送到 `main`**，不需要走 PR。推送后 Actions 会自动重建并部署。
 
@@ -41,7 +41,7 @@
    ```bash
    python3 -m venv .venv && .venv/bin/pip install -r requirements.txt
    git clone --depth 1 https://github.com/ccfddl/ccf-deadlines.git vendor/ccf-deadlines   # 已有就 git -C vendor/ccf-deadlines pull
-   export SITE_URL=https://xzx34.github.io/conference-map/
+   export SITE_URL=https://confmap.xiangzi34.com/
    .venv/bin/python scripts/test_build.py
    .venv/bin/python scripts/build_data.py --src vendor/ccf-deadlines --strict
    .venv/bin/python scripts/build_pages.py
@@ -78,11 +78,9 @@
 ## 当前待办（2026-12-22）
 
 - **独立成正式的开源项目**（所有者 2026-12-22 定）：
-  - 建一个 GitHub 组织 `conference-map`，仓库搬过去。GitHub 没有建组织的接口，由所有者的另一个 agent 在网页上建。
-  - 域名由所有者来买：买一个和本人相关的通用域名，所有项目都挂在它的子域名下，不为每个项目单独买。买好之前，不要把候选域名写进这个公开仓库。
-  - 组织和域名都齐了再一起搬，地址只换一次。搬走后 GitHub 不会替旧网址跳转，要在所有者的主页仓库 `xzx34.github.io` 里放跳转页。`REPO`、`SITE_URL`、`maintain.py` 的 `REPO_URL`、README 和许可文件里的地址都要一起改。
+  - 域名：所有者买了 `xiangzi34.com`（Cloudflare，自动续费），所有项目都挂在它的子域名下，不为每个项目单独买。本站用 `confmap.xiangzi34.com`，解析是一条 CNAME，指向 `conference-map.github.io`，不开 Cloudflare 代理（开了 GitHub 签不了证书）。
+  - 组织：GitHub 组织 `conference-map` 已经建好，所有者是管理员。仓库搬过去以后，GitHub 不会替旧网址 `xzx34.github.io/conference-map/` 跳转，要靠主页仓库 `xzx34.github.io` 里的跳转页，先放跳转页再搬。`xzx34` 名下不要再建叫 `conference-map` 的仓库，否则 GitHub 会删掉旧仓库地址的跳转。
   - 还没定：打开根目录是继续跳到 `/cs/`，还是改成全部学科的地图。
-
 - `data-update` issue 里还剩：SIAM OP 和 FoCM 的下一届还没公布（FoCM 还在征集 2029 年的主办方）；ICBS 2027 仍为 TBD。
 - 2026-12-22 补齐了没写时区的和已经截止的截稿时间。未来 12 个月的 107 场会议（计算机除外）里，还剩 12 场没有截稿信息：AGU、INFORMS、ICIS、IEDM、Cell Bio、ASHG、ASH、AHA（心脏协会）、AAS 夏季会议、DAMOP、APS DPP 的 2027 届，官方还没公布具体日期；MLA 没有全会统一的截稿日。
 - 经济管理 2026-12-03 上线，27 个系列，由 GPT 查官网、另一个 GPT 引原文复核，脚本再在现行页面上逐字查找原文。没收的：CICF（2027 年还没公布）、计量经济学会世界大会（下一届还没公布，学会网站拒绝脚本访问）。SMS 官网要先过人机验证，SMS 2027 的会期和会场只由两个 GPT 读到，没能用脚本或浏览器核对。
