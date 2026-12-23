@@ -39,7 +39,7 @@
 3. 看待办：
    - 带 `data-update` 标签的 issue，由 `scripts/check_stale.py` 自动维护，列出需要去官网核对的会议；
    - 别人提的 issue 和 PR：`gh issue list`、`gh pr list`。网页底部的“报错或补充”通向 issue 表单，标签是 `report` 和 `suggestion`。
-4. 审 PR：打开 `source`，逐个值对照原文，再看是否符合收录标准。格式由 `.github/workflows/check.yml` 自动检查，它不会打开网页。
+4. 审 PR：打开 `source`，逐个值对照原文，再看是否符合收录标准。格式由 `.github/workflows/check.yml` 自动检查，它不会打开网页。第一次来的人提的 PR，要先批准检查才会运行；批准前看清楚它没有改 `.github/` 和 `scripts/`。
 5. 抽查每周更新的提交：`git log --grep "GPT checked" --since "2 weeks ago"`，挑几条改动打开 `source` 对一下。发现改错了，就改回来，并想想要不要收紧 `scripts/prompts/` 或 `maintain.py` 的检查。
 
 本地验证：

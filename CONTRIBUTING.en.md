@@ -15,7 +15,7 @@ Each conference series has one file, in the directory of its discipline, such as
 
 1. Open the file on GitHub and click the pencil at the top right to edit it. There is nothing to install.
 2. Every date, place and deadline must be stated on an official page, and the address of that page goes into `source`. Write `TBD` for what you cannot find. Do not guess, and do not work it out from earlier years: people submit papers and book flights from this information.
-3. Open a pull request. The format is checked automatically within a few minutes, and any problem is shown on the line it is in.
+3. Open a pull request. The format is checked automatically, and any problem is shown on the line it is in. If it is your first pull request here, the check starts once a maintainer has approved it.
 4. A maintainer compares the change with the official page and merges it. The site follows a few minutes later.
 
 To add an edition, add a block at the end of `confs`; to add a series, create a file. [Data format](disciplines/README.en.md) describes every field, with examples.

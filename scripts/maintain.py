@@ -419,7 +419,7 @@ def asked(ids: list[str]) -> list[dict]:
                     found |= hit
                     out.append({"kind": "call", "file": s.file, "series": s.data["title"], "year": c["year"],
                                 "text": f"**{s.data['title']} {c['year']}**（`{s.file}`）：查这一届的全部截稿时间，"
-                                        "包括已经截止的；`source` 打不开的，换成现行的官方页面"})
+                                        "包括已经截止的"})
     if missing := set(ids) - found:
         sys.exit("no such edition: " + ", ".join(sorted(missing)))
     return out
