@@ -1,0 +1,31 @@
+title: EBSA Congress
+title_zh: 欧洲生物物理学大会
+description: European Biophysics Congress
+society: European Biophysical Societies’ Association
+sub: BIOPHYS
+tier: 2
+link: https://ebsa.org/ebsa-congresses/
+past:
+  source: https://ebsa.org/ebsa-congresses/
+  places:
+    2025: Rome, Italy
+    2023: Stockholm, Sweden
+    2021: Vienna, Austria
+    2019: Madrid, Spain
+    2017: Edinburgh, UK
+    2015: Dresden, Germany
+    2013: Lisbon, Portugal
+    2011: Budapest, Hungary
+    2009: Genoa, Italy
+    2007: London, UK
+confs:
+  - year: 2027
+    date: September 5-9, 2027
+    place: Henry Ford Building, Berlin, Germany
+    link: https://www.iupab-ebsa-2027.org/
+    source: https://www.iupab-ebsa-2027.org/abstracts.html
+    checked: 2026-12-22
+    timezone: Europe/Berlin
+    timeline:
+      - abstract_deadline: '2027-03-15 23:59:00'
+        comment: Oral and poster abstracts

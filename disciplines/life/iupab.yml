@@ -1,0 +1,37 @@
+title: IUPAB Congress
+title_zh: 国际纯粹与应用生物物理学联合会大会
+description: International Biophysics Congress
+society: International Union for Pure and Applied Biophysics
+sub: BIOPHYS
+tier: 2
+link: https://iupab.org/
+past:
+  source: https://iupab.org/advance-notice-for-21st-ibc-in-2023/
+  places:
+    2024: {place: "Kyoto, Japan", source: https://iupab.org/wp-content/uploads/sites/7/2024/09/IUPAB-News89_rev.pdf}
+    2021: {place: Online, source: https://www.c-linkage.co.jp/iupab2024-bsj-kyoto/files/sponsorship.pdf}
+    2017: {place: "Edinburgh, UK", source: https://ebsa.org/ebsa-congresses/}
+    2014: Brisbane, Australia
+    2011: Beijing, China
+    2008: Los Angeles, California, USA
+    2005: Montpellier, France
+    2002: New Delhi, India
+    1999: Amsterdam, Netherlands
+confs:
+  - year: 2027
+    date: September 5-9, 2027
+    place: Henry Ford Building, Berlin, Germany
+    link: https://www.iupab-ebsa-2027.org/
+    source: https://www.iupab-ebsa-2027.org/abstracts.html
+    checked: 2026-12-22
+    timezone: Europe/Berlin
+    timeline:
+      - abstract_deadline: '2027-03-15 23:59:00'
+        comment: Oral and poster abstracts
+  # The congress homepage below gives June dates, superseding the July 2024 newsletter, and no abstract deadline.
+  - year: 2030
+    date: June 17-21, 2030
+    place: Quebec City, Quebec, Canada
+    link: https://iupab2030.org/
+    source: https://iupab2030.org/
+    checked: 2026-12-22

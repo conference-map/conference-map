@@ -1,0 +1,15 @@
+title: IUPS Congress
+title_zh: 国际生理科学联合会大会
+description: Congress of the International Union of Physiological Sciences
+society: International Union of Physiological Sciences
+sub: PHYSIO
+tier: 1
+link: https://www.iups.org/activities
+confs:
+  # No abstract deadline is listed on https://www.iups.org/save-the-date-for-the-next-iups-congress
+  - year: 2029
+    date: July 6-9, 2029
+    place: Kobe, Japan
+    link: https://www.iups.org/save-the-date-for-the-next-iups-congress
+    source: https://www.iups.org/save-the-date-for-the-next-iups-congress
+    checked: 2026-12-22

@@ -1,0 +1,49 @@
+title: ASV Annual Meeting
+title_zh: 美国病毒学会年会
+description: American Society for Virology Annual Meeting
+society: American Society for Virology
+sub: MICRO
+tier: 2
+link: https://www.asv.org/annual-meetings
+past:
+  source: https://www.asv.org/annual-meetings
+  places:
+    2025: Montréal, Quebec, Canada
+    2024: Columbus, Ohio, USA
+    2023: Athens, Georgia, USA
+    2022: Madison, Wisconsin, USA
+    2021: Online
+    2020: Cancelled
+    2019: Minneapolis, Minnesota, USA
+    2018: College Park, Maryland, USA
+    2017: Madison, Wisconsin, USA
+    2016: Blacksburg, Virginia, USA
+confs:
+  - year: 2026
+    date: July 27-30, 2026
+    place: Minneapolis, Minnesota, USA
+    link: https://www.asv.org/asv-2026-home
+    source: https://www.asv.org/annual-meetings
+    timezone: unstated
+    timeline:
+      - abstract_deadline: '2026-02-02'
+        comment: Abstract submission
+        source: https://www.asv.org/assets/docs/publicaffairs/At%20a%20Glance-ASV%20News%20%26%20Updates-January%202026.pdf#page=1
+  - year: 2027
+    date: July 19-22, 2027
+    place: Madison, Wisconsin, USA
+    link: https://www.asv.org/asv-2027
+    source: https://www.asv.org/asv-2027
+    checked: 2026-12-22
+    timezone: America/New_York
+    timeline:
+      - abstract_deadline: '2027-02-01 23:59:00'
+        comment: Abstract submission
+        source: https://www.asv.org/abstractsubmission
+  # No abstract deadline is listed on https://www.asv.org/annual-meetings
+  - year: 2028
+    date: July 10-13, 2028
+    place: Colorado Convention Center, Denver, Colorado, USA
+    link: https://www.asv.org/annual-meetings
+    source: https://www.asv.org/assets/CouncilResources/MeetingMinutes/ASV%202026%20Business%20Meeting%20of%20Members%20Minutes.pdf#page=1
+    checked: 2026-12-22

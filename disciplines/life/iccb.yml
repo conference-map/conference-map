@@ -1,0 +1,31 @@
+title: ICCB
+title_zh: 国际保护生物学大会
+description: International Congress for Conservation Biology
+society: Society for Conservation Biology
+sub: EVO
+tier: 2
+link: https://conbio.org/conferences/about-scb-meetings
+past:
+  source: https://conbio.org/conferences/about-scb-meetings/past-iccbs/
+  places:
+    2025: {place: "Brisbane, Australia", source: https://conbio.org/conferences/about-scb-meetings}
+    2023: Kigali, Rwanda
+    2021: {place: Online, source: https://conbio.org/conferences/about-scb-meetings}
+    2019: Kuala Lumpur, Malaysia
+    2017: Cartagena, Colombia
+    2015: Montpellier, France
+    2013: Baltimore, Maryland, USA
+    2011: Auckland, New Zealand
+    2010: Edmonton, Alberta, Canada
+    2009: Beijing, China
+confs:
+  - year: 2027
+    date: June 27-July 1, 2027
+    place: Puebla, Mexico
+    link: https://conbio.org/mini-sites/iccb-2027/
+    source: https://conbio.org/mini-sites/iccb-2027/
+    checked: 2026-12-22
+    timezone: unstated
+    timeline:
+      - abstract_deadline: '2027-02-11'
+        comment: Oral, speed talk and poster abstracts

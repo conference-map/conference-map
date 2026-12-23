@@ -1,0 +1,44 @@
+title: ICAR
+title_zh: 国际拟南芥研究大会
+description: International Conference on Arabidopsis Research
+society: Multinational Arabidopsis Steering Committee and local organizing committees
+sub: PLANT
+tier: 2
+link: https://www.arabidopsiscommunity.org/icar
+past:
+  source: https://www.arabidopsiscommunity.org/icar
+  places:
+    2025: Ghent, Belgium
+    2024: San Diego, California, USA
+    2023: Chiba, Japan
+    2022: Belfast, United Kingdom
+    2021: Online
+    2019: Wuhan, China
+    2018: Turku, Finland
+    2017: St. Louis, Missouri, USA
+    2016: Gyeongju, South Korea
+    2015: Paris, France
+confs:
+  - year: 2026
+    date: June 22-26, 2026
+    place: National University of Singapore, Singapore
+    link: https://icar2026.sg/
+    source: https://icar2026.sg/
+    timezone: unstated
+    timeline:
+      - abstract_deadline: '2026-03-22'
+        comment: Oral abstracts
+      - abstract_deadline: '2026-04-30'
+        comment: Poster abstracts
+  - year: 2027
+    date: July 19-23, 2027
+    place: Madison, Wisconsin, USA
+    link: https://uwmadison-37th-international-conference-on-arabidopsis-research.eventsairsite.com/
+    source: https://uwmadison-37th-international-conference-on-arabidopsis-research.eventsairsite.com/
+    checked: 2026-12-22
+    timezone: unstated
+    timeline:
+      - abstract_deadline: '2027-03-10'
+        comment: Oral abstracts
+      - abstract_deadline: '2027-06-18'
+        comment: Poster abstracts

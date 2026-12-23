@@ -1,0 +1,36 @@
+title: IFORS Conference
+title_zh: 国际运筹学会联合会大会
+description: Conference of the International Federation of Operational Research Societies
+society: International Federation of Operational Research Societies
+sub: OPT
+tier: 2
+link: https://www.ifors.org/ifors-triennial-conferences/
+past:
+  source: https://www.ifors.org/ifors-triennial-conferences/
+  places:
+    2023: Santiago, Chile
+    2021: {place: Online, source: https://www.ifors.org/newsletter/ifors-news-dec2021.pdf}
+    2017: Quebec City, Quebec, Canada
+    2014: Barcelona, Spain
+    2011: Melbourne, Australia
+    2008: Sandton, South Africa
+    2002: Edinburgh, United Kingdom
+    1999: Beijing, China
+    1996: Vancouver, British Columbia, Canada
+confs:
+  - year: 2026
+    date: July 12-17, 2026
+    place: Vienna, Austria
+    link: https://www.ifors2026.at/
+    source: https://www.ifors.org/call-for-papers-ifors-2026/
+    timezone: CET
+    timeline:
+      - abstract_deadline: '2026-03-25 23:59:00'
+        comment: Abstract submission
+  # The CORS bulletin confirms Calgary without exact dates or submission deadlines.
+  - year: 2029
+    date: TBD
+    place: Calgary, Alberta, Canada
+    link: https://www.ifors.org/ifors-triennial-conferences/
+    source: https://www.cors.ca/sites/default/files/bulletin/v59n3.pdf
+    checked: 2026-12-22

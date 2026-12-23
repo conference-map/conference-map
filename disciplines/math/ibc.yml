@@ -1,0 +1,45 @@
+title: IBC
+title_zh: 国际生物统计大会
+description: International Biometric Conference
+society: International Biometric Society
+sub: STAT
+tier: 2
+link: https://members.biometricsociety.org/meetings/conferences
+past:
+  source: https://www.biometricsociety.org/meetings/conferences/past-events
+  places:
+    2024: Atlanta, Georgia, USA
+    2022: Riga, Latvia
+    2020: Online
+    2018: Barcelona, Spain
+    2016: Victoria, British Columbia, Canada
+    2014: Florence, Italy
+    2012: Kobe, Japan
+    2010: Florianópolis, Brazil
+    2008: Dublin, Ireland
+    2006: Montréal, Québec, Canada
+confs:
+  - year: 2026
+    date: July 12-16, 2026
+    place: COEX Magok, Seoul, South Korea
+    link: https://www.ibc2026.org/home
+    source: https://www.ibc2026.org/home
+    timezone: unstated
+    timeline:
+      - abstract_deadline: '2025-11-03'
+        comment: Contributed oral and poster abstracts
+        source: https://higherlogicdownload.s3.amazonaws.com/BIOMETRICSOCIETY/09bc3c1b-9b56-4eaf-a740-3b05b896f56c/UploadedImages/IBC_2026/IBC2026_Call_for_Contributed_Papers.pdf
+  # The IBS conference page lists no Basel submission deadlines and marks the venue as pending.
+  - year: 2028
+    date: July 16-21, 2028
+    place: Basel, Switzerland
+    link: https://members.biometricsociety.org/meetings/conferences
+    source: https://members.biometricsociety.org/meetings/conferences
+    checked: 2026-12-22
+  # The IBS conference page confirms the 2030 host without dates or submission deadlines.
+  - year: 2030
+    date: TBD
+    place: Addis Ababa, Ethiopia
+    link: https://members.biometricsociety.org/meetings/conferences
+    source: https://members.biometricsociety.org/meetings/conferences
+    checked: 2026-12-22

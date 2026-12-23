@@ -1,0 +1,24 @@
+title: BES Annual Meeting
+title_zh: 英国生态学会年会
+description: British Ecological Society Annual Meeting
+society: British Ecological Society
+sub: EVO
+tier: 2
+link: https://www.britishecologicalsociety.org/content/bes-annual-meeting-2027/
+confs:
+  - year: 2026
+    date: December 14-17, 2026
+    place: Birmingham, United Kingdom
+    link: https://www.britishecologicalsociety.org/content/bes-annual-meeting-2026/
+    source: https://www.britishecologicalsociety.org/content/bes-annual-meeting-2026/welcome-to-our-2026-annual-meeting/
+    timezone: unstated
+    timeline:
+      - abstract_deadline: '2026-09-03'
+        comment: Abstract submission
+  # No abstract deadline is listed on https://www.britishecologicalsociety.org/content/bes-annual-meeting-2027/
+  - year: 2027
+    date: December 13-16, 2027
+    place: Liverpool, United Kingdom
+    link: https://www.britishecologicalsociety.org/content/bes-annual-meeting-2027/
+    source: https://www.britishecologicalsociety.org/content/bes-annual-meeting-2027/
+    checked: 2026-12-22

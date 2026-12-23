@@ -1,0 +1,28 @@
+title: Bernoulli-IMS World Congress
+title_zh: 伯努利学会与数理统计学会概率统计世界大会
+description: Bernoulli-IMS World Congress in Probability and Statistics
+society: Bernoulli Society for Mathematical Statistics and Probability and Institute of Mathematical Statistics
+sub: STAT
+tier: 1
+link: https://www.bernoullisociety.org/meetings
+past:
+  source: https://www.bernoullisociety.org/organization/53-general/202-history-of-the-bernoulli-society-world-congress
+  places:
+    2024: Bochum, Germany
+    2021: Online
+    2016: Toronto, Ontario, Canada
+    2012: Istanbul, Turkey
+    2008: Singapore
+    2004: Barcelona, Spain
+    2000: Guanajuato, Mexico
+    1996: Vienna, Austria
+    1994: Chapel Hill, North Carolina, USA
+    1990: Uppsala, Sweden
+confs:
+  # The WC2028 homepage lists both the abstract and contributed talk/poster deadlines as TBA.
+  - year: 2028
+    date: July 24-28, 2028
+    place: National University of Singapore, Singapore
+    link: https://wc2028.com/
+    source: https://wc2028.com/
+    checked: 2026-12-22

@@ -1,0 +1,37 @@
+title: SPA
+title_zh: 随机过程及其应用会议
+description: Conference on Stochastic Processes and their Applications
+society: Bernoulli Society for Mathematical Statistics and Probability
+sub: STAT
+tier: 2
+link: https://www.bernoullisociety.org/organization/ccsp
+past:
+  source: https://www.bernoullisociety.org/organization/ccsp
+  places:
+    2025: Wrocław, Poland
+    2023: Lisbon, Portugal
+    2022: Wuhan, China
+    2019: Evanston, Illinois, USA
+    2018: Gothenburg, Sweden
+    2017: Moscow, Russia
+    2015: Oxford, United Kingdom
+    2014: Buenos Aires, Argentina
+    2013: Boulder, Colorado, USA
+    2011: Oaxaca, Mexico
+confs:
+  - year: 2026
+    date: June 14-20, 2026
+    place: Ithaca, New York, USA
+    link: https://events.ces.scl.cornell.edu/event/spa2026/summary
+    source: https://www.bernoullisociety.org/organization/ccsp
+  - year: 2027
+    date: July 5-9, 2027
+    place: Melbourne, Australia
+    link: https://www.spa2027.org/
+    source: https://www.bernoullisociety.org/organization/ccsp
+    checked: 2026-12-22
+    timezone: unstated
+    timeline:
+      - abstract_deadline: '2027-04-13'
+        comment: Contributed sessions, talks and posters
+        source: https://www.spa2027.org/abstract-submissions

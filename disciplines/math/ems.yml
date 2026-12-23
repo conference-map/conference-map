@@ -1,0 +1,40 @@
+title: EMS
+title_zh: 欧洲统计学家会议
+description: European Meeting of Statisticians
+society: European Regional Committee of the Bernoulli Society
+sub: STAT
+tier: 2
+link: https://bernoullisociety.org/organization/erc/ems
+past:
+  source: https://bernoullisociety.org/organization/erc/ems
+  places:
+    2023: Warsaw, Poland
+    2022: Cancelled
+    2019: Palermo, Italy
+    2017: Helsinki, Finland
+    2015: Amsterdam, Netherlands
+    2013: Budapest, Hungary
+    2010: Piraeus, Greece
+    2009: Toulouse, France
+    2006: Toruń, Poland
+    2005: Oslo, Norway
+confs:
+  - year: 2026
+    date: August 24-28, 2026
+    place: Lugano, Switzerland
+    link: https://www.ems26.org/
+    source: https://ems26.org/abstracts
+  # The Bernoulli Society meetings page lists the Warwick meeting without submission deadlines.
+  - year: 2027
+    date: August 23-27, 2027
+    place: University of Warwick, Coventry, United Kingdom
+    link: https://www.ems27.uk/
+    source: https://www.bernoullisociety.org/meetings
+    checked: 2026-12-22
+  # The Bernoulli Society meetings page lists July 2029 without exact dates or submission deadlines.
+  - year: 2029
+    date: TBD
+    place: Piraeus, Greece
+    link: https://bernoullisociety.org/organization/erc/ems
+    source: https://www.bernoullisociety.org/meetings
+    checked: 2026-12-22

@@ -1,0 +1,45 @@
+title: Protein Society Symposium
+title_zh: 蛋白质学会年会
+description: Annual Symposium of The Protein Society
+society: The Protein Society
+sub: BIOPHYS
+tier: 2
+link: https://www.proteinsociety.org/meetings
+past:
+  source: https://www.proteinsociety.org/meetings
+  places:
+    2025: San Francisco, California, USA
+    2024: Vancouver, British Columbia, Canada
+    2023: Boston, Massachusetts, USA
+    2022: San Francisco, California, USA
+    2021: Online
+    2020: Cancelled
+    2019: Seattle, Washington, USA
+    2018: Boston, Massachusetts, USA
+    2017: Montreal, Quebec, Canada
+    2016: Baltimore, Maryland, USA
+confs:
+  - year: 2026
+    date: July 19-22, 2026
+    place: Boston, Massachusetts, USA
+    link: https://www.proteinsociety.org/meetings
+    source: https://www.proteinsociety.org/meetings
+    timezone: unstated
+    timeline:
+      - abstract_deadline: '2026-03-23'
+        comment: Open talk abstracts
+        source: https://www.proteinsociety.org/ps40-abstracts
+  # The PS41 Annual Symposium page below lists the opening of submissions but no deadline.
+  - year: 2027
+    date: July 9-12, 2027
+    place: Hilton San Francisco Union Square, San Francisco, California, USA
+    link: https://www.proteinsociety.org/annual-symposium
+    source: https://www.proteinsociety.org/annual-symposium
+    checked: 2026-12-22
+  # The Protein Society meetings page below lists no PS42 abstract deadline.
+  - year: 2028
+    date: August 4-7, 2028
+    place: Westin Seaport Boston, Boston, Massachusetts, USA
+    link: https://www.proteinsociety.org/meetings
+    source: https://www.proteinsociety.org/meetings
+    checked: 2026-12-22

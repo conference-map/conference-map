@@ -1,0 +1,41 @@
+title: COMPSTAT
+title_zh: 国际计算统计会议
+description: International Conference on Computational Statistics
+society: European Regional Section of the International Association for Statistical Computing
+sub: STAT
+tier: 2
+link: https://iasc-isi.org/previous-compstat-conferences/
+past:
+  source: https://iasc-isi.org/previous-compstat-conferences/
+  places:
+    2024: Giessen, Germany
+    2023: London, United Kingdom
+    2022: Bologna, Italy
+    2018: Iași, Romania
+    2016: Oviedo, Spain
+    2014: Geneva, Switzerland
+    2012: Limassol, Cyprus
+    2010: Paris, France
+    2008: Porto, Portugal
+    2006: Rome, Italy
+confs:
+  - year: 2026
+    date: August 25-28, 2026
+    place: Athens University Law School, Athens, Greece
+    link: https://compstat2026.org/
+    source: https://compstat2026.org/
+    timezone: unstated
+    timeline:
+      - abstract_deadline: '2026-04-24'
+        comment: Invited and organized session abstracts
+        source: https://compstat2026.org/important_dates.php
+      - abstract_deadline: '2026-05-29'
+        comment: Contributed abstracts
+        source: https://compstat2026.org/important_dates.php
+  # The COMPSTAT announcements page lists the 2028 meeting without submission deadlines.
+  - year: 2028
+    date: August 22-25, 2028
+    place: Olomouc, Czech Republic
+    link: https://iasc-isi.org/previous-compstat-conferences/
+    source: https://compstat2026.org/announcements.php
+    checked: 2026-12-22

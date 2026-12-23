@@ -1,0 +1,42 @@
+title: ENAR Spring Meeting
+title_zh: 国际生物统计学会北美东部地区春季会议
+description: ENAR Spring Meeting
+society: Eastern North American Region of the International Biometric Society
+sub: STAT
+tier: 2
+link: https://www.enar.org/
+past:
+  source: https://enar.memberclicks.net/past-enar-meetings
+  places:
+    2025: New Orleans, Louisiana, USA
+    2024: Baltimore, Maryland, USA
+    2023: Nashville, Tennessee, USA
+    2022: Houston, Texas, USA
+    2021: Online
+    2020: {place: Online, source: https://www.enar.org/meetings/spring2020/index.cfm}
+    2019: Philadelphia, Pennsylvania, USA
+    2018: Atlanta, Georgia, USA
+    2017: Washington, D.C., USA
+    2016: Austin, Texas, USA
+confs:
+  - year: 2026
+    date: March 15-18, 2026
+    place: Indianapolis, Indiana, USA
+    link: https://www.enar.org/meetings/spring2026/
+    source: https://enar.memberclicks.net/past-enar-meetings
+    timezone: America/New_York
+    timeline:
+      - abstract_deadline: '2025-10-16 23:59:00'
+        comment: Invited and contributed abstracts
+        source: https://www.enar.org/meetings/spring2026/program/contributed_abstracts.cfm
+  - year: 2027
+    date: March 14-17, 2027
+    place: Boston Marriott Copley Place, Boston, Massachusetts, USA
+    link: https://www.enar.org/meetings/spring2027/index.cfm
+    source: https://enar.memberclicks.net/assets/meetings/2027/ENAR-2027-Prospectus.pdf
+    checked: 2026-12-22
+    timezone: America/New_York
+    timeline:
+      - abstract_deadline: '2026-10-29 23:59:00'
+        comment: Contributed talks and posters
+        source: https://enar.memberclicks.net/abstract-submission

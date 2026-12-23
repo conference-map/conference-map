@@ -1,0 +1,31 @@
+title: ICE
+title_zh: 国际昆虫学大会
+description: International Congress of Entomology
+society: International Congress of Entomology Council
+sub: EVO
+tier: 2
+link: https://www.icecouncil.org/upcoming-congress
+past:
+  source: https://www.icecouncil.org/past-congresses
+  places:
+    2024: Kyoto, Japan
+    2022: Helsinki, Finland
+    2016: Orlando, Florida, USA
+    2012: Daegu, South Korea
+    2008: Durban, South Africa
+    2004: Brisbane, Australia
+    2000: Foz do Iguaçu, Brazil
+    1996: Florence, Italy
+    1992: Beijing, China
+    1988: Vancouver, British Columbia, Canada
+confs:
+  - year: 2028
+    date: July 17-21, 2028
+    place: Cape Town, South Africa
+    link: https://ice2028.com/
+    source: https://ice2028.com/
+    checked: 2026-12-22
+    timezone: unstated
+    timeline:
+      - abstract_deadline: '2027-10-31'
+        comment: Oral and poster abstracts

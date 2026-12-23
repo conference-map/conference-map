@@ -1,0 +1,39 @@
+title: EURO
+title_zh: 欧洲运筹学大会
+description: European Conference on Operational Research
+society: Association of European Operational Research Societies
+sub: OPT
+tier: 1
+link: https://www.euro-online.org/web/pages/312/euro-k-conferences
+past:
+  source: https://www.euro-online.org/web/pages/421/activities-list
+  places:
+    2025: Leeds, United Kingdom
+    2024: Copenhagen, Denmark
+    2022: Espoo, Finland
+    2021: Athens, Greece
+    2019: Dublin, Ireland
+    2018: Valencia, Spain
+    2016: Poznań, Poland
+    2015: Glasgow, United Kingdom
+    2013: Rome, Italy
+    2012: Vilnius, Lithuania
+confs:
+  - year: 2027
+    date: July 11-14, 2027
+    place: University of West Attica, Athens, Greece
+    link: https://euro2027athens.com/
+    source: https://euro2027athens.com/abstract-submission/
+    checked: 2026-12-22
+    timezone: UTC
+    timeline:
+      - abstract_deadline: '2027-02-27 23:59:00'
+        comment: Abstracts; the submission page gives February 28, one day later than the call
+        source: https://euro2027athens.com/call-for-abstracts/
+  # The EURO-k activities list gives no submission deadline for Munich.
+  - year: 2028
+    date: July 2-5, 2028
+    place: Munich, Germany
+    link: https://euro2028.comtessa.org/
+    source: https://www.euro-online.org/web/pages/421/activities-list
+    checked: 2026-12-22

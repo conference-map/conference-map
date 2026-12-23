@@ -23,3 +23,6 @@
 "Porto de Galinhas, Brazil":            {city: Porto de Galinhas, cc: BR, lat: -8.5044, lon: -35.0056}
 "Xiong'an, China":                      {city: Xiong'an, cc: CN, lat: 38.9959, lon: 115.8900}
 "Ocean Flower Island, Hainan, China":   {city: Danzhou (Ocean Flower Island), cc: CN, lat: 19.6600, lon: 109.1700}
+"Sandton, South Africa":                {city: Sandton, cc: ZA, lat: -26.1060, lon: 28.0534}
+# ATBC 2026 in Jinghong: https://www.atbc2026.org/meeting-venue
+"Xishuangbanna, China":                 {city: Jinghong (Xishuangbanna), cc: CN, lat: 22.00265, lon: 100.7697}

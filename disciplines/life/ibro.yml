@@ -6,10 +6,14 @@ sub: NEURO
 tier: 2
 link: https://ibro.org/ibro-world-congress/
 confs:
-  # No abstract deadline listed on https://ibro.org/wp-content/uploads/2026/06/IBRO-Annual-Report-2025.pdf
   - year: 2027
     date: September 13-16, 2027
     place: Cape Town, South Africa
     link: https://ibroworldcongress.org/
-    source: https://ibro.org/wp-content/uploads/2026/06/IBRO-Annual-Report-2025.pdf
+    source: https://ibroworldcongress.org/
     checked: 2026-12-22
+    timezone: unstated
+    timeline:
+      - abstract_deadline: '2027-03-11'
+        comment: Abstracts
+        source: https://ibroworldcongress.org/open-calls/call-for-abstracts

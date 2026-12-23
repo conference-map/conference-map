@@ -1,0 +1,48 @@
+title: Entomology
+title_zh: 美国昆虫学会年会
+description: Entomological Society of America Annual Meeting
+society: Entomological Society of America
+sub: EVO
+tier: 2
+link: https://entsoc.org/events/annual-meeting
+past:
+  source: https://entsoc.org/events/meeting/past
+  places:
+    2025: Portland, Oregon, USA
+    2024: Phoenix, Arizona, USA
+    2023: National Harbor, Maryland, USA
+    2022: Vancouver, British Columbia, Canada
+    2021: Denver, Colorado, USA
+    2020: Online
+    2019: St. Louis, Missouri, USA
+    2018: Vancouver, British Columbia, Canada
+    2017: Denver, Colorado, USA
+    2016: Orlando, Florida, USA
+confs:
+  - year: 2026
+    date: November 8-11, 2026
+    place: Columbus, Ohio, USA
+    link: https://entomology2026.eventscribe.net/
+    source: https://entsoc.org/events/meeting/past
+    timezone: unstated
+    timeline:
+      - abstract_deadline: '2026-05-31 23:59:00'
+        comment: Talks, posters and student presentations
+        source: https://entsoc.org/event-calendar/entomology-2026-call-10-min-poster-display-and-student-submissions
+  - year: 2027
+    date: November 14-17, 2027
+    place: Orlando, Florida, USA
+    link: https://entsoc.org/2027
+    source: https://entsoc.org/2027
+    checked: 2026-12-22
+    timezone: unstated
+    timeline:
+      - abstract_deadline: '2027-05-31'
+        comment: Talks, posters and student presentations
+  # No abstract deadline is listed on https://entsoc.org/events/meeting/future
+  - year: 2028
+    date: October 22-25, 2028
+    place: Montréal, Quebec, Canada
+    link: https://entsoc.org/events/meeting/future
+    source: https://entsoc.org/events/meeting/future
+    checked: 2026-12-22

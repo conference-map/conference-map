@@ -17,10 +17,14 @@ past:
     2013: Lanzhou, China
     2011: Belfast, UK
 confs:
-  # DESY's event calendar lists the meeting; the abstract deadline could not be verified at https://indico.desy.de/event/54590/.
   - year: 2027
     date: August 1-6, 2027
     place: University of Hamburg, Hamburg, Germany
     link: https://indico.desy.de/event/54590/
-    source: https://particle-physics.desy.de/events__news/events/gross_veranstaltungen/v03.2_ger.html
+    source: https://indico.desy.de/event/54590/
     checked: 2026-12-22
+    timezone: unstated
+    timeline:
+      - abstract_deadline: '2027-03-19'
+        comment: Abstracts
+        source: https://indico.desy.de/event/54590/page/5992-important-dates
