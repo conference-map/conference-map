@@ -4,7 +4,7 @@
 
 网站：<https://confmap.xiangzi34.com/> · [English](README.en.md)
 
-学术会议的举办城市、会期和投稿截止时间，标在一张世界地图上。界面有中文和英文两种。
+学术会议的举办城市、会期和投稿截止时间，标在一张世界地图上。界面有中文和英文两种。地图画成一张星图：会议城市是星，海面上是此刻的星空，每颗恒星都画在它正在天顶的那个地点。
 
 - **每个会议一页**：下一届的会期、地点和截稿时间，往届在哪里举办、什么时候截稿，都附官方来源，例如 [ICRC](https://confmap.xiangzi34.com/physics/icrc/)。
 - **订阅日历**：可以订阅一个会议，也可以订阅一个学科里某个级别、某个领域的会议，日期有变动时日历会自动更新。
@@ -80,4 +80,5 @@ python3 -m http.server -d site 8000              # 打开 http://localhost:8000
 - 城市坐标来自 [GeoNames](https://www.geonames.org/)（CC BY 4.0），经由 geonamescache 使用。
 - 国界来自 [Natural Earth](https://www.naturalearthdata.com/)（公有领域），经由 world-atlas（ISC）使用。
 - 地图渲染使用 [MapLibre GL JS](https://maplibre.org/)（BSD-3-Clause）。
-- 地图字体为 Noto Sans（SIL OFL），字形文件来自 protomaps/basemaps-assets。
+- 海面上的星空取自 [d3-celestial](https://github.com/ofrohn/d3-celestial)（BSD-3-Clause）：恒星出自依巴谷星表的扩充版 XHIP，银河轮廓出自 Jose R. Vieira 的 Milky Way Outline Catalog。
+- 字体为 EB Garamond、Noto Serif SC（思源宋体）和 Hanken Grotesk（都是 SIL OFL 1.1），裁成网站用到的字，许可见 [`site/assets/fonts/OFL.txt`](site/assets/fonts/OFL.txt)。

@@ -59,6 +59,8 @@ They also run automatically on every pull request. The [README](README.en.md#run
 | `scripts/build_pages.py`, `templates/` | writes the pages of the disciplines and conferences, the search index and the calendars |
 | `scripts/conferences.py`, `curated.py` | read `disciplines/` and ccf-deadlines into one shape |
 | `scripts/geocode.py`, `times.py`, `calendars.py`, `worldmap.py` | turn places into coordinates; read dates and time zones; write calendars; the small map on the conference pages |
+| `scripts/fonts.py`, `sky.mjs` | make the fonts and the night sky of the site; only needed to change them |
+| `site/assets/` | `app.js` the map page, `sky.js` the map itself, `conf.js` one conference, `common.js` what they share, `i18n.js` interface texts, `style.css` styles |
 | `scripts/moved.yml` | conferences whose address has changed; the old address leads to the new one |
 | `scripts/check_data.py` | checks the format of the data |
 | `scripts/check_stale.py` | finds conferences that need a look at their official website and lists them in the issue labelled `data-update` |

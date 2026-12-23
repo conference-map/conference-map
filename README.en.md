@@ -4,7 +4,7 @@
 
 Website: <https://confmap.xiangzi34.com/> · [中文](README.md)
 
-Where and when academic conferences take place, with their submission deadlines, on a world map. The interface is available in English and Chinese.
+Where and when academic conferences take place, with their submission deadlines, on a world map. The interface is available in English and Chinese. The map is drawn as a star chart: a host city is a star, and the sea shows the sky of this moment, with every star over the place where it is overhead.
 
 - **A page for every conference**: dates, place and deadlines of the next edition, and where and when earlier ones took place and closed, with the official sources. See [ICRC](https://confmap.xiangzi34.com/physics/icrc/?lang=en), for example.
 - **Calendars to subscribe to**: for one conference, or for the conferences of a discipline by level and field. They update themselves when a date changes.
@@ -80,4 +80,5 @@ Third-party content:
 - City coordinates come from [GeoNames](https://www.geonames.org/) (CC BY 4.0), through geonamescache.
 - Country outlines come from [Natural Earth](https://www.naturalearthdata.com/) (public domain), through world-atlas (ISC).
 - The map is drawn with [MapLibre GL JS](https://maplibre.org/) (BSD-3-Clause).
-- The map font is Noto Sans (SIL OFL); the glyph files come from protomaps/basemaps-assets.
+- The night sky on the sea comes from [d3-celestial](https://github.com/ofrohn/d3-celestial) (BSD-3-Clause): the stars from XHIP, an extended Hipparcos catalogue, the Milky Way from the Milky Way Outline Catalog by Jose R. Vieira.
+- The fonts are EB Garamond, Noto Serif SC and Hanken Grotesk (all SIL OFL 1.1), cut down to the characters the site uses; see [`site/assets/fonts/OFL.txt`](site/assets/fonts/OFL.txt).
