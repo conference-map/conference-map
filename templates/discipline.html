@@ -1,39 +1,12 @@
-<!DOCTYPE html>
-<html lang="zh-CN">
-<head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title data-zh="{{TITLE}}" data-en="{{TITLE_EN}}">{{TITLE}}</title>
-<meta name="description" content="{{DESC}}">
-<meta property="og:type" content="website">
-<meta property="og:site_name" content="Conference Map">
-<meta property="og:title" content="{{TITLE}}">
-<meta property="og:description" content="{{DESC}}">
-{{CANONICAL}}
-{{SOCIAL}}
-<meta name="theme-color" content="#061629">
-<link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<!-- non-blocking: where Google Fonts is unreachable the page renders at once with the system font stack -->
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@300;400;600;800&display=swap" media="print" onload="this.media='all'">
-<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@300;400;600;800&display=swap"></noscript>
-<link rel="stylesheet" href="../assets/lib/maplibre-gl.css">
-<link rel="stylesheet" href="../assets/style.css">
-<script src="../assets/i18n.js"></script>
-</head>
-<body class="app" data-slug="{{SLUG}}" data-base="../">
-<header class="top">
-  <a class="brand" href="{{HOME}}">{{LOGO}}<b>Conference Map</b></a>
-  <nav class="disc" aria-label="学科" data-t-aria="nav">{{NAV}}</nav>
-  <label class="search"><input id="q" type="search" placeholder="搜索会议、城市或国家" aria-label="搜索会议、城市或国家" data-t-ph="search" data-t-aria="search" autocomplete="off"></label>
-  <a class="star" id="star" href="https://github.com/conference-map/conference-map" target="_blank" rel="noopener" title="在 GitHub 上给本项目点 Star" data-t-title="star.title"><svg viewBox="0 0 16 16" role="img" aria-label="GitHub"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27s1.36.09 2 .27c1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.01 8.01 0 0 0 16 8c0-4.42-3.58-8-8-8"/></svg><span data-t="star">Star</span><b id="stars" hidden></b></a>
-  <button type="button" class="lang" id="lang" lang="en" aria-label="EN: Switch to English" data-t="lang" data-t-aria="lang.aria">EN</button>
-</header>
+{% extends "base.html" %}
+{% block styles %}
+<link rel="stylesheet" href="{{ base }}{{ v('assets/lib/maplibre-gl.css') }}">
+{% endblock %}
+{% block main %}
 <section class="filters" aria-label="筛选" data-t-aria="filters">
   <div class="row" id="f-when" role="group" aria-label="时间" data-t-aria="f.when"><i data-t="f.when">时间</i></div>
   <div class="row" id="f-sys" role="group" aria-label="分级标准" data-t-aria="f.sys" hidden><i data-t="f.sys">分级标准</i></div>
-  <div class="row" id="f-rank" role="group" aria-label="{{RANK_LABEL}}" data-t-aria="{{RANK_KEY}}"><i data-t="{{RANK_KEY}}">{{RANK_LABEL}}</i></div>
+  <div class="row" id="f-rank" role="group" aria-label="{{ rank_label }}" data-t-aria="{{ rank_key }}"><i data-t="{{ rank_key }}">{{ rank_label }}</i></div>
   <div class="row" id="f-sub" role="group" aria-label="领域" data-t-aria="f.sub"><i data-t="f.sub">领域</i></div>
 </section>
 <main class="stage">
@@ -47,7 +20,7 @@
   </div>
   <aside class="panel" aria-label="会议列表" data-t-aria="panel">
     <div class="ph">
-      <h1><span data-zh="{{NAME}}" data-en="{{NAME_EN}}">{{NAME}}</span><small data-zh="{{NAME_EN}}" data-en="">{{NAME_EN}}</small></h1>
+      <h1><span data-zh="{{ name }}" data-en="{{ name_en }}">{{ name }}</span><small data-zh="{{ name_en }}" data-en="">{{ name_en }}</small></h1>
       <p id="summary"></p>
     </div>
     <section class="stats">
@@ -58,16 +31,19 @@
       <div class="t"><strong data-t="sort">排序</strong>
         <span class="seg" role="group" aria-label="排序" data-t-aria="sort"><button type="button" data-sort="ddl" data-t="sort.ddl">截稿</button><button type="button" data-sort="event" data-t="sort.event">会期</button></span>
       </div>
-      <p class="zone" id="zone"></p>
+      <div class="t"><p class="zone" id="zone"></p><button type="button" class="chip" id="cal" data-t="cal">订阅日历</button></div>
       <div class="active" id="active"></div>
     </div>
     <ol id="list"></ol>
     <footer class="pfoot" id="pfoot"></footer>
   </aside>
 </main>
-<script>I18N.apply()</script>
-<script src="../assets/lib/maplibre-gl.js"></script>
-<script src="../assets/lib/topojson-client.min.js"></script>
-<script src="../assets/app.js"></script>
-</body>
-</html>
+{% endblock %}
+{% block libs %}
+<script src="{{ base }}{{ v('assets/lib/maplibre-gl.js') }}"></script>
+<script src="{{ base }}{{ v('assets/lib/topojson-client.min.js') }}"></script>
+{% endblock %}
+{% block scripts %}
+<script type="application/json" id="levels">{{ levels | tojson }}</script>
+<script src="{{ base }}{{ v('assets/app.js') }}"></script>
+{% endblock %}

@@ -5,3 +5,12 @@ __pycache__/
 .DS_Store
 .claude/
 .venv/
+# written by scripts/build_pages.py for every deployment
+site/*/
+!site/assets/
+!site/data/
+site/data/search.json
+site/index.html
+site/404.html
+site/sitemap.xml
+site/robots.txt

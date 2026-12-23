@@ -1,28 +1,13 @@
 /* Conference Map · discipline page
  * Loads ../data/<slug>.json (built by scripts/build_data.py) and the Natural
  * Earth outlines, renders host cities with MapLibre GL (flat or globe) and a
- * deadline list. Interface text comes from i18n.js (I18N.t). Every value from
- * the data is escaped before it reaches innerHTML. */
+ * deadline list. Interface text comes from i18n.js (I18N.t), names, dates and
+ * the search box from common.js (CM). Every value from the data is escaped
+ * before it reaches innerHTML. */
 {
-const $ = s => document.querySelector(s);
-const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
-const safeUrl = u => /^https?:\/\//i.test(u || '') ? esc(u) : '#';
+const {$, esc, safeUrl, zh, pad, md, DAY, BASE, SLUG, CN, placeName, moments, fmtDL, zoneName, countdown, page, now0, thisYear} = CM;
 const {t: tr, L} = I18N;
-const zh = () => I18N.lang === 'zh';
-const DAY = 864e5;
-const BASE = document.body.dataset.base || './';
-const SLUG = document.body.dataset.slug;
 const CONT_ORDER = ['AS','EU','NA','SA','OC','AF','XX'];
-const CN = {US:'美国',CN:'中国',HK:'中国香港',MO:'中国澳门',TW:'中国台湾',JP:'日本',KR:'韩国',SG:'新加坡',IN:'印度',VN:'越南',TH:'泰国',MY:'马来西亚',ID:'印度尼西亚',KH:'柬埔寨',AE:'阿联酋',TR:'土耳其',IL:'以色列',QA:'卡塔尔',SA:'沙特阿拉伯',PH:'菲律宾',
-  GB:'英国',IE:'爱尔兰',FR:'法国',DE:'德国',IT:'意大利',ES:'西班牙',PT:'葡萄牙',NL:'荷兰',BE:'比利时',LU:'卢森堡',CH:'瑞士',AT:'奥地利',CZ:'捷克',SK:'斯洛伐克',PL:'波兰',HU:'匈牙利',RO:'罗马尼亚',BG:'保加利亚',GR:'希腊',CY:'塞浦路斯',HR:'克罗地亚',SI:'斯洛文尼亚',RS:'塞尔维亚',DK:'丹麦',SE:'瑞典',NO:'挪威',FI:'芬兰',IS:'冰岛',EE:'爱沙尼亚',LV:'拉脱维亚',LT:'立陶宛',MT:'马耳他',RU:'俄罗斯',UA:'乌克兰',
-  CA:'加拿大',MX:'墨西哥',CR:'哥斯达黎加',PA:'巴拿马',BB:'巴巴多斯',KN:'圣基茨和尼维斯',CU:'古巴',PR:'波多黎各',BR:'巴西',AR:'阿根廷',CL:'智利',UY:'乌拉圭',CO:'哥伦比亚',PE:'秘鲁',
-  AU:'澳大利亚',NZ:'新西兰',ZA:'南非',MA:'摩洛哥',EG:'埃及',KE:'肯尼亚',NG:'尼日利亚',RW:'卢旺达',TN:'突尼斯',ZM:'赞比亚',GH:'加纳',ET:'埃塞俄比亚'};
-/* Country name in the interface language (the data carries the English name). */
-const country = (cc, en) => zh() ? CN[cc] || en || cc : en || cc;
-/* "City, Country"; for a city-state just its name ("Singapore", in Chinese "新加坡"). */
-const sameName = (a, b) => { const k = x => String(x || '').toLowerCase().replace('macau', 'macao'); return k(a) === k(b); };
-const placeName = (city, cc, en) => sameName(city, en) ? (zh() ? CN[cc] || city : city) : tr('place', city, country(cc, en));
-const now0 = new Date(), thisYear = now0.getFullYear();
 const WHEN = ['next12', String(thisYear), String(thisYear + 1), 'all'];
 const whenLabel = k => k === 'next12' ? tr('when.next12') : k === 'all' ? tr('when.all') : tr('when.year', k);
 const reduceMotion = matchMedia('(prefers-reduced-motion: reduce)').matches;
@@ -57,6 +42,7 @@ const lvlIdx = k => sysDef().levels.findIndex(l => l[0] === k);
 const lvlColor = k => (sysDef().levels.find(l => l[0] === k) || [0, 0, '#7b8fa8'])[2];
 const lvlLabel = k => L((sysDef().levels.find(l => l[0] === k) || [0, k])[1]);
 const subLabel = k => L(D.subs[k]) || k;
+const subs = () => Object.keys(D.subs).filter(k => D.confs.some(c => c.sub === k));  // fields that have a conference
 const allLevels = () => sysDef().levels.map(l => l[0]);
 /* The levels shown: the visitor's choice for this ranking system ([] = all), else its default. */
 const selLevels = () => { const all = allLevels(), v = (st.levels[sysDef().key] || sysDef().default).filter(k => all.includes(k)); return v.length ? v : all; };
@@ -73,15 +59,13 @@ function nextDL(c, t){
   for (const x of c.dl) if ((x.k === 'paper' || x.k === 'abstract') && x.t && (x.u || x.t) > t && (!best || x.t < best.t)) best = x;
   return best;
 }
-/* "2027-01-12 23:59:00" in the visitor's own time zone; a bare date means the end of that day. */
-const localTime = raw => { const [d, h] = raw.split(/[ T]+/); return Date.parse(`${d}T${h || '23:59:59'}`); };
 function prep(){
   for (const c of D.confs){
     c.s = c.start ? Date.parse(c.start + 'T00:00:00') : null;
     c.e = c.end ? Date.parse(c.end + 'T23:59:59') : c.s;
     c.dl = c.dl.map(x => {
       const zone = x.tz || c.tz;
-      return {...x, zone, t: !x.at ? null : zone === 'submitter' ? localTime(x.raw) : Date.parse(x.at), u: x.until ? Date.parse(x.until) : 0};
+      return {...x, zone, ...moments(x, zone)};
     });
     c.conts = c.locs.length ? [...new Set(c.locs.map(l => l.cont))] : ['XX'];
     // searchable in both languages, whichever one is on screen
@@ -108,38 +92,7 @@ const byMonth = c => !st.month || mkey(c) === st.month;
 const byCity = c => !st.city || c.locs.some(l => ckey(l) === st.city);
 
 /* ---------- formatting ---------- */
-const pad = n => String(n).padStart(2, '0');
-const md = s => s.split('-').slice(1).map(Number);
-function fmtRange(c){
-  if (!c.start) return /tbd/i.test(c.date) || !c.date ? tr('dates.tba') : c.date;
-  const end = c.end || c.start, [m1, d1] = md(c.start), [m2, d2] = md(end);
-  const y1 = c.start.slice(0, 4), y2 = end.slice(0, 4), cross = y1 !== y2;  // "Dec 28, 2027 – Jan 3, 2028"
-  return tr('range', cross || y1 !== String(thisYear) ? y1 : '', m1, d1, cross ? y2 : '', m2, d2);
-}
-/* In the visitor's time zone; as the organiser wrote it when no zone was given. */
-function fmtDL(x){
-  if (x.zone === 'unstated'){ const [d, h] = x.raw.split(/[ T]+/); return tr('dl', ...md(d), h ? h.slice(0, 5) : ''); }
-  const d = new Date(x.t);
-  return tr('dl', d.getMonth() + 1, d.getDate(), `${pad(d.getHours())}:${pad(d.getMinutes())}`);
-}
-/* "北京时间", "Pacific Time": the visitor's time zone by name, or its UTC offset where the browser has no name. */
-function zoneName(){
-  try{
-    const lang = zh() ? 'zh-CN' : 'en-US', id = Intl.DateTimeFormat().resolvedOptions().timeZone;
-    if (zh() && /^(Asia\/(Shanghai|Chongqing|Harbin|Urumqi)|PRC)$/.test(id)) return '北京时间';
-    const name = Intl.DateTimeFormat(lang, {timeZoneName: 'longGeneric'}).formatToParts(now0).find(p => p.type === 'timeZoneName')?.value;
-    if (name) return name;
-  }catch{}
-  const m = -now0.getTimezoneOffset(), a = Math.abs(m);
-  return `UTC${m < 0 ? '−' : '+'}${Math.floor(a / 60)}${a % 60 ? ':' + pad(a % 60) : ''}`;
-}
-function countdown(ms){
-  if (ms <= 0) return tr('cd.over');
-  const d = Math.floor(ms / DAY);
-  if (d >= 1) return tr('cd.d', d);
-  const h = Math.floor(ms / 36e5), m = Math.floor(ms % 36e5 / 6e4);
-  return h ? tr('cd.hm', h, m) : tr('cd.m', m);
-}
+const fmtRange = c => c.start ? CM.fmtRange(c.start, c.end) : /tbd/i.test(c.date) || !c.date ? tr('dates.tba') : c.date;
 function status(c, t){
   if (c.e && c.e < t) return tr('st.ended');
   if (c.s && c.s <= t) return tr('st.live');
@@ -170,7 +123,7 @@ function drawFilters(){
   sys.innerHTML = `<i>${esc(tr('f.sys'))}</i><span class="seg">` + D.ranks.map(r => `<button type="button" data-sys="${esc(r.key)}">${esc(L(r.name))}</button>`).join('') + '</span>';
   drawLevels();
   $('#f-sub').innerHTML = `<i>${esc(tr('f.sub'))}</i><button class="chip" type="button" data-sub="">${esc(tr('all'))}</button>`
-    + Object.keys(D.subs).map(k => `<button class="chip" type="button" data-sub="${esc(k)}">${esc(subLabel(k))}</button>`).join('');
+    + subs().map(k => `<button class="chip" type="button" data-sub="${esc(k)}">${esc(subLabel(k))}</button>`).join('');
   syncFilters();
 }
 function drawLevels(){
@@ -318,7 +271,7 @@ const cityGeo = () => ({type: 'FeatureCollection', features: cities.map(o => ({t
   geometry: {type: 'Point', coordinates: [o.lon, o.lat]}}))});
 function popupHtml(o){
   return `<div class="pop"><h3>${esc(placeName(o.name, o.cc, o.country))}</h3><ul>` + o.confs.map(c =>
-    `<li><a href="${safeUrl(c.link)}" target="_blank" rel="noopener"><i style="background:${esc(lvlColor(lvlOf(c)))}"></i>${esc(c.title)} ${c.year}</a><span>${esc(fmtRange(c))}</span></li>`).join('') + '</ul></div>';
+    `<li><a href="${esc(page(SLUG, c.series))}"><i style="background:${esc(lvlColor(lvlOf(c)))}"></i>${esc(c.title)} ${c.year}</a><span>${esc(fmtRange(c))}</span></li>`).join('') + '</ul></div>';
 }
 const labelPopup = () => popup?.getElement()?.querySelector('.maplibregl-popup-close-button')?.setAttribute('aria-label', tr('popup.close'));
 /* A click on a dot opens its popup and narrows the list to that city; a click on a list item
@@ -346,6 +299,18 @@ function openCity(k, {fly = false, nearLng = null, focus = ''} = {}){
   if (fly) map.easeTo({center: [o.lon, o.lat], zoom: Math.max(map.getZoom(), 4), padding: padding(), duration: reduceMotion ? 0 : 800});
   renderList();
 }
+/* Show one edition (?at=icrc-2027, a link on the pages of the conferences): open its city, and widen
+   the filters for now if they hide it. */
+function goTo(id){
+  const c = byId.get(id); if (!c?.locs.length) return;
+  if (!lastSet.includes(c)){
+    Object.assign(st, {when: 'all', open: false, subs: [], cont: '', month: ''});
+    if (!selLevels().includes(lvlOf(c))) st.levels = {...st.levels, [sysDef().key]: []};
+    draw({keep: true});
+  }
+  openCity(ckey(c.locs[0]), {fly: true, focus: id});
+  document.querySelector(`.item[data-id="${CSS.escape(id)}"]`)?.scrollIntoView({block: 'center'});
+}
 let pulseRaf = 0;
 function pulse(ts){
   pulseRaf = requestAnimationFrame(pulse);
@@ -364,6 +329,7 @@ function initMap(world){
     mapReady = true;
     drawCities(lastSet);
     fitView(false);
+    goTo(new URLSearchParams(location.search).get('at'));
     $('#loading')?.remove();
     if (!reduceMotion) pulse(0);
   });
@@ -427,7 +393,8 @@ function item({c, n}, t){
   // second line: the Chinese name in Chinese, the full official name in English
   const alt = c.title_zh ? (zh() ? c.title_zh : c.full) : '';
   return `<li class="item${cls}" data-id="${esc(c.id)}" tabindex="0"><div class="when" title="${esc(tip)}">${big}${small}</div>`
-    + `<div class="what"><div class="nm"><a href="${safeUrl(c.link)}" target="_blank" rel="noopener" title="${esc(c.full)}">${esc(c.title)} ${c.year}</a>`
+    + `<div class="what"><div class="nm"><span><a href="${esc(page(SLUG, c.series))}" title="${esc(c.full)}">${esc(c.title)} ${c.year}</a>`
+    + (c.link ? `\u2060<a class="ext" href="${safeUrl(c.link)}" target="_blank" rel="noopener" title="${esc(tr('site'))}" aria-label="${esc(`${c.title} ${c.year} ${tr('site')}`)}">↗</a>` : '') + '</span>'
     + `<span class="rk" style="background:${esc(lvlColor(lv))}">${esc(lvlLabel(lv))}</span><span class="sub">${esc(subLabel(c.sub))}</span></div>`
     + (alt ? `<span class="alt">${esc(alt)}</span>` : '')
     + `<p><em>${esc(where)}</em> · ${esc(fmtRange(c))}${c.hybrid ? ' · ' + esc(tr('hybrid')) : ''}</p>`
@@ -462,7 +429,7 @@ function drawFoot(){
 
 /* ---------- render ---------- */
 function render(opts){ if (D) keepFocus(() => draw(opts)); }
-function draw({refit = false} = {}){
+function draw({refit = false, keep = false} = {}){
   const B = base();
   syncFilters();
   drawTally(B.filter(byMonth));
@@ -475,7 +442,7 @@ function draw({refit = false} = {}){
   }
   if (refit) fitView();
   drawList();
-  savePrefs();
+  if (!keep) savePrefs();
 }
 
 /* ---------- events ---------- */
@@ -486,7 +453,7 @@ document.querySelector('.filters').addEventListener('click', e => {
   else if (d.open) st.open = !st.open;
   else if (d.sys){ st.sys = d.sys; drawLevels(); }
   else if ('lvl' in d) st.levels = {...st.levels, [sysDef().key]: pick(allLevels(), allLevelsOn() ? [] : selLevels(), d.lvl)};
-  else if ('sub' in d) st.subs = pick(Object.keys(D.subs), st.subs, d.sub);
+  else if ('sub' in d) st.subs = pick(subs(), st.subs, d.sub);
   else return;
   render();
 });
@@ -508,6 +475,15 @@ $('#zin').addEventListener('click', () => map?.zoomIn());
 $('#zout').addEventListener('click', () => map?.zoomOut());
 let qTimer;
 $('#q').addEventListener('input', e => { clearTimeout(qTimer); qTimer = setTimeout(() => { st.q = e.target.value; st.city = ''; render(); }, 150); });
+/* The subscription dialog starts from the level and the field selected in the filters. */
+$('#cal').addEventListener('click', () => {
+  if (!D) return;
+  const levels = JSON.parse($('#levels').textContent), sel = allLevelsOn() ? '' : selLevels().join();
+  const level = levels.find(l => l.sys === sysDef().key && l.levels.join() === sel) || levels[0];
+  CM.subscribe({title: L({zh: D.name, en: D.name_en}), path: v => `calendar/${SLUG}/${v.level}${v.sub && '.' + v.sub.toLowerCase()}`, choices: [
+    {key: 'level', label: tr(D.ranks.length > 1 ? 'f.rank' : 'f.tier'), value: level.key, options: levels.map(l => [l.key, L(l.label)])},
+    {key: 'sub', label: tr('f.sub'), value: st.subs.length === 1 ? st.subs[0] : '', options: [['', tr('all')], ...subs().map(k => [k, subLabel(k)])]}]});
+});
 function focusConf(li){
   const c = byId.get(li.dataset.id); if (!c || !mapReady) return;
   const l = c.locs.find(l => ckey(l) === st.city) || c.locs.find(l => !st.cont || l.cont === st.cont); if (!l) return;
@@ -551,9 +527,9 @@ async function start(){
   loadPrefs();
   drawFoot();
   try{
-    D = await fetchJSON(`${BASE}data/${SLUG}.json`, 'loading.data');
+    D = await fetchJSON(document.body.dataset.src, 'loading.data');
     if (!D.ranks.some(r => r.key === st.sys)) st.sys = D.ranks[0].key;
-    st.subs = st.subs.filter(s => s in D.subs);
+    st.subs = st.subs.filter(s => subs().includes(s));
     prep();
     drawFilters();
     render();
@@ -567,49 +543,5 @@ async function start(){
     console.error(err);
   }
 }
-/* Star count on the GitHub link in the top bar. The last count shows at once, then GitHub is asked
-   again on every page load and every return to the tab, at most once a minute (GitHub itself caches
-   the count for a minute, and answers 60 requests an hour per IP without a token). Coming back
-   after clicking the link always asks, so a new star shows up right away. When GitHub cannot be
-   reached the link keeps the last count it had, or none. */
-function stars(){
-  const a = $('#star'), el = $('#stars'), KEY = 'conf-map:stars';
-  if (!a || !el) return;
-  const url = `https://api.github.com/repos${new URL(a.href).pathname}`;
-  const show = n => { el.hidden = !(n > 0); el.textContent = n > 0 ? n.toLocaleString('en-US') : ''; };
-  let asked = 0, clicked = false;  // asked: when GitHub was last asked, by this page or another
-  try{
-    const c = JSON.parse(localStorage.getItem(KEY) || 'null');
-    if (typeof c?.n === 'number'){ show(c.n); asked = c.t || 0; }
-  }catch{}
-  const refresh = () => {
-    if (!clicked && Date.now() - asked < 6e4) return;
-    clicked = false;
-    asked = Date.now();
-    fetch(url, {cache: 'reload'})
-      .then(r => r.ok ? r.json() : null)
-      .then(j => {
-        const n = j?.stargazers_count;
-        if (typeof n !== 'number') return;
-        show(n);
-        try{ localStorage.setItem(KEY, JSON.stringify({n, t: Date.now()})); }catch{}
-      })
-      .catch(() => {});
-  };
-  a.addEventListener('click', () => { clicked = true; });
-  document.addEventListener('visibilitychange', () => { if (!document.hidden) refresh(); });
-  refresh();
-}
-
-/* On a narrow screen the discipline bar scrolls sideways: show the current discipline in it. */
-function centerNav(){
-  const bar = $('.disc'), cur = bar?.querySelector('[aria-current]');
-  if (!cur || bar.scrollWidth <= bar.clientWidth) return;
-  const b = bar.getBoundingClientRect(), c = cur.getBoundingClientRect();
-  bar.scrollLeft += c.left - b.left - (b.width - c.width) / 2;
-}
 start();
-stars();
-centerNav();
-document.addEventListener('langchange', centerNav);
 }

@@ -12,3 +12,14 @@
 "Softwarepark Hagenberg, Austria":      {city: Hagenberg, cc: AT, lat: 48.3667, lon: 14.5167}
 "University of Applied Sciences Upper Austria, Softwarepark Hagenberg, Austria": {city: Hagenberg, cc: AT, lat: 48.3667, lon: 14.5167}
 "BITS Pilani Goa, India":               {city: Goa (Zuarinagar), cc: IN, lat: 15.3913, lon: 73.8782}
+"Hawaii Convention Center,Hawaii, USA": {city: Honolulu, cc: US, lat: 21.2895, lon: -157.8358}
+"Chaminade, CA, USA":                   {city: Santa Cruz, cc: US, lat: 36.9972, lon: -121.9790}
+"Chaminade, USA":                       {city: Santa Cruz, cc: US, lat: 36.9972, lon: -121.9790}
+"Lake Tahoe, USA":                      {city: Olympic Valley (Lake Tahoe), cc: US, lat: 39.1970, lon: -120.2357}
+"Oakland Center, Michigan, USA":        {city: Rochester (Oakland University), cc: US, lat: 42.6733, lon: -83.2178}
+"Mai Khao, Thailand":                   {city: Mai Khao (Phuket), cc: TH, lat: 8.1489, lon: 98.3000}
+"Paestum, Italy":                       {city: Paestum, cc: IT, lat: 40.4219, lon: 15.0053}
+"Pompeii, Italy":                       {city: Pompeii, cc: IT, lat: 40.7497, lon: 14.5008}
+"Porto de Galinhas, Brazil":            {city: Porto de Galinhas, cc: BR, lat: -8.5044, lon: -35.0056}
+"Xiong'an, China":                      {city: Xiong'an, cc: CN, lat: 38.9959, lon: 115.8900}
+"Ocean Flower Island, Hainan, China":   {city: Danzhou (Ocean Flower Island), cc: CN, lat: 19.6600, lon: 109.1700}

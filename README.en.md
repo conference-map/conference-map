@@ -6,19 +6,23 @@ Website: <https://confmap.xiangzi34.com/> · [中文](README.md)
 
 Where and when academic conferences take place, with their submission deadlines, on a world map. The interface is available in English and Chinese.
 
+- **A page for every conference**: dates, place and deadlines of the next edition, and where and when earlier ones took place and closed, with the official sources. See [ICRC](https://confmap.xiangzi34.com/physics/icrc/?lang=en), for example.
+- **Calendars to subscribe to**: for one conference, or for the conferences of a discipline by level and field. They update themselves when a date changes.
+- **Search**: finds conferences of every discipline from any page, by name, city, country or year.
+
 [![The computer science page of Conference Map](site/assets/og.jpg)](https://confmap.xiangzi34.com/?lang=en)
 
 ## What is covered
 
 - **Computer science**: synced daily from [ccfddl/ccf-deadlines](https://github.com/ccfddl/ccf-deadlines), with filters for the CCF, CORE and Tsinghua TH-CPL rankings.
-- **Medicine, life sciences, physics and astronomy, mathematics and statistics, earth and environmental sciences, engineering, economics and management, social sciences and humanities**: the main meetings of each field, compiled by this project from their official websites and marked as "flagship" or "major". See [what is listed](CONTRIBUTING.en.md#what-is-listed).
+- **Medicine, life sciences, physics and astronomy, chemistry and materials, mathematics and statistics, earth and environmental sciences, engineering, economics and management, social sciences and humanities**: the main meetings of each field, compiled by this project from their official websites and marked as "flagship" or "major". See [what is listed](CONTRIBUTING.en.md#what-is-listed).
 
 Deadlines are shown in your own time zone. Where the organiser gives no time zone, the deadline keeps its published date, is marked as such, and is counted in the first time zone on Earth to reach it (UTC+14), so the countdown never runs later than the organiser's. Check the official site before you submit.
 
 ## How the data is kept up to date
 
 - Computer science is synced from ccf-deadlines every day.
-- The other disciplines are updated once a week. An AI model (GPT, run through Codex) looks up on the official websites the meetings whose deadline is near or just past, whose date or place is still open, whose next edition is missing, or that list no deadline yet. A second GPT checks every change against the official page, and a script then looks for the text it quotes on that page. What does not match is not used.
+- The other disciplines are updated once a week. An AI model (GPT, run through Codex) looks up on the official websites the meetings whose deadline has just passed (was it extended?), whose date or place is still open, whose next edition is missing, or whose deadline should be out by now but is not listed. A second GPT checks every change against the official page, and a script then looks for the text it quotes on that page. What does not match is not used.
 - To report a mistake or a missing conference, [fill in a form](https://github.com/conference-map/conference-map/issues/new/choose) or open a pull request; see [Contributing](CONTRIBUTING.en.md).
 
 ## Using the data
@@ -29,19 +33,29 @@ Each discipline has a JSON file that is updated together with the site and can b
 https://confmap.xiangzi34.com/data/<discipline>.json
 ```
 
-`<discipline>` is `cs`, `medicine`, `life`, `physics`, `math`, `earth`, `engineering`, `econ` or `social`. The conferences are in `confs`, one entry per edition:
+`<discipline>` is `cs`, `medicine`, `life`, `physics`, `chemistry`, `math`, `earth`, `engineering`, `econ` or `social`. The conferences are in `confs`, one entry per edition:
 
 | Field | Content |
 |---|---|
 | `id` | identifier, such as `icrc-2027` |
+| `series` | the conference series, also its address on the site: `/physics/icrc/` |
 | `title`, `full`, `title_zh` | short name, full name, Chinese name (not for computer science) |
 | `start`, `end` | dates as `YYYY-MM-DD`, or `null` when not announced |
 | `locs` | host cities: `city`, country code `cc`, coordinates `lat` and `lon` |
-| `dl` | deadlines: `k` is the kind (`abstract` or `paper`; computer science also has `rebuttal` and `decision`), `at` the time in UTC, `raw` the time as the organiser wrote it |
+| `dl` | deadlines: `k` is the kind (`abstract` or `paper`; computer science also has `rebuttal` and `decision`), `at` the time in UTC, `raw` the time as the organiser wrote it, `src` the page that states it (absent when it is the page with the dates) |
 | `tz` | time zone of `raw`, unless the entry in `dl` has a `tz` of its own. `unstated` means that the organiser gives none, and `at` is then counted in UTC+14; `submitter` means each submitter's local time |
 | `link`, `src` | official website; page where the date and place were confirmed (only for the disciplines compiled here) |
 
-Please credit the source, see "License" below.
+The files hold this year's and later editions. Earlier ones are in [`disciplines/`](disciplines) and in ccf-deadlines. Please credit the source, see "License" below.
+
+The calendars are iCalendar files, for calendar apps and for programs. Replace `en` with `zh` for Chinese:
+
+```
+https://confmap.xiangzi34.com/physics/icrc/calendar.en.ics      one conference
+https://confmap.xiangzi34.com/calendar/physics/all.en.ics       one discipline
+https://confmap.xiangzi34.com/calendar/physics/flagship.en.ics  the flagship conferences of a discipline
+https://confmap.xiangzi34.com/calendar/cs/ccf-a.ai.en.ics       the AI conferences ranked CCF-A
+```
 
 ## Running it locally
 
@@ -50,7 +64,7 @@ python3 -m venv .venv && .venv/bin/pip install -r requirements.txt
 git clone --depth 1 https://github.com/ccfddl/ccf-deadlines.git vendor/ccf-deadlines
 export SITE_URL=https://confmap.xiangzi34.com/   # your own address if you deploy a copy
 .venv/bin/python scripts/build_data.py           # writes site/data/*.json
-.venv/bin/python scripts/build_pages.py          # writes the page of each discipline
+.venv/bin/python scripts/build_pages.py          # writes the pages and calendars
 python3 -m http.server -d site 8000              # open http://localhost:8000
 ```
 

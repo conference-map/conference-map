@@ -1,10 +1,10 @@
 /* Conference Map · interface language (zh / en).
  *
  * Loaded in <head>, so the language is settled before the body is painted.
- * Each page calls I18N.apply() right after its markup; app.js reads I18N.t()
- * and redraws when the "langchange" event fires.
+ * Each page calls I18N.apply() right after its markup; the other scripts read I18N.t()
+ * and redraw when the "langchange" event fires.
  *
- *   data-t="key"        text from the table below
+ *   data-t="key"        text from the table below; data-t-arg="a|b" gives its arguments
  *   data-t-ph="key"     placeholder from the table
  *   data-t-aria="key"   aria-label from the table
  *   data-t-title="key"  title (tooltip) from the table
@@ -31,12 +31,12 @@ const S = {
     'loading': '正在加载…', 'loading.data': kb => `正在加载会议数据… ${kb} KB`, 'loading.map': kb => `正在加载地图… ${kb} KB`,
     'failed': m => `加载失败：${m}`, 'nomaplib': '地图库',
     'cont.AS': '亚洲', 'cont.EU': '欧洲', 'cont.NA': '北美洲', 'cont.SA': '南美洲', 'cont.OC': '大洋洲', 'cont.AF': '非洲', 'cont.XX': '线上或待定',
-    'kind.abstract': '摘要', 'kind.paper': '全文', 'round': n => ` 第 ${n} 轮`,
+    'kind.abstract': '摘要', 'kind.paper': '全文', 'kind.rebuttal': 'Rebuttal', 'kind.decision': '录用通知', 'round': n => ` 第 ${n} 轮`,
     'due': (k, d) => `<span>${k === 'abstract' ? '摘要' : '全文'}</span><span>${d} 天后截止</span>`,
     'cd.d': d => `${d}<small>天</small>`, 'cd.hm': (h, m) => `${h}<small>时</small>${m}<small>分</small>`, 'cd.m': m => `${m}<small>分</small>`,
     'cd.over': '已截稿', 'cd.last': '最后一天',
-    'st.ended': '已结束', 'st.live': '进行中', 'st.closed': '已截稿', 'st.tba': '暂无截稿信息',
-    'online': '线上', 'venue.tba': '地点待定', 'dates.tba': '日期待定', 'hybrid': '可线上参会',
+    'st.ended': '已结束', 'st.live': '进行中', 'st.closed': '已截稿', 'st.tba': '暂无截稿信息', 'st.tba.line': '暂无截稿信息',
+    'site': '官网', 'online': '线上', 'venue.tba': '地点待定', 'dates.tba': '日期待定', 'hybrid': '可线上参会',
     'place': (city, country) => `${city}，${country}`,
     'official': (raw, tz) => `官方截止时间：${raw} ${tz}`.trim(),
     'official.unstated': raw => `官方截止时间：${raw}，没写时区`, 'official.submitter': raw => `官方截止时间：${raw}（投稿人当地时间）`,
@@ -52,12 +52,23 @@ const S = {
       return `${p}${m1}月${d1}日–${m2}月${d2}日`;
     },
     'md': (m, d) => `${m}/${d}`,
-    'dl': (m, d, hm) => `${m}/${d} ${hm}`.trim(),
+    'dl': (y, m, d, hm) => `${y ? `${y}年${m}月${d}日` : `${m}/${d}`} ${hm}`.trim(),
     'month': m => `${m}月`, 'ym': (y, m) => `${y}年${m}月`, 'ym.n': (y, m, n) => `${y}年${m}月：${n} 场`,
+    'search.more': n => `还有 ${n} 个，请多输入几个字`, 'search.none': '没有找到会议',
+    'cal': '订阅日历', 'cal.title': t => `订阅日历：${t}`, 'cal.google': 'Google 日历', 'cal.apple': '苹果日历', 'cal.outlook': 'Outlook',
+    'cal.url': '其他日历用这个网址', 'cal.copy': '复制', 'cal.copied': '已复制', 'cal.note': '包含截稿时间和会期，日期有变动时日历会自动更新。',
+    'conf.by': '主办', 'conf.next': '即将举行', 'conf.none': '还没有下一届的信息。', 'conf.past': '往届', 'conf.map': '历届举办城市',
+    'conf.year': '年份', 'conf.place': '地点', 'conf.dates': '会期', 'conf.ddl': '截稿', 'conf.cancelled': '取消',
+    'sep.list': '、', 'conf.source': '来源', 'conf.where': '会期和地点的来源', 'conf.checked': d => `${d} 核对过官网`, 'conf.times': (n, a, b) => `${a}至${b}，共 ${n} 次`,
+    'conf.show': '在地图上看', 'conf.edit': '修改这份数据', 'conf.report': '报错或补充', 'conf.data': '数据文件',
+    'conf.cs': '数据来自 ccf-deadlines，每日同步。有错误请到那边反馈，更新后这里会自动同步。',
+    'conf.curated': '信息整理自会议官网，投稿前请以官网为准。', 'conf.before': '往年的截稿日期照官网显示，没有换算时区。',
+    'list.title': '全部会议', 'list.intro': (n, d) => `${d} 个学科，${n} 个会议系列。`,
+    'gone.title': '没有这个页面', 'gone.text': '网址可能写错了，或者会议改了名。可以在上面搜索，或者看全部会议。',
     'foot.cs': '会议数据来自 <a href="https://github.com/ccfddl/ccf-deadlines">ccf-deadlines</a>，每日同步。',
     'foot.curated': `收录各领域的主要会议（<a href="${CRITERIA.zh}">收录标准</a>），信息整理自会议官网。官网没写时区的截稿时间，日期与官网一致，倒计时按全球最早的时区（UTC+14）计算。`,
     'foot.common': '城市坐标来自 <a href="https://www.geonames.org/">GeoNames</a>（CC BY 4.0）。投稿前请以会议官网为准。',
-    'foot.gen': d => `数据更新于 ${d} · <a href="${REPO}">GitHub</a> · <a href="${REPORT}">报错或补充</a>`,
+    'foot.gen': d => `数据更新于 ${d} · <a href="${link('../conferences/')}">全部会议</a> · <a href="${REPO}">GitHub</a> · <a href="${REPORT}">报错或补充</a>`,
   },
   en: {
     'lang': '中文', 'lang.aria': '中文：切换到中文', 'star': 'Star', 'star.title': 'Star this project on GitHub',
@@ -70,12 +81,12 @@ const S = {
     'loading': 'Loading…', 'loading.data': kb => `Loading conferences… ${kb} KB`, 'loading.map': kb => `Loading map… ${kb} KB`,
     'failed': m => `Failed to load: ${m}`, 'nomaplib': 'map library',
     'cont.AS': 'Asia', 'cont.EU': 'Europe', 'cont.NA': 'North America', 'cont.SA': 'South America', 'cont.OC': 'Oceania', 'cont.AF': 'Africa', 'cont.XX': 'Online or TBA',
-    'kind.abstract': 'Abstract', 'kind.paper': 'Paper', 'round': n => ` R${n}`,
+    'kind.abstract': 'Abstract', 'kind.paper': 'Paper', 'kind.rebuttal': 'Rebuttal', 'kind.decision': 'Notification', 'round': n => ` R${n}`,
     'due': (k, d) => `<span>${k === 'abstract' ? 'Abstract' : 'Paper'}</span><span>in ${d} ${s(d, 'day', 'days')}</span>`,
     'cd.d': d => `${d}<small>d</small>`, 'cd.hm': (h, m) => `${h}<small>h</small> ${m}<small>m</small>`, 'cd.m': m => `${m}<small>m</small>`,
     'cd.over': 'Closed', 'cd.last': 'Last day',
-    'st.ended': 'Ended', 'st.live': 'Ongoing', 'st.closed': 'Closed', 'st.tba': 'Deadline\nnot listed',
-    'online': 'Online', 'venue.tba': 'Venue TBA', 'dates.tba': 'Dates TBA', 'hybrid': 'Hybrid',
+    'st.ended': 'Ended', 'st.live': 'Ongoing', 'st.closed': 'Closed', 'st.tba': 'Deadline\nnot listed', 'st.tba.line': 'No deadline listed yet',
+    'site': 'Website', 'online': 'Online', 'venue.tba': 'Venue TBA', 'dates.tba': 'Dates TBA', 'hybrid': 'Hybrid',
     'place': (city, country) => `${city}, ${country}`,
     'official': (raw, tz) => `Official deadline: ${raw} ${tz}`.trim(),
     'official.unstated': raw => `Official deadline: ${raw}, no time zone given`, 'official.submitter': raw => `Official deadline: ${raw}, submitter's local time`,
@@ -91,12 +102,23 @@ const S = {
       return sy ? `${r}, ${sy}` : r;
     },
     'md': (m, d) => `<small>${MON[m - 1]}</small> ${d}`,
-    'dl': (m, d, hm) => `${MON[m - 1]} ${d}${hm && ', ' + hm}`,
+    'dl': (y, m, d, hm) => `${MON[m - 1]} ${d}${y && ', ' + y}${hm && ', ' + hm}`,
     'month': m => MON[m - 1], 'ym': (y, m) => `${MON[m - 1]} ${y}`, 'ym.n': (y, m, n) => `${MON[m - 1]} ${y}: ${n} ${s(n, 'conference', 'conferences')}`,
+    'search.more': n => `${n} more; type a few more letters`, 'search.none': 'No conference found',
+    'cal': 'Subscribe', 'cal.title': t => `Calendar: ${t}`, 'cal.google': 'Google Calendar', 'cal.apple': 'Apple Calendar', 'cal.outlook': 'Outlook',
+    'cal.url': 'Address for other calendars', 'cal.copy': 'Copy', 'cal.copied': 'Copied', 'cal.note': 'Deadlines and conference dates. The calendar updates itself when a date changes.',
+    'conf.by': 'Organised by', 'conf.next': 'Upcoming', 'conf.none': 'No information on the next edition yet.', 'conf.past': 'Past editions', 'conf.map': 'Host cities',
+    'conf.year': 'Year', 'conf.place': 'Place', 'conf.dates': 'Dates', 'conf.ddl': 'Deadlines', 'conf.cancelled': 'Cancelled',
+    'sep.list': '; ', 'conf.source': 'Source', 'conf.where': 'Source for dates and place', 'conf.checked': d => `Checked against the official site on ${d}`, 'conf.times': (n, a, b) => `${n} between ${a} and ${b}`,
+    'conf.show': 'Show on the map', 'conf.edit': 'Edit this data', 'conf.report': 'Report or suggest', 'conf.data': 'Data file',
+    'conf.cs': 'Data from ccf-deadlines, synced daily. Please report mistakes there; this site picks up their changes automatically.',
+    'conf.curated': 'Compiled from the official websites. Check the official site before submitting.', 'conf.before': 'Deadlines of past editions are shown as published, without converting the time zone.',
+    'list.title': 'All conferences', 'list.intro': (n, d) => `${n} conference series in ${d} disciplines.`,
+    'gone.title': 'Page not found', 'gone.text': 'The address may be mistyped, or the conference has a new name. Try the search box above, or see all conferences.',
     'foot.cs': 'Conference data from <a href="https://github.com/ccfddl/ccf-deadlines">ccf-deadlines</a>, synced daily.',
     'foot.curated': `The main conferences of each field (<a href="${CRITERIA.en}">what is listed</a>), compiled from their official websites. Where the organiser gives no time zone, the deadline keeps its published date and is counted in the first time zone on Earth to reach it (UTC+14).`,
     'foot.common': 'City coordinates from <a href="https://www.geonames.org/">GeoNames</a> (CC BY 4.0). Check the official site before submitting.',
-    'foot.gen': d => `Updated ${d} · <a href="${REPO}">GitHub</a> · <a href="${REPORT}">Report or suggest</a>`,
+    'foot.gen': d => `Updated ${d} · <a href="${link('../conferences/')}">All conferences</a> · <a href="${REPO}">GitHub</a> · <a href="${REPORT}">Report or suggest</a>`,
   },
 };
 
@@ -118,22 +140,22 @@ function t(key, ...args){
 /* A data label: a plain string, or {zh, en}. */
 const L = x => x && typeof x === 'object' ? (x[lang] ?? x.zh ?? x.en ?? '') : (x ?? '');
 
+/* A language given in the address (?lang=en) travels along to the other pages of the site. */
+function link(href){
+  const u = new URL(href, location.href);
+  if (new URLSearchParams(location.search).has('lang')) u.searchParams.set('lang', lang); else u.searchParams.delete('lang');
+  return u.pathname + u.search + u.hash;
+}
 function apply(){
   document.documentElement.lang = lang === 'zh' ? 'zh-CN' : 'en';
-  document.querySelectorAll('[data-t]').forEach(el => { el.textContent = t(el.dataset.t); });
+  document.querySelectorAll('[data-t]').forEach(el => { el.textContent = t(el.dataset.t, ...(el.dataset.tArg?.split('|') || [])); });
   document.querySelectorAll('[data-t-ph]').forEach(el => { el.placeholder = t(el.dataset.tPh); });
   document.querySelectorAll('[data-t-aria]').forEach(el => { el.setAttribute('aria-label', t(el.dataset.tAria)); });
   document.querySelectorAll('[data-t-title]').forEach(el => { el.title = t(el.dataset.tTitle); });
   document.querySelectorAll('[data-zh]').forEach(el => { el.textContent = el.dataset[lang] ?? el.dataset.zh; });
   const b = document.getElementById('lang');
   if (b) b.lang = lang === 'zh' ? 'en' : 'zh-CN';  // the button names the other language
-  // a language given in the URL travels with the links to the other disciplines
-  const inUrl = new URLSearchParams(location.search).has('lang');
-  document.querySelectorAll('a.brand, nav.disc a').forEach(a => {
-    const u = new URL(a.getAttribute('href'), location.href);
-    if (inUrl) u.searchParams.set('lang', lang); else u.searchParams.delete('lang');
-    a.setAttribute('href', u.pathname + u.search);
-  });
+  document.querySelectorAll('a.brand, nav.disc a, a[data-in]').forEach(a => { a.setAttribute('href', link(a.getAttribute('href'))); });
 }
 function set(next){
   if (!ok(next) || next === lang) return;
@@ -148,5 +170,5 @@ function set(next){
 document.addEventListener('click', e => { if (e.target.closest('#lang')) set(lang === 'zh' ? 'en' : 'zh'); });
 document.documentElement.lang = lang === 'zh' ? 'zh-CN' : 'en';
 
-window.I18N = {get lang(){ return lang; }, t, L, apply, set};
+window.I18N = {get lang(){ return lang; }, t, L, apply, set, link};
 })();

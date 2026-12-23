@@ -86,7 +86,7 @@ Each entry has either `abstract_deadline` (an abstract or a proposal, shown as "
 
 ## Which editions to list
 
-This year's edition and every later one that has been announced, up to two years ahead. A meeting held every few years also lists its next edition, however far ahead. When a meeting is certain to take place but its dates or city are not announced, write `TBD`.
+This year's edition and every later one that has been announced, up to two years ahead. A meeting held every few years also lists its next edition, however far ahead. When only the dates or only the city have been announced, write `TBD` for the other; leave the edition out as long as neither is known.
 
 Editions that are over stay in `confs`: the page of the conference lists their dates and deadlines.
 
@@ -112,7 +112,7 @@ Leave it out when the official website does not say.
 - Put a text in quotes if it contains a colon followed by a space.
 - Explain anything unusual in a `#` comment above the edition, or at the top of the file if it concerns the whole series.
 - If the check cannot find a city, look at the spelling and the country first. If the place really cannot be recognised, give its coordinates in `scripts/geo_overrides.yml`.
-- An edition with a `checked` date is not listed as due for a check again for 30 days, or for 2 days in the week before and after a deadline.
+- An edition with a `checked` date is not listed as due for a check again for 30 days, except once after each deadline, to see whether it was extended.
 
 ## Adding a discipline
 

@@ -1,0 +1,5 @@
+# Conferences whose address on the site has changed, old: new. The old page leads to the new one and
+# the old calendar goes on working. The address comes from the file name in disciplines/, or, in
+# computer science, from the title in ccf-deadlines.
+#
+# cs/mm: cs/acm-mm

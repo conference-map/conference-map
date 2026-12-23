@@ -20,7 +20,7 @@
 
 新增一届，在 `confs` 的末尾加一段；新增一个系列，新建一个文件。所有字段和例子见[数据格式](disciplines/README.md)。
 
-`site/` 里的数据和页面由脚本生成，PR 里不用包含。
+`site/data/` 里的数据由脚本生成，PR 里不用包含。
 
 ## 收录标准
 
@@ -55,14 +55,16 @@ PR 上也会自动运行这些检查。怎样在本地打开网站，见 [README
 | 位置 | 内容 |
 |---|---|
 | `disciplines/` | 整理的会议数据，一个学科一个目录，一个系列一个文件 |
-| `scripts/build_data.py` | 读取 `disciplines/` 和 ccf-deadlines，生成 `site/data/*.json` |
-| `scripts/build_pages.py` | 用 `templates/` 里的模板生成各学科的页面 |
-| `scripts/curated.py`、`geocode.py`、`times.py` | 读取数据文件；把地名变成坐标；解析日期和时区 |
+| `scripts/build_data.py` | 生成 `site/data/*.json` |
+| `scripts/build_pages.py`、`templates/` | 生成各学科、各会议的页面，搜索用的索引和日历 |
+| `scripts/conferences.py`、`curated.py` | 读取 `disciplines/` 和 ccf-deadlines，整理成同一种结构 |
+| `scripts/geocode.py`、`times.py`、`calendars.py`、`worldmap.py` | 把地名变成坐标；解析日期和时区；写日历；会议页上的小地图 |
+| `scripts/moved.yml` | 改过地址的会议，旧地址会跳到新地址 |
 | `scripts/check_data.py` | 检查数据格式 |
 | `scripts/check_stale.py` | 找出需要去官网核对的会议，写进带 `data-update` 标签的 issue |
 | `scripts/maintain.py`、`prompts/` | 每周的 AI 更新，和给 AI 的说明 |
 | `scripts/geo_overrides.yml` | 自动识别不了的地点，在这里写坐标 |
-| `site/` | 部署的网站，其中 `assets/` 是手写的，其余由脚本生成 |
+| `site/` | 部署的网站，其中 `assets/` 是手写的，`data/` 由脚本生成；页面和日历只在部署时生成，不放进仓库 |
 | `tests/` | 测试 |
 | `.github/workflows/` | `check.yml` 检查 PR；`deploy.yml` 每天同步数据并部署 |
 

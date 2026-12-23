@@ -78,7 +78,7 @@ COUNTRY_ALIASES = {
 # GeoNames English names that read badly mid-sentence ("Eindhoven, The Netherlands").
 COUNTRY_NAME_FIX = {"NL": "Netherlands"}
 
-ONLINE_WORDS = {"online", "virtual"}
+ONLINE = re.compile(r"(?:online|virtual)(?: (?:event|conference|meeting|only))?(?:,.*)?", re.I)
 TBD_WORDS = {"tbd", "tba", "tbc", ""}
 
 
@@ -316,6 +316,5 @@ def split_place(place: str, names_country=lambda text: False):
     parts = [x for x in parts if x]
     if not parts or fold(parts[0]) in TBD_WORDS:
         return [], False, False
-    if len(parts) == 1 and fold(parts[0]) in ONLINE_WORDS:
-        return [], False, True
-    return parts, hybrid, False
+    on_site = [x for x in parts if not ONLINE.fullmatch(x)]   # "Shanghai, China; Phoenix, USA; Virtual"
+    return (on_site, hybrid, False) if on_site else ([], False, True)

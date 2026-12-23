@@ -1,0 +1,115 @@
+{% extends "base.html" %}
+{# One conference. The page is complete without scripts: dates and places in English, deadlines as the organiser
+   wrote them. site/assets/conf.js turns them into the visitor's language and time zone. #}
+{% macro place(e) %}
+{% if e.places %}<span data-places="{{ e.places | tojson | forceescape }}">{{ e.where }}</span>{% elif e.online %}<span data-t="online">线上</span>{% elif e.place in ("TBD", "") %}<span data-t="venue.tba">地点待定</span>{% else %}{{ e.where }}{% endif %}
+{%- endmacro %}
+{% macro dates(e) %}
+{% if e.start %}<time data-from="{{ e.start }}" data-to="{{ e.end or e.start }}" datetime="{{ e.start }}">{{ e.date }}</time>{% else %}<span data-t="dates.tba">日期待定</span>{% endif %}
+{%- endmacro %}
+{% block head %}
+{% for x in events %}
+<script type="application/ld+json">{{ x | tojson }}</script>
+{% endfor %}
+{% endblock %}
+{% block main %}
+<main class="doc">
+  <p class="crumb"><a href="../" data-in data-zh="{{ d.name }}" data-en="{{ d.name_en }}">{{ d.name }}</a><i>›</i><span data-zh="{{ sub.zh }}" data-en="{{ sub.en }}">{{ sub.zh }}</span></p>
+  <header class="chead{{ ' wide' if not map }}">
+    <div>
+      <h1>{{ s.title }}{% for r in ranks %} <span class="rk" style="background:{{ r.color }}" data-zh="{{ r.label.zh }}" data-en="{{ r.label.en }}">{{ r.label.zh }}</span>{% endfor %}</h1>
+      {% if s.title_zh %}
+      <p class="zhname" lang="zh-CN" data-zh="{{ s.title_zh }}" data-en="">{{ s.title_zh }}</p>
+      {% endif %}
+      {% if s.full and s.full != s.title %}
+      <p class="full" lang="en">{{ s.full }}</p>
+      {% endif %}
+      {% if s.society %}
+      <p class="by"><span data-t="conf.by">主办</span> {{ s.society }}</p>
+      {% endif %}
+      <p class="acts">
+        {% if website %}
+        <a class="btn" href="{{ website }}" target="_blank" rel="noopener"><span data-t="site">官网</span> ↗</a>
+        {% endif %}
+        <button type="button" class="btn" id="cal" data-title="{{ s.title }}" data-path="{{ slug }}/{{ s.key }}/calendar" data-t="cal">订阅日历</button>
+      </p>
+    </div>
+    {% if map %}
+    <figure class="cmap" aria-label="历届举办城市" data-t-aria="conf.map">
+      <svg viewBox="{{ map.view }}" preserveAspectRatio="none" aria-hidden="true"><use href="{{ base }}{{ v('assets/geo/world.svg') }}#world"/></svg>
+      {% for p in map.dots %}
+      <span class="stop{{ ' next' if p.next }}" style="left:{{ p.x }}%;top:{{ p.y }}%" title="{{ p.city }} {{ p.all }}">{% if p.side %}<b class="{{ p.side }}">{{ p.text }}</b>{% endif %}</span>
+      {% endfor %}
+    </figure>
+    {% endif %}
+  </header>
+
+  <section>
+    <h2 data-t="conf.next">即将举行</h2>
+    <p class="zone" id="zone" hidden></p>
+    {% for e in coming %}
+    <article class="ed" id="{{ e.year }}">
+      <h3>{{ s.title }} {{ e.year }}</h3>
+      <p class="fact">{{ dates(e) }}<i>·</i>{{ place(e) }}{% if e.hybrid and not e.online %}<i>·</i><span data-t="hybrid">可线上参会</span>{% endif %}</p>
+      {% if e.venue %}
+      <p class="venue">{{ e.venue }}</p>
+      {% endif %}
+      {% if e.deadlines %}
+      <ul class="dls">
+        {% for x in e.deadlines %}
+        <li data-at="{{ x.at }}" data-until="{{ x.until }}" data-raw="{{ x.raw }}" data-zone="{{ x.zone }}">
+          <b class="left"></b>
+          <div><strong data-t="kind.{{ x.k }}">{{ x.kind }}</strong>{% if x.what and e.deadlines | length > 1 %} <span class="what">{{ x.what }}</span>{% endif %}
+            <p><time>{{ x.raw }}{% if x.zone not in ("unstated", "submitter") %} {{ x.zone }}{% endif %}</time>{% if x.zone in ("unstated", "submitter") %}<i>·</i><span class="tz" data-t="zone.{{ x.zone }}">{{ "官网没写截稿时区" if x.zone == "unstated" else "按投稿人当地时间截稿" }}</span>{% endif %}{% if x.src %}<i>·</i><a href="{{ x.src }}" target="_blank" rel="noopener" data-t="conf.source">来源</a>{% endif %}</p></div>
+        </li>
+        {% endfor %}
+      </ul>
+      {% else %}
+      <p class="none" data-t="st.tba.line">暂无截稿信息</p>
+      {% endif %}
+      <p class="refs">{% if e.link %}<a href="{{ e.link }}" target="_blank" rel="noopener" data-t="site">官网</a>{% endif %}{% if e.src %}<a href="{{ e.src }}" target="_blank" rel="noopener" data-t="conf.where">会期和地点的来源</a>{% endif %}{% if e.places %}<a href="../?at={{ e.id | urlencode }}" data-in data-t="conf.show">在地图上看</a>{% endif %}{% if e.checked %}<span data-t="conf.checked" data-t-arg="{{ e.checked }}">{{ e.checked }} 核对过官网</span>{% endif %}</p>
+    </article>
+    {% else %}
+    <p class="none" data-t="conf.none">还没有下一届的信息。</p>
+    {% endfor %}
+  </section>
+
+  {% if past %}
+  <section>
+    <h2 data-t="conf.past">往届</h2>
+    <table class="past">
+      <thead><tr><th scope="col" data-t="conf.year">年份</th><th scope="col" data-t="conf.place">地点</th>{% if past | selectattr("start") | list %}<th scope="col" data-t="conf.dates">会期</th>{% endif %}{% if past | selectattr("deadlines") | list %}<th scope="col" data-t="conf.ddl">截稿</th>{% endif %}</tr></thead>
+      <tbody>
+        {% for e in past %}
+        <tr data-year="{{ e.year }}">
+          <th scope="row">{% if e.link %}<a href="{{ e.link }}" target="_blank" rel="noopener">{{ e.year }}</a>{% else %}{{ e.year }}{% endif %}</th>
+          <td>{% if e.cancelled %}<span class="none" data-t="conf.cancelled">取消</span>{% else %}{{ place(e) }}{% endif %}</td>
+          {% if past | selectattr("start") | list %}
+          <td class="d">{% if e.start %}{{ dates(e) }}{% endif %}</td>
+          {% endif %}
+          {% if past | selectattr("deadlines") | list %}
+          <td class="d">{% for x in e.deadlines %}<span class="dl"><span data-t="kind.{{ x.k }}">{{ x.label }}</span> <span data-days="{{ x.days | join(',') }}" data-n="{{ x.n }}">{{ x.days | join(", ") }}</span></span>{% endfor %}</td>
+          {% endif %}
+        </tr>
+        {% endfor %}
+      </tbody>
+    </table>
+    {% if past | selectattr("deadlines") | list %}
+    <p class="note" data-t="conf.before">往年的截稿日期照官网显示，没有换算时区。</p>
+    {% endif %}
+  </section>
+  {% endif %}
+
+  <footer class="dfoot">
+    {% if cs %}
+    <p data-t="conf.cs">数据来自 ccf-deadlines，每日同步。有错误请到那边反馈，更新后这里会自动同步。</p>
+    {% else %}
+    <p data-t="conf.curated">信息整理自会议官网，投稿前请以官网为准。</p>
+    {% endif %}
+    <p class="refs"><a href="{{ file }}" target="_blank" rel="noopener" data-t="conf.data">数据文件</a>{% if edit %}<a href="{{ edit }}" target="_blank" rel="noopener" data-t="conf.edit">修改这份数据</a>{% endif %}<a href="{{ report }}" target="_blank" rel="noopener" data-t="conf.report">报错或补充</a><a href="{{ base }}conferences/" data-in data-t="list.title">全部会议</a></p>
+  </footer>
+</main>
+{% endblock %}
+{% block scripts %}
+<script src="{{ base }}{{ v('assets/conf.js') }}"></script>
+{% endblock %}

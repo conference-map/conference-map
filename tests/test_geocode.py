@@ -70,6 +70,13 @@ class Geocoding(unittest.TestCase):
             with self.subTest(place):
                 self.assertEqual(split_place(place, self.geo.names_country)[0], want)
 
+    def test_online(self):
+        """(cities, hybrid, online)"""
+        for place in ("Online", "Virtual conference", "Virtual Event, Ireland"):
+            with self.subTest(place):
+                self.assertEqual(split_place(place), ([], False, True))
+        self.assertEqual(split_place("Shanghai, China; Phoenix, USA; Virtual"), (["Shanghai, China", "Phoenix, USA"], True, False))
+
 
 if __name__ == "__main__":
     unittest.main()

@@ -135,6 +135,8 @@ def parse_timeline(timeline, tzname: str, where: str = ""):
                  "round": rnd, "at": at, "raw": raw, "note": t.get("comment") or ""}
             if t.get("timezone"):
                 d["tz"] = name
+            if t.get("source"):
+                d["src"] = t["source"]
             if at and name == UNSTATED:
                 d["until"] = utc(local, LAST_ZONE)
             out.append(d)

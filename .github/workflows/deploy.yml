@@ -1,6 +1,7 @@
-# Daily: pull the latest ccfddl/ccf-deadlines, rebuild data + pages, commit the
-# data if anything changed, refresh the "needs update" issue for curated
-# meetings, and deploy the site to GitHub Pages.
+# Daily: pull the latest ccfddl/ccf-deadlines, rebuild data, pages and calendars,
+# commit the data if anything changed, refresh the "needs update" issue for
+# curated meetings, and deploy the site to GitHub Pages. The pages and calendars
+# are not kept in git.
 #
 # One-time setup: Settings -> Pages -> Build and deployment -> Source: "GitHub Actions".
 # Optional: repository variable SITE_URL (e.g. a custom domain) for canonical links and sitemap.
@@ -54,7 +55,7 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add site
+          git add site/data
           if git diff --cached --quiet; then
             echo "No data changes."
           else
@@ -72,6 +73,16 @@ jobs:
         env:
           GH_TOKEN: ${{ github.token }}
         run: python scripts/check_stale.py --github-issue
+
+      # People link to the pages and subscribe to the calendars, so an address should not vanish.
+      - name: Look for addresses that are gone
+        run: |
+          curl -fsS --max-time 30 "${SITE_URL}sitemap.xml" -o old.xml || exit 0
+          list() { grep -o '<loc>[^<]*' "$1" | cut -c6- | sort; }
+          comm -23 <(list old.xml) <(list site/sitemap.xml) | while read -r url; do
+            echo "::warning title=Address gone::$url is no longer on the site. If the conference was renamed, add it to scripts/moved.yml."
+          done
+          rm old.xml
 
       - uses: actions/configure-pages@v6
       - uses: actions/upload-pages-artifact@v5
