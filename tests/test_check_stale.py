@@ -33,9 +33,9 @@ CASES = {  # name -> (file, kinds expected on 2026-12-22)
     "no-deadline-checked": (series(edition(2027, JUNE, more=SEEN.format("2026-12-10"))), []),
     "no-deadline-checked-long-ago": (series(edition(2027, JUNE, more=SEEN.format("2026-11-01"))), ["call"]),
     "no-deadline-a-year-ahead": (series(edition(2027, "December 1-4, 2027")), []),
-    # submission closed on 1 March last time: the call for 2027 is not worth looking for before the middle of December
+    # submission closed in the middle of February last time: from the middle of December on the call may be out
     "no-deadline-but-early": (series(edition(2026, "June 2-5, 2026", more=DUE("2026-04-01")), edition(2027, JUNE)), []),
-    "no-deadline-and-time": (series(edition(2026, "June 2-5, 2026", more=DUE("2026-03-01")), edition(2027, JUNE)), ["call"]),
+    "no-deadline-and-time": (series(edition(2026, "June 2-5, 2026", more=DUE("2026-02-15")), edition(2027, JUNE)), ["call"]),
     "place-unknown": (series(edition(2027, JUNE, "TBD")), ["tbd"]),
     "over": (series(edition(2026, "June 1-4, 2026")), ["next"]),
     "over-checked": (series(edition(2026, "June 1-4, 2026"), checked="checked: 2026-12-10\n"), []),

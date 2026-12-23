@@ -3,7 +3,7 @@
 
 Flags, most urgent first
   * deadline near        - a deadline has passed since the edition was last looked at (was it
-                           extended?), or is at most BEFORE days ahead and nobody has looked for a month
+                           extended?), or is at most BEFORE days ahead and nobody has looked for 40 days
   * still TBD            - an edition due within about a year whose date or place is still "TBD"
   * next edition missing - the latest listed edition has ended (or ends within --horizon days)
                            and no later edition is listed
@@ -34,9 +34,9 @@ from times import parse_event_dates  # noqa: E402
 
 LABEL = "data-update"
 TITLE = "需要更新的会议信息（自动生成）"
-RECHECK = {"near": 30, "tbd": 45, "next": 45, "call": 30}   # days until the same thing is looked at again
+RECHECK = {"near": 40, "tbd": 60, "next": 45, "call": 40}   # days until the same thing is looked at again
 BEFORE, AFTER = 10, 21               # "deadline near": from this many days ahead to this many days past
-EARLY, CALL_FROM, CALL_TO = 75, 30, 300
+EARLY, CALL_FROM, CALL_TO = 60, 30, 270
 
 # kind -> heading in the issue; also the order in which maintain.py takes them
 KINDS = {

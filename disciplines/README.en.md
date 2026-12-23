@@ -112,7 +112,7 @@ Leave it out when the official website does not say.
 - Put a text in quotes if it contains a colon followed by a space.
 - Explain anything unusual in a `#` comment above the edition, or at the top of the file if it concerns the whole series.
 - If the check cannot find a city, look at the spelling and the country first. If the place really cannot be recognised, give its coordinates in `scripts/geo_overrides.yml`.
-- An edition with a `checked` date is not listed as due for a check again for 30 days, except once after each deadline, to see whether it was extended.
+- An edition with a `checked` date is not listed as due for a check again for 40 days, except once after each deadline, to see whether it was extended.
 
 ## Adding a discipline
 
