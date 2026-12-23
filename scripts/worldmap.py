@@ -79,7 +79,7 @@ def host_cities(stops: list[dict]) -> dict | None:
     for g, (x, y) in zip(dots, at):
         years = [str(v) for v in sorted(set(g["years"]), reverse=True)]
         text = (g["city"] + " " if g["next"] else "") + ", ".join(years[:3]) + ("…" if len(years) > 3 else "")
-        long, side = len(text) * (7 if g["next"] else 6.4) + 4, None
+        long, side = len(text) * (8 if g["next"] else 6.4) + 4, None
         px_phone = x / MAP_PX * PHONE_PX
         phone = {"r": px_phone + 9 + long < PHONE_PX, "l": px_phone - 9 - long > 0}
         phone["t"] = phone["b"] = long / 2 < min(px_phone, PHONE_PX - px_phone)
