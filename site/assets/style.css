@@ -355,6 +355,7 @@ i{font-style:normal}
 }
 @media (min-width:1024px) and (max-width:1240px){:root{--pw:384px;--gut:20px}}
 @media (min-width:1600px){:root{--pw:470px;--gut:28px}}
+@media (min-width:1331px) and (max-width:1420px){.disc a{padding:2px 6px 0}}  /* all ten beside the search field */
 @media (max-width:1330px){  /* the disciplines in a row of their own */
   .top{flex-wrap:wrap;height:auto;padding-top:10px}
   .disc{order:9;flex-basis:100%;margin:0 -9px}

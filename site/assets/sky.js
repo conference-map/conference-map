@@ -82,6 +82,13 @@ function graticule(){
 }
 /* How strong the names of the cities are; the one a note is about is left out, because the note says it. */
 const names = v => ['case', ['boolean', ['feature-state', 'told'], false], 0, v];
+/* Where a name may stand, best place first: `gap` ems from its star, to the right of it, or with `turned`
+   to the left. Only numbers and words survive in the data of the map, so the places are worked out here. */
+const beside = () => {
+  const at = (gap, turned) => { const p = [['left', [gap, 0]], ['right', [-gap, 0]], ['top', [0, gap]], ['bottom', [0, -gap]]]; if (turned) p.push(p.shift()); return ['literal', p.flat()]; };
+  const places = turned => ['interpolate', ['linear'], ['get', 'gap'], 0, at(0, turned), 3, at(3, turned)];
+  return ['case', ['==', ['get', 'turned'], 1], places(true), places(false)];
+};
 /* No `glyphs`: MapLibre then draws the labels with the font of that name in the style sheet. The layer
    `discs` is empty to the eye: it keeps the places of the stars free, so that no name is written over one. */
 function style(world, above, projection){
@@ -100,9 +107,9 @@ function style(world, above, projection){
       {id: 'borders', type: 'line', source: 'borders', paint: {'line-color': C.border, 'line-width': at(1, .5, 6, 1)}},
       {id: 'coast', type: 'line', source: 'coast', paint: {'line-color': C.coast, 'line-width': at(0, .45, 6, 1.2)}},
       {id: 'cities', type: 'symbol', source: 'cities', paint: {'text-color': C.ink, 'text-halo-color': C.night, 'text-halo-width': 1.3, 'text-halo-blur': .6, 'text-opacity': names(1)}, layout: {
-        'text-font': [FONT], 'text-variable-anchor': ['left', 'right', 'top', 'bottom'], 'text-justify': 'auto', 'text-padding': 2, 'text-letter-spacing': .01,
+        'text-font': [FONT], 'text-variable-anchor-offset': beside(), 'text-justify': 'auto', 'text-padding': 2, 'text-letter-spacing': .01,
         'text-field': ['format', ['get', 'name'], {}, ' ', {}, ['to-string', ['get', 'n']], {'text-color': C.mute}],
-        'text-size': at(1, 15.5, 5, 19), 'text-radial-offset': ['+', .5, ['/', ['get', 'r'], 14]], 'symbol-sort-key': ['get', 'sort']}},
+        'text-size': at(1, 15.5, 5, 19), 'symbol-sort-key': ['get', 'sort']}},
       {id: 'discs', type: 'symbol', source: 'cities', layout: {'icon-image': 'disc', 'icon-size': ['/', ['get', 'r'], 5], 'icon-allow-overlap': true, 'icon-padding': 0}},
     ],
   };
@@ -369,7 +376,7 @@ async function open({onHover, onPick, tip: note, projection}){
   /* ---------- the view ---------- */
   let atHome = true, subject = null, fullest = [15, 26];   // subject: the places last brought into view; fullest: the middle of the host cities, for the globe
   map.on('movestart', e => { if (e.originalEvent) atHome = false; });
-  map.on('moveend', arrange);
+  map.on('moveend', () => { arrange(); letter(); });
   const move = (camera, animate) => animate && !still ? map.easeTo({...camera, duration: 900, easing: ease}) : map.jumpTo(camera);
   /* Flat: the world from edge to edge, with less of the Arctic and more of the southern sky. Globe: all of it, with room for its ring. */
   function home(animate = true, center){
@@ -404,7 +411,7 @@ async function open({onHover, onPick, tip: note, projection}){
     foot = getComputedStyle(desk).position === 'absolute' ? desk.offsetHeight - 40 : 0;
     canvas.width = Math.round(W * ratio); canvas.height = Math.round(H * ratio);
   }
-  map.on('resize', () => { measure(); if (atHome) home(false); arrange(); draw(); });
+  map.on('resize', () => { measure(); if (atHome) home(false); arrange(); letter(); draw(); });
   map.on('render', draw);
 
   /* ---------- what the page asks for ---------- */
@@ -415,6 +422,17 @@ async function open({onHover, onPick, tip: note, projection}){
     if (!fresh) return;
     known += fresh;
     await Promise.race([document.fonts.load(`500 48px "${FONT}"`, fresh), new Promise(r => setTimeout(r, 4000))]).catch(() => {});
+  }
+  /* The name of a city goes to the right of its star, or where there is room; to the left of it first
+     where the map ends before the name does. */
+  let shown = [], turned = '';
+  function letter(fresh = false){
+    const em = 15.5 + 3.5 * Math.max(0, Math.min(1, (map.getZoom() - 1) / 4)), gap = o => .5 + size(o) * 1.6 / 14;
+    g.font = `500 ${em}px "${FONT}"`;
+    const left = new Set(shown.filter(o => { const {x} = map.project([o.lon, o.lat]); return x < W && x + gap(o) * em + g.measureText(`${o.name} ${o.n}`).width + 8 > W; }).map(o => o.k));
+    if (!fresh && turned === [...left].join()) return;
+    turned = [...left].join();
+    map.getSource('cities').setData(fc(shown.map(o => point(o, {k: o.k, name: o.name, n: o.n, r: size(o) * 1.6, sort: o.lv * 3 - o.n, gap: gap(o), turned: +left.has(o.k)}))));
   }
   const sky = {
     async show(list){
@@ -438,7 +456,8 @@ async function open({onHover, onPick, tip: note, projection}){
       const mine = ++asked;
       await letters(list.map(o => o.name).join('') + '0123456789');
       if (mine !== asked) return;   // the filters have changed since
-      map.getSource('cities').setData(fc(list.map(o => point(o, {k: o.k, name: o.name, n: o.n, r: size(o) * 1.6, sort: o.lv * 3 - o.n}))));
+      shown = list;
+      letter(true);
     },
     /* `alone`: nothing else stays on the map, and the view is about to move (see around()). */
     async follow(stops, alone = false){
