@@ -33,7 +33,6 @@ from __future__ import annotations
 
 import argparse
 import datetime as dt
-import html
 import json
 import os
 import plistlib
@@ -50,6 +49,7 @@ ROOT = os.path.dirname(HERE)
 sys.path.insert(0, HERE)
 import check_stale  # noqa: E402
 import curated  # noqa: E402
+from check_sources import live_text, plain  # noqa: E402
 
 REPO_URL = "git@github.com:conference-map/conference-map.git"
 JOB = "io.github.xzx34.conference-map.maintain"
@@ -250,41 +250,6 @@ def verify(changes: list[dict], today: str, args) -> dict[str, dict]:
         return {r["id"]: r for r in json.loads(reply)["results"]}
     except (ValueError, KeyError, TypeError):
         drop("复核的回复不合格式，这一批的改动已撤销")
-
-
-def plain(text: str) -> str:
-    """Visible text of an HTML page (or of a quote), lower-cased, with quotes, dashes and spaces unified."""
-    text = re.sub(r"(?is)<(script|style|noscript)\b.*?</\1>", " ", text)
-    text = html.unescape(re.sub(r"<[^>]+>", " ", text))
-    text = text.translate(str.maketrans({"\u2018": "'", "\u2019": "'", "\u201c": '"', "\u201d": '"', "\u2013": "-",
-                                         "\u2014": "-", "\u2212": "-", "\u00a0": " ", "\u2009": " ", "\u202f": " "}))
-    return " ".join(text.split()).lower()
-
-
-def live_text(url: str) -> tuple[str | None, str]:
-    """(the page's text as it is now, "") or (None, why it cannot be read here: a PDF, an error, a site
-    that turns scripts away, a page drawn by scripts). Bot checks are never worked around.
-    Through curl, because it can also read sites that forget to send their intermediate certificate."""
-    if not url.startswith(("https://", "http://")):
-        return None, "not a web address"
-    p = subprocess.run(["curl", "-sSL", "--compressed", "--proto", "=http,https", "--proto-redir", "=http,https", "--max-time", "30",
-                        "--max-filesize", "8000000", "-A", "Mozilla/5.0 (Macintosh) conference-map-check",
-                        "-H", "Accept: text/html,text/plain;q=0.9", "-w", "\n%{http_code} %{content_type}", "--", url],
-                       capture_output=True)
-    body, _, tail = p.stdout.rpartition(b"\n")
-    code, _, kind = tail.decode("ascii", "replace").partition(" ")
-    if p.returncode:
-        return None, (p.stderr.decode("utf-8", "replace").strip().splitlines() or ["cannot be opened"])[0][:80]
-    if code != "200":
-        return None, f"HTTP {code}"
-    if "html" not in kind and "text/plain" not in kind:
-        return None, kind.split(";")[0] or "not a web page"
-    charset = re.search(r"charset=[\"']?([\w-]+)", kind)
-    try:
-        text = plain(body.decode(charset.group(1) if charset else "utf-8", "replace"))
-    except LookupError:
-        text = plain(body.decode("utf-8", "replace"))
-    return (text, "") if len(text) > 500 else (None, "page drawn by scripts")
 
 
 def on_live_pages(verdict: dict) -> tuple[bool, str]:

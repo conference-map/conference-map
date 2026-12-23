@@ -161,11 +161,12 @@ def describe(s: dict, coming: list[dict]) -> tuple[str, str, str]:
     """Title in both languages, and the description that search engines show."""
     e = coming[0] if coming else None
     name = f"{s['title']} {e['year']}" if e else s["title"]
-    zh = f"{name} · {s['title_zh']}" if s["title_zh"] else name
     where = f"，{e['date']}，{place_text(e)}" if e and e["start"] else ""
     raw = [f"{x['kind']}截稿 {x['raw'][:10]}" for x in e["deadlines"] if x["main"]][:3] if e else []
     desc = f"{name}（{s['full']}）{where}。" + (f"{'，'.join(raw)}。" if raw else "") + "会期、举办城市、投稿截止时间和往届信息。"
-    return f"{zh} · Conference Map", f"{name} · {s['full']} · Conference Map" if s["full"] != name else f"{name} · Conference Map", desc
+    zh = f"（{s['title_zh']}）" if s["title_zh"] else " "
+    en = f" ({s['full']})" if s["full"] and s["full"] != s["title"] else ""
+    return (f"{name}{zh}截稿时间、会期和地点 · Conference Map", f"{name}{en}: deadlines, dates and place · Conference Map", desc)
 
 
 # --------------------------------------------------------------------------
