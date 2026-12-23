@@ -2,15 +2,17 @@
 
 [![Sync data & deploy](https://github.com/conference-map/conference-map/actions/workflows/deploy.yml/badge.svg)](https://github.com/conference-map/conference-map/actions/workflows/deploy.yml)
 
-Website: <https://confmap.xiangzi34.com/> · [中文](README.md)
+Website: <https://confmap.xiangzi34.com/> · [Releases](https://github.com/conference-map/conference-map/releases) · [中文](README.md)
 
 Where and when academic conferences take place, with their submission deadlines, on a world map. The interface is available in English and Chinese. The map is drawn as a star chart: a host city is a star, and the sea shows the sky of this moment, with every star over the place where it is overhead.
+
+[![The computer science page of Conference Map](docs/map.en.jpg)](https://confmap.xiangzi34.com/?lang=en)
 
 - **A page for every conference**: dates, place and deadlines of the next edition, and where and when earlier ones took place and closed, with the official sources. See [ICRC](https://confmap.xiangzi34.com/physics/icrc/?lang=en), for example.
 - **Calendars to subscribe to**: for one conference, or for the conferences of a discipline by level and field. They update themselves when a date changes.
 - **Search**: finds conferences of every discipline from any page, by name, city, country or year.
 
-[![The computer science page of Conference Map](site/assets/og.jpg)](https://confmap.xiangzi34.com/?lang=en)
+[![The page of the Human Genome Meeting (HGM), with its past host cities joined by a line on the map](docs/conference.en.jpg)](https://confmap.xiangzi34.com/life/hgm/?lang=en)
 
 ## What is covered
 
@@ -40,10 +42,11 @@ https://confmap.xiangzi34.com/data/<discipline>.json
 | `id` | identifier, such as `icrc-2027` |
 | `series` | the conference series, also its address on the site: `/physics/icrc/` |
 | `title`, `full`, `title_zh` | short name, full name, Chinese name (not for computer science) |
+| `sub`, `rank` | code of the field, named in `subs` at the top of the file; the level: `tier` for the disciplines compiled here (`1` flagship, `2` major), `ccf`, `core` and `thcpl` for computer science |
 | `start`, `end` | dates as `YYYY-MM-DD`, or `null` when not announced |
 | `locs` | host cities: `city`, country code `cc`, coordinates `lat` and `lon` |
-| `dl` | deadlines: `k` is the kind (`abstract` or `paper`; computer science also has `rebuttal` and `decision`), `at` the time in UTC, `raw` the time as the organiser wrote it, `src` the page that states it (absent when it is the page with the dates) |
-| `tz` | time zone of `raw`, unless the entry in `dl` has a `tz` of its own. `unstated` means that the organiser gives none, and `at` is then counted in UTC+14; `submitter` means each submitter's local time |
+| `dl` | deadlines: `k` is the kind (`abstract` or `paper`; computer science also has `rebuttal` and `decision`), `note` what is submitted or another remark, `round` which batch it is, `at` the time in UTC, `raw` the time as the organiser wrote it, `src` the page that states it (absent when it is the page with the dates) |
+| `tz` | time zone of `raw`, unless the entry in `dl` has a `tz` of its own. `unstated` means that the organiser gives none; `at` is then counted in UTC+14, and `until` is the moment when that day is over everywhere on Earth. `submitter` means each submitter's local time |
 | `link`, `src` | official website; page where the date and place were confirmed (only for the disciplines compiled here) |
 
 The files hold this year's and later editions. Earlier ones are in [`disciplines/`](disciplines) and in ccf-deadlines. Please credit the source, see "License" below.

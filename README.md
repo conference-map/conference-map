@@ -2,15 +2,17 @@
 
 [![Sync data & deploy](https://github.com/conference-map/conference-map/actions/workflows/deploy.yml/badge.svg)](https://github.com/conference-map/conference-map/actions/workflows/deploy.yml)
 
-网站：<https://confmap.xiangzi34.com/> · [English](README.en.md)
+网站：<https://confmap.xiangzi34.com/> · [版本说明](https://github.com/conference-map/conference-map/releases) · [English](README.en.md)
 
 学术会议的举办城市、会期和投稿截止时间，标在一张世界地图上。界面有中文和英文两种。地图画成一张星图：会议城市是星，海面上是此刻的星空，每颗恒星都画在它正在天顶的那个地点。
+
+[![Conference Map 的计算机学科页面](site/assets/og.jpg)](https://confmap.xiangzi34.com/)
 
 - **每个会议一页**：下一届的会期、地点和截稿时间，往届在哪里举办、什么时候截稿，都附官方来源，例如 [ICRC](https://confmap.xiangzi34.com/physics/icrc/)。
 - **订阅日历**：可以订阅一个会议，也可以订阅一个学科里某个级别、某个领域的会议，日期有变动时日历会自动更新。
 - **搜索**：在任何一页都能搜到所有学科的会议，也可以搜城市、国家和年份。
 
-[![Conference Map 的计算机学科页面](site/assets/og.jpg)](https://confmap.xiangzi34.com/)
+[![人类基因组大会（HGM）的页面，历届的举办城市在地图上连成一条线](docs/conference.zh.jpg)](https://confmap.xiangzi34.com/life/hgm/)
 
 ## 收录范围
 
@@ -40,10 +42,11 @@ https://confmap.xiangzi34.com/data/<学科>.json
 | `id` | 编号，例如 `icrc-2027` |
 | `series` | 会议系列，也是它在网站上的地址：`/physics/icrc/` |
 | `title`、`full`、`title_zh` | 简称、全称、中文名（计算机会议没有中文名） |
+| `sub`、`rank` | 领域代码，名称在文件开头的 `subs` 里；级别，本项目整理的学科是 `tier`（`1` 旗舰，`2` 重要），计算机是 `ccf`、`core` 和 `thcpl` |
 | `start`、`end` | 会期，`YYYY-MM-DD`，没公布时为 `null` |
 | `locs` | 举办城市：城市名 `city`、国家代码 `cc`、坐标 `lat` 和 `lon` |
-| `dl` | 截止时间：`k` 是类型（`abstract` 摘要，`paper` 全文；计算机会议还有 `rebuttal` 和 `decision`），`at` 是 UTC 时间，`raw` 是官网写的时间，`src` 是写着这条截止时间的页面（和会期在同一页时没有） |
-| `tz` | `raw` 用的时区；`dl` 里某一条自己写了 `tz` 的，以它为准。`unstated` 表示官网没写，这时 `at` 按 UTC+14 计算；`submitter` 表示按投稿人当地时间 |
+| `dl` | 截止时间：`k` 是类型（`abstract` 摘要，`paper` 全文；计算机会议还有 `rebuttal` 和 `decision`），`note` 是哪一类投稿或其他说明，`round` 是第几批，`at` 是 UTC 时间，`raw` 是官网写的时间，`src` 是写着这条截止时间的页面（和会期在同一页时没有） |
+| `tz` | `raw` 用的时区；`dl` 里某一条自己写了 `tz` 的，以它为准。`unstated` 表示官网没写，这时 `at` 按 UTC+14 计算，`until` 是这一天在全球都过完的时间；`submitter` 表示按投稿人当地时间 |
 | `link`、`src` | 官网、核实日期和地点的页面（`src` 仅限本项目整理的学科） |
 
 文件里是今年和以后各届。往届的资料在 [`disciplines/`](disciplines) 和 ccf-deadlines 里。使用时请注明出处，见下面的“许可”。

@@ -1,21 +1,27 @@
 // Screenshot a page of the site once its map has loaded: the link preview (og:image) and the
-// picture in the README. Needs Node 22+ (built-in WebSocket) and Google Chrome; no npm packages.
+// pictures in the READMEs. Needs Node 22+ (built-in WebSocket) and Google Chrome; no npm packages.
 //
 //   python3 -m http.server -d site 8766 &
-//   node scripts/screenshot.mjs "http://localhost:8766/cs/?lang=zh" /tmp/shot.png 1520 798 2
+//   node scripts/screenshot.mjs "http://localhost:8766/cs/?lang=zh" /tmp/shot.png 1520 798
 //   sips -s format jpeg -s formatOptions 82 --resampleWidth 1200 /tmp/shot.png --out site/assets/og.jpg
 //
-// usage: node scripts/screenshot.mjs <url> <out.png> <width> <height> <device-pixel-ratio>
-// The star count is hidden: in a picture it would go out of date. Times are shown in Beijing time.
+// The others are made the same way, the English ones with America/New_York as the last argument:
+//   docs/map.en.jpg          /cs/?lang=en
+//   docs/conference.zh.jpg   /life/?at=hgm-2027&lang=zh      an open conference and its past cities
+//   docs/conference.en.jpg   /life/?at=hgm-2027&lang=en
+//
+// usage: node scripts/screenshot.mjs <url> <out.png> <width> <height> [device-pixel-ratio] [time zone]
+// The star count is hidden: in a picture it would go out of date. Times are in Beijing time unless
+// another zone is given.
 import {spawn} from 'node:child_process';
 import {mkdtempSync, rmSync, writeFileSync} from 'node:fs';
 import {tmpdir} from 'node:os';
 import {join} from 'node:path';
 
-const [url, out, w, h, dpr = '2'] = process.argv.slice(2);
-if (!out) { console.error('usage: node scripts/screenshot.mjs <url> <out.png> <width> <height> [dpr]'); process.exit(2); }
+const [url, out, w, h, dpr = '2', zone = 'Asia/Shanghai'] = process.argv.slice(2);
+if (!h) { console.error('usage: node scripts/screenshot.mjs <url> <out.png> <width> <height> [device-pixel-ratio] [time zone]'); process.exit(2); }
 const CHROME = process.env.CHROME || '/Applications/Google Chrome.app/Contents/MacOS/Google Chrome';
-const port = 9333, profile = mkdtempSync(join(tmpdir(), 'conf-map-shot-'));
+const port = 9300 + process.pid % 600, profile = mkdtempSync(join(tmpdir(), 'conf-map-shot-'));
 const chrome = spawn(CHROME, ['--headless=new', `--remote-debugging-port=${port}`, `--user-data-dir=${profile}`,
   '--hide-scrollbars', '--use-angle=swiftshader', '--enable-unsafe-swiftshader', '--no-first-run',
   `--window-size=${w},${h}`, 'about:blank'], {stdio: 'ignore'});
@@ -33,12 +39,13 @@ try {
   const send = (method, params = {}) => new Promise(res => { waiting.set(++id, res); ws.send(JSON.stringify({id, method, params})); });
   const evaluate = async expression => (await send('Runtime.evaluate', {expression, returnByValue: true})).result?.result?.value;
   await send('Emulation.setDeviceMetricsOverride', {width: +w, height: +h, deviceScaleFactor: +dpr, mobile: false});
-  await send('Emulation.setTimezoneOverride', {timezoneId: 'Asia/Shanghai'});
+  await send('Emulation.setTimezoneOverride', {timezoneId: zone});
+  await send('Emulation.setEmulatedMedia', {features: [{name: 'prefers-reduced-motion', value: 'reduce'}]});  // everything is drawn at once
   await send('Page.navigate', {url});
   let ready = false;
   for (let i = 0; i < 120 && !ready; i++) { await sleep(250); ready = await evaluate("document.readyState === 'complete' && !document.getElementById('loading')"); }
   if (!ready) throw new Error('the map did not load within 30 s');
-  await sleep(2500);  // labels and the first frames of the deadline pulse
+  await sleep(2500);  // fonts and labels
   await evaluate("document.getElementById('stars')?.setAttribute('hidden', '')");
   const shot = await send('Page.captureScreenshot', {format: 'png'});
   writeFileSync(out, Buffer.from(shot.result.data, 'base64'));

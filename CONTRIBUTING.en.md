@@ -68,6 +68,7 @@ They also run automatically on every pull request. The [README](README.en.md#run
 | `scripts/geo_overrides.yml` | coordinates of places that cannot be recognised automatically |
 | `site/` | the deployed site; `assets/` is written by hand, `data/` is generated; pages and calendars are only made for the deployment and are not in the repository |
 | `tests/` | tests |
+| `docs/` | pictures for these documents |
 | `.github/workflows/` | `check.yml` checks pull requests; `deploy.yml` syncs the data every day and deploys |
 
 Data you contribute is published under [CC BY 4.0](disciplines/LICENSE.md), code under the [MIT License](LICENSE).

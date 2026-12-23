@@ -5,8 +5,8 @@
    scales with tick marks, tables of figures.
 
    Colours: --night the ground and the land, --sky the sea, --ink warm white. --gold marks the highest
-   level and what is selected, --coral a deadline within a week, --ribbon the current discipline and the
-   keyboard focus. Nothing else is coloured.
+   level and what is selected, --coral a deadline that is close (within a week in the list, within
+   two on the map), --ribbon the current discipline and the keyboard focus. Nothing else is coloured.
    Type: --serif (EB Garamond, Noto Serif SC) for names, headings and figures, --sans for the rest.
    No rounded boxes, no shadows, no filled buttons but the Star link.
    Layout: from 1024px the map fills the window with a column of text on its right; below, everything is
