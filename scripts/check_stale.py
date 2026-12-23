@@ -2,19 +2,18 @@
 """Find curated meetings (disciplines/) whose information needs checking on official pages.
 
 Flags, most urgent first
-  * deadline near        - a listed deadline falls within a week either way: look for an extension.
-                           A week each side, because the GPT check (maintain.py) runs weekly: every
-                           deadline is looked at once in the week before it and once in the week after
+  * deadline near        - a deadline has passed since the edition was last looked at (was it
+                           extended?), or is at most BEFORE days ahead and nobody has looked for a month
   * still TBD            - an edition due within about a year whose date or place is still "TBD"
   * next edition missing - the latest listed edition has ended (or ends within --horizon days)
                            and no later edition is listed
-  * no deadline listed   - an edition starting in 1 to 12 months lists no deadline: look for its
-                           call for abstracts or papers
+  * no deadline listed   - an edition within a year lists no deadline although its call may be out by
+                           now: from EARLY days before submission closed for the edition before it (or,
+                           when that is not known, from CALL_TO days before the meeting)
   * thin discipline      - fewer than --min-series series (not published yet)
 
-An edition (or, for a missing next edition, a series) that was checked on its official pages
-carries `checked: YYYY-MM-DD`. It is flagged again after RECHECK_DAYS, or NEAR_RECHECK_DAYS when a
-deadline is near.
+An edition (or, for a missing next edition, a series) that was looked at on its official pages carries
+`checked: YYYY-MM-DD`. It is flagged again after RECHECK days, and once more after each deadline.
 
 Without options it prints a Markdown report. With --github-issue it keeps one open issue (label
 `data-update`) in sync through the `gh` CLI, and closes it when nothing is left. GitHub failures
@@ -35,10 +34,9 @@ from times import parse_event_dates  # noqa: E402
 
 LABEL = "data-update"
 TITLE = "需要更新的会议信息（自动生成）"
-RECHECK_DAYS = 30
-NEAR_RECHECK_DAYS = 2
-NEAR_BEFORE, NEAR_AFTER = 7, 7       # "deadline near": from 7 days ahead to 7 days past
-CALL_FROM, CALL_TO = 30, 365         # "no deadline listed": editions starting in this many days
+RECHECK = {"near": 30, "tbd": 45, "next": 45, "call": 30}   # days until the same thing is looked at again
+BEFORE, AFTER = 10, 21               # "deadline near": from this many days ahead to this many days past
+EARLY, CALL_FROM, CALL_TO = 75, 30, 300
 
 # kind -> heading in the issue; also the order in which maintain.py takes them
 KINDS = {
@@ -74,16 +72,34 @@ def deadlines(c) -> list[dt.date]:
     return out
 
 
-def checked_within(x: dict, today: dt.date, days: int) -> bool:
+def checked_on(x: dict) -> dt.date:
+    """The day an edition or a series was last looked at; long ago when it never was."""
     v = x.get("checked")
-    if isinstance(v, str):
-        try:
-            v = dt.date.fromisoformat(v)
-        except ValueError:
-            return False
-    if isinstance(v, dt.datetime):
-        v = v.date()
-    return isinstance(v, dt.date) and (today - v).days < days
+    try:
+        return v if isinstance(v, dt.date) else dt.date.fromisoformat(str(v))
+    except ValueError:
+        return dt.date.min
+
+
+def near_deadline(c: dict, today: dt.date) -> dt.date | None:
+    """The deadline that makes it worth looking at this edition now."""
+    seen = checked_on(c)
+    for x in sorted(deadlines(c)):
+        passed = today - dt.timedelta(days=AFTER) <= x < today and seen <= x
+        soon = today <= x <= today + dt.timedelta(days=BEFORE) and (today - seen).days >= RECHECK["near"]
+        if passed or soon:
+            return x
+    return None
+
+
+def call_may_be_out(confs: list, c: dict, today: dt.date) -> bool:
+    start = span(c)[0]
+    if not start or not today + dt.timedelta(days=CALL_FROM) < start <= today + dt.timedelta(days=365):
+        return False
+    for p in sorted((p for p in confs if int(p["year"]) < int(c["year"])), key=lambda p: -int(p["year"])):
+        if span(p)[0] and deadlines(p):    # submission will close about as long before the meeting as last time
+            return today >= min(deadlines(p)) + (start - span(p)[0]) - dt.timedelta(days=EARLY)
+    return start <= today + dt.timedelta(days=CALL_TO)
 
 
 def scan(root: str, today: dt.date, horizon: int = 45, min_series: int = 5):
@@ -104,7 +120,7 @@ def scan(root: str, today: dt.date, horizon: int = 45, min_series: int = 5):
                               "year": c["year"] if c else None, "sort": sort.isoformat(), "text": text})
 
             last = max(confs, key=lambda c: (int(c["year"]), end_of(c)))
-            if end_of(last) <= today + dt.timedelta(days=horizon) and not checked_within(s.data, today, RECHECK_DAYS):
+            if end_of(last) <= today + dt.timedelta(days=horizon) and (today - checked_on(s.data)).days >= RECHECK["next"]:
                 add("next", None, end_of(last),
                     f"**{title}**（{name}，`{s.file}`）：最新一届是 {last['year']} 年（{last.get('date')}），"
                     f"已结束或将在 {horizon} 天内结束，请补充下一届的日期和地点")
@@ -113,19 +129,17 @@ def scan(root: str, today: dt.date, horizon: int = 45, min_series: int = 5):
                     continue
                 start = span(c)[0]
                 label = f"**{title} {c['year']}**（{name}，`{s.file}`）"
-                near = [x for x in deadlines(c)
-                        if today - dt.timedelta(days=NEAR_AFTER) <= x <= today + dt.timedelta(days=NEAR_BEFORE)]
-                if near and not checked_within(c, today, NEAR_RECHECK_DAYS):
-                    add("near", c, min(near), f"{label}：截止时间 {min(near).isoformat()}，请看官方有没有延期")
-                    continue
-                if checked_within(c, today, RECHECK_DAYS):
+                age = (today - checked_on(c)).days
+                if x := near_deadline(c, today):
+                    add("near", c, x, f"{label}：截止时间 {x.isoformat()}，请看官方有没有延期")
                     continue
                 # only editions due within about a year: an announced ICM 2030 has no date yet, and that is fine
                 if int(c["year"]) <= today.year + 1 and (is_tbd(c.get("date")) or is_tbd(c.get("place"))):
+                    if age < RECHECK["tbd"]:
+                        continue
                     what = "、".join(x for x, v in (("日期", c.get("date")), ("地点", c.get("place"))) if is_tbd(v))
                     add("tbd", c, start or end_of(c), f"{label}：{what}待定，请确认官方是否已公布")
-                elif (start and today + dt.timedelta(days=CALL_FROM) < start <= today + dt.timedelta(days=CALL_TO)
-                      and not deadlines(c)):
+                elif not deadlines(c) and age >= RECHECK["call"] and call_may_be_out(confs, c, today):
                     add("call", c, start, f"{label}：{start.isoformat()} 开幕，还没列截稿时间，请看官方是否已公布征稿")
     items.sort(key=lambda x: (list(KINDS).index(x["kind"]), x["sort"]))
     return items, thin
@@ -136,7 +150,7 @@ def report(items, thin, today) -> str:
              "这里会在下一次构建时自动更新；全部处理完后 issue 会自动关闭。\n"
              "格式说明见 `disciplines/README.md`。每一届都请附上官方来源（`source`）。"
              f"核对过、官方还没公布的，在那一届（缺下一届的写在系列上）加 `checked: {today.isoformat()}`，"
-             f"{RECHECK_DAYS} 天内不再列出；截稿前后的条目 {NEAR_RECHECK_DAYS} 天后再列出。"]
+             f"{min(RECHECK.values())} 天内不再列出；截稿以后会再列一次，看有没有延期。"]
     for kind, heading in KINDS.items():
         lines = [f"- {x['text']}" for x in items if x["kind"] == kind]
         if lines:

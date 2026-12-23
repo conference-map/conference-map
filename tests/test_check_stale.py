@@ -19,14 +19,24 @@ def edition(year: int, date: str, place: str = "Paris, France", more: str = "") 
 
 
 DEADLINE = "    timezone: UTC\n    timeline:\n      - deadline: '{}'\n"
-CASES = {  # name -> (file, kinds expected)
-    "deadline-next-week": (series(edition(2027, "June 1-4, 2027", more=DEADLINE.format("2026-12-28"))), ["near"]),
-    "deadline-last-week": (series(edition(2027, "June 1-4, 2027", more=DEADLINE.format("2026-12-16"))), ["near"]),
-    "deadline-far-off": (series(edition(2027, "June 1-4, 2027", more=DEADLINE.format("2027-02-01"))), []),
-    "no-deadline": (series(edition(2027, "June 1-4, 2027")), ["call"]),
-    "no-deadline-checked": (series(edition(2027, "June 1-4, 2027", more="    checked: 2026-12-10\n")), []),
-    "no-deadline-checked-long-ago": (series(edition(2027, "June 1-4, 2027", more="    checked: 2026-11-01\n")), ["call"]),
-    "place-unknown": (series(edition(2027, "June 1-4, 2027", "TBD")), ["tbd"]),
+SEEN = "    checked: {}\n"
+JUNE, DUE = "June 1-4, 2027", lambda day: DEADLINE.format(day)
+CASES = {  # name -> (file, kinds expected on 2026-12-22)
+    "deadline-next-week": (series(edition(2027, JUNE, more=DUE("2026-12-28"))), ["near"]),
+    "deadline-next-week-checked": (series(edition(2027, JUNE, more=SEEN.format("2026-12-10") + DUE("2026-12-28"))), []),
+    "deadline-next-week-checked-long-ago": (series(edition(2027, JUNE, more=SEEN.format("2026-11-10") + DUE("2026-12-28"))), ["near"]),
+    "deadline-passed": (series(edition(2027, JUNE, more=SEEN.format("2026-12-10") + DUE("2026-12-16"))), ["near"]),
+    "deadline-passed-checked-since": (series(edition(2027, JUNE, more=SEEN.format("2026-12-17") + DUE("2026-12-16"))), []),
+    "deadline-long-past": (series(edition(2027, JUNE, more=DUE("2026-10-16"))), []),
+    "deadline-far-off": (series(edition(2027, JUNE, more=DUE("2027-02-01"))), []),
+    "no-deadline": (series(edition(2027, JUNE)), ["call"]),
+    "no-deadline-checked": (series(edition(2027, JUNE, more=SEEN.format("2026-12-10"))), []),
+    "no-deadline-checked-long-ago": (series(edition(2027, JUNE, more=SEEN.format("2026-11-01"))), ["call"]),
+    "no-deadline-a-year-ahead": (series(edition(2027, "December 1-4, 2027")), []),
+    # submission closed on 1 March last time: the call for 2027 is not worth looking for before the middle of December
+    "no-deadline-but-early": (series(edition(2026, "June 2-5, 2026", more=DUE("2026-04-01")), edition(2027, JUNE)), []),
+    "no-deadline-and-time": (series(edition(2026, "June 2-5, 2026", more=DUE("2026-03-01")), edition(2027, JUNE)), ["call"]),
+    "place-unknown": (series(edition(2027, JUNE, "TBD")), ["tbd"]),
     "over": (series(edition(2026, "June 1-4, 2026")), ["next"]),
     "over-checked": (series(edition(2026, "June 1-4, 2026"), checked="checked: 2026-12-10\n"), []),
     "far-ahead": (series(edition(2030, "TBD", "Glasgow, UK")), []),
