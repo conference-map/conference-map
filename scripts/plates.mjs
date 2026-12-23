@@ -22,7 +22,7 @@ const BASE = rest.at(-1)?.startsWith('http') ? rest.pop().replace(/\/$/, '') : '
 const ROOT = dirname(dirname(fileURLToPath(import.meta.url))), t = (zh, en) => lang === 'zh' ? zh : en;
 const click = text => `[...document.querySelectorAll('button')].find(b => b.textContent.trim() === ${JSON.stringify(text)}).click()`;
 
-const DESK = {w: 1024, h: t(640, 668), scale: 1.65}, PHONE = {w: 390, h: t(672, 652), scale: 2, phone: true};
+const DESK = {w: 1024, h: t(640, 668), scale: 1.65}, PHONE = {w: 390, h: t(672, 634), scale: 2, phone: true};
 const PLATES = {
   map: {...DESK, page: 'cs/', caption: t('计算机学科，未来 12 个月的 CCF-A 会议', 'Computer science: the CCF-A conferences of the next 12 months')},
   conference: {...DESK, page: 'life/?at=hgm-2027', caption: t('人类基因组大会，2014 年到 2027 年', 'The Human Genome Meeting, 2014 to 2027')},
