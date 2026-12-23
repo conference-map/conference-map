@@ -75,7 +75,7 @@ To deploy a copy of your own, fork this repository, set Source to GitHub Actions
 
 ## License
 
-The code is under the [MIT License](LICENSE). The conference data compiled in `disciplines/` is under [CC BY 4.0](disciplines/LICENSE.md).
+The code is under the [MIT License](LICENSE). The conference data compiled in `disciplines/` is under [CC BY 4.0](disciplines/LICENSE.md). [`NOTICE`](NOTICE) says what each of them covers.
 
 Third-party content:
 

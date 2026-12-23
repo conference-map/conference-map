@@ -1,0 +1,20 @@
+Conference Map: what each license covers
+
+The MIT License in LICENSE covers the code (scripts/, templates/, site/assets/*.js,
+site/assets/style.css and the build configuration).
+
+The curated conference data in disciplines/, and the parts of
+site/data/*.json generated from it, are licensed separately under
+CC BY 4.0: see disciplines/LICENSE.md.
+
+Third-party material keeps its own license: see the "许可" (license) section of
+README.md. Their texts are in this repository:
+
+  site/data/cs.json      converted from ccfddl/ccf-deadlines (MIT):
+                         site/data/ccf-deadlines-LICENSE.txt
+  site/assets/lib/       MapLibre GL JS (BSD-3-Clause):
+                         site/assets/lib/maplibre-LICENSE.txt
+  site/assets/geo/       the night sky, from d3-celestial (BSD-3-Clause):
+                         site/assets/geo/sky-LICENSE.txt
+  site/assets/fonts/     the fonts (SIL Open Font License 1.1):
+                         site/assets/fonts/OFL.txt

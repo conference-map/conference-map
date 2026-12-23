@@ -12,7 +12,7 @@
 
 2026-12-01，仓库所有者（GitHub `xzx34`）把本项目交给 Claude 作为**总负责人**，负责维护、调整和更新。所有者定下：
 
-- 许可：代码 MIT（`LICENSE`），整理的数据 CC BY 4.0（`disciplines/LICENSE.md`）。
+- 许可：代码 MIT（`LICENSE`），整理的数据 CC BY 4.0（`disciplines/LICENSE.md`），各自的范围写在 `NOTICE`。`LICENSE` 里只放 MIT 原文，加上别的话 GitHub 就认不出是 MIT（2026-12-22 按所有者的同意挪出来的）。
 - **改动直接提交并推送到 `main`**，不需要走 PR。推送后 Actions 会自动重建并部署。
 
 下面这些仍需先问所有者：改仓库可见性、删除仓库或分支历史、加协作者、改许可、绑自定义域名、任何花钱的事。还有一件：用所有者的账号在 issue 或 PR 下公开发言。所有者没有另行授权之前，先把草稿给所有者看。
@@ -119,7 +119,6 @@ python3 -m http.server -d site 8766
 
 ## 当前待办（2026-12-22）
 
-- 等所有者决定：`LICENSE` 末尾附了一段说明，GitHub 因此认不出是 MIT，仓库页面上显示 “Other”。只要把这段说明挪到单独的文件里就能认出来，许可本身不变。
 - 等所有者在网页上传（没有 API）：组织头像 `docs/avatar.png`，仓库设置里的 Social preview 用 `site/assets/og.jpg`。
 - 还没定：打开根目录是继续跳到 `/cs/`，还是改成全部学科的地图。
 - 官方还没公布下一届的：SIAM OP、FoCM、ICBS 2027、CMD、ICAP、Neutrino、ICOMC、欧洲社会学协会（ESA）大会。

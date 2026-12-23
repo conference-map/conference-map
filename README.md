@@ -75,7 +75,7 @@ python3 -m http.server -d site 8000              # 打开 http://localhost:8000
 
 ## 许可
 
-代码采用 [MIT](LICENSE) 许可，`disciplines/` 里整理的会议数据采用 [CC BY 4.0](disciplines/LICENSE.md) 许可。
+代码采用 [MIT](LICENSE) 许可，`disciplines/` 里整理的会议数据采用 [CC BY 4.0](disciplines/LICENSE.md) 许可，各自的范围见 [`NOTICE`](NOTICE)。
 
 用到的第三方内容：
 
