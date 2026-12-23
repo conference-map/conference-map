@@ -231,8 +231,10 @@ class Site:
 
     def search_index(self):
         year = self.today[:4]
+        other = lambda s: os.path.basename(s["file"])[:-len(".yml")]     # "nips" for NeurIPS, "uss" for USENIX Security
         rows = [[d.slug, s["key"], s["title"], s["full"], s["title_zh"],
-                 [[e["year"], e["start"], places(e)] for e in s["editions"] if str(e["year"]) >= year]]
+                 [[e["year"], e["start"], places(e)] for e in s["editions"] if str(e["year"]) >= year],
+                 *([other(s)] if other(s) != s["key"] else [])]
                 for d in self.all for s in d.series]
         write(os.path.join(self.out, "data", "search.json"), json.dumps(
             {"disciplines": [{"slug": d.slug, "short": d.short} for d in self.all], "series": rows}, ensure_ascii=False, separators=(",", ":")))

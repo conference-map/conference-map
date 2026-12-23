@@ -66,8 +66,8 @@ function countdown(ms){
 const page = (slug, key) => I18N.link(`${BASE}${slug}/${key}/`);
 
 /* ---------- search across all disciplines ----------
-   data/search.json: one row per series, [discipline, key, title, full name, Chinese name, editions], where
-   editions are [year, start, [[city, country code, country], ...]] from this year on. Fetched on first use. */
+   data/search.json: one row per series, [discipline, key, title, full name, Chinese name, editions, other name],
+   where editions are [year, start, [[city, country code, country], ...]] from this year on. Fetched on first use. */
 function search(){
   const box = $('#search'), q = $('#q'), hits = $('#hits');
   if (!box || !hits) return;
@@ -76,8 +76,8 @@ function search(){
   const load = () => loading ||= fetch(`${BASE}data/search.json`)
     .then(r => r.ok ? r.json() : Promise.reject(new Error(`HTTP ${r.status}`)))
     .then(j => {
-      index = j.series.map(([slug, key, title, full, cn, editions]) => ({slug, key, title, full, cn, editions,
-        name: title.toLowerCase(), hay: `${title} ${full} ${cn}`.toLowerCase(),
+      index = j.series.map(([slug, key, title, full, cn, editions, other = '']) => ({slug, key, title, full, cn,
+        name: title.toLowerCase(), other, hay: `${title} ${other} ${full} ${cn}`.toLowerCase(),
         eds: editions.map(([y, start, locs]) => ({y, start, locs, hay: `${y} ${locs.map(([c, cc, en]) => `${c} ${en} ${CN[cc] || ''}`).join(' ')}`.toLowerCase()}))}));
       index.names = Object.fromEntries(j.disciplines.map(d => [d.slug, d.short]));
     })
@@ -92,7 +92,7 @@ function search(){
       const eds = s.eds.filter(e => rest.every(w => e.hay.includes(w)));
       if (rest.length && !eds.length) continue;
       const ed = eds.find(ahead) || eds.at(-1), inTitle = words.filter(w => s.name.includes(w)).length;
-      const score = (s.name === whole ? 100 : s.name.startsWith(whole) ? 60 : 0) + inTitle * 10 + (rest.length ? 0 : 5)
+      const score = (s.name === whole || s.other === whole ? 100 : s.name.startsWith(whole) ? 60 : 0) + inTitle * 10 + (rest.length ? 0 : 5)
         + (ed && ahead(ed) ? 2 : 0) + (s.slug === SLUG ? 1 : 0);
       out.push({s, ed, score});
     }
