@@ -119,7 +119,6 @@ python3 -m http.server -d site 8766
 
 ## 当前待办（2026-12-22）
 
-- 等所有者在网页上传（没有 API）：组织头像 `docs/avatar.png`，仓库设置里的 Social preview 用 `site/assets/og.jpg`。
 - 还没定：打开根目录是继续跳到 `/cs/`，还是改成全部学科的地图。
 - 官方还没公布下一届的：SIAM OP、FoCM、ICBS 2027、CMD、ICAP、Neutrino、ICOMC、欧洲社会学协会（ESA）大会。
 - 未来 12 个月的 297 场会议（计算机除外）里，49 场还没有截稿信息，大多在下半年，官方还没公布，`check_stale.py` 会在该公布的时候列出来。MLA 没有全会统一的截稿日。
@@ -130,3 +129,5 @@ python3 -m http.server -d site 8766
 ## 约定
 
 提交信息用英文前缀：`data:`（会议数据）、`fix:`、`feat:`、`docs:`、`ci:`。
+
+提交说明和 PR 说明里都不写 AI 的署名（`Co-Authored-By: Claude …`、`Generated with …`）：GitHub 会按它把 Claude 列进贡献者，所有者不要（2026-12-22）。那天为此改写过一次 `main` 的历史，只去掉了署名行，内容没有变。
