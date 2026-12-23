@@ -70,6 +70,8 @@ MISTAKES = [
     ("comment: Conference abstracts", "comment: 会议摘要", 29, "in English"),
     ("        comment: Conference abstracts\n", "", 28, 'no "comment"'),
     ("abstract_deadline: ", "submission_deadline: ", 28, "unknown field"),
+    ("        comment: Conference abstracts\n", "        comment: Talks\n      - abstract_deadline: '2027-04-29'\n        comment: Posters\n",
+     30, "closes at the same moment"),
     ("  source: https://eps-hepp.web.cern.ch/conferences\n", "", 10, "which page lists this place"),
     ("    2021: Online", "    2024: Online", 12, "from the newest to the oldest"),
     ("    2023: Hamburg, Germany", "    2025: Hamburg, Germany", 11, "end before the first one"),

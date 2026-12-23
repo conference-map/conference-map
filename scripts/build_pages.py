@@ -197,6 +197,8 @@ class Site:
 
     def clean(self):
         """Take away what an earlier build wrote for conferences and disciplines that are gone."""
+        if not os.path.exists(os.path.join(self.out, "assets", "i18n.js")):
+            sys.exit(f"error: {self.out} is not the directory of this site")   # nothing else may be deleted
         for name in os.listdir(self.out):
             if name not in ("assets", "data") and os.path.isdir(os.path.join(self.out, name)):
                 shutil.rmtree(os.path.join(self.out, name))

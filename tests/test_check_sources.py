@@ -5,12 +5,14 @@ from unittest import mock
 
 import _path  # noqa: F401
 import check_sources
-from check_sources import flat, has_day, plain
+from check_sources import day_on, plain, searchable
 
 JULY = dt.date(2027, 7, 20)
 YES = ["July 20-29, 2027", "20–29 July 2027", "Jul. 20, 2027", "20th July 2027", "2027-07-20", "20.07.2027", "20/7/2027", "7/20/2027",
-       "20. - 29. July 2027", "Tuesday, July 20th &ndash; Thursday, July 29th, 2027", "The 40th edition (2027) opens on 20 July"]
-NO = ["July 20-29, 2025", "July 21-29, 2027", "June 20, 2027", "20 people, July 2027", "120 July 2027"]
+       "20. - 29. July 2027", "Tuesday, July 20th &ndash; Thursday, July 29th, 2027", "The 40th edition (2027) opens on 20 July",
+       "20<sup>th</sup> July 2027", "Tuesday 20 - Thursday 29 July 2027"]
+NO_YEAR = ["July 20-29, 2025", "Opening: 20 July"]
+NO = ["July 21-29, 2027", "June 20, 2027", "20 people, July 2027", "120 July 2027"]
 PAGE = """<title>ICRC</title><p>40th ICRC, July 20 to 29, 2027, S&atilde;o Paulo, Brazil</p>
 <p>Abstract submission closes on February 8, 2027.</p>"""
 ICRC = {"year": 2027, "date": "July 20-29, 2027", "place": "Convention Center, São Paulo, Brazil", "source": "https://example.org/",
@@ -19,12 +21,10 @@ ICRC = {"year": 2027, "date": "July 20-29, 2027", "place": "Convention Center, S
 
 class Sources(unittest.TestCase):
     def test_days(self):
-        for text in YES:
-            with self.subTest(text):
-                self.assertTrue(has_day(flat(plain(text)), JULY))
-        for text in NO:
-            with self.subTest(text):
-                self.assertFalse(has_day(flat(plain(text)), JULY))
+        for want, texts in (("yes", YES), ("no year", NO_YEAR), ("no", NO)):
+            for text in texts:
+                with self.subTest(text):
+                    self.assertEqual(day_on(searchable(plain(text)), JULY), want)
 
     def look(self, page, **kw):
         check_sources.page.cache_clear()

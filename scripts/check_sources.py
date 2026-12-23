@@ -7,7 +7,7 @@
 For each edition it says whether the source pages carry its first and last day, its city and the day
 of every deadline, and which of them it cannot find. That does not prove an entry right (the hour,
 the time zone and what a deadline is for are not looked at), but it finds slips and pages that have
-moved on to another year. Pages that a script cannot read (PDFs, pages drawn by scripts, sites that
+moved on to another year. Many pages write "10 November" and leave the year out; that is noted. Pages that a script cannot read (PDFs, pages drawn by scripts, sites that
 turn scripts away) are listed for a look by hand. Bot checks are never worked around.
 """
 from __future__ import annotations
@@ -31,7 +31,8 @@ from geocode import split_place  # noqa: E402
 from times import parse_event_dates  # noqa: E402
 
 MONTHS = "january february march april may june july august september october november december".split()
-AROUND = 400      # characters around a date in which its year must be written
+AROUND = 400      # characters around a date in which its year is looked for
+WEEKDAY = re.compile(r"\b(?:mon|tues|wednes|thurs|fri|satur|sun)day\b,? ?")
 
 
 def plain(text: str) -> str:
@@ -74,23 +75,33 @@ def flat(text: str) -> str:
     return "".join(c for c in unicodedata.normalize("NFKD", text) if not unicodedata.combining(c))
 
 
+def searchable(text: str) -> str:
+    """plain() text without accents and weekdays: "monday 28 - wednesday 30 june" -> "28 - 30 june\""""
+    return WEEKDAY.sub("", flat(text))
+
+
 @functools.lru_cache(maxsize=None)
 def page(url: str) -> tuple[str | None, str]:
     text, why = live_text(url)
-    return text and flat(text), why
+    return text and searchable(text), why
 
 
-def has_day(text: str, d: dt.date) -> bool:
-    """Is this day written in the text (plain() and flat()), with its year not far away?"""
-    m, n, th = MONTHS[d.month - 1], d.day, "(?:st|nd|rd|th)?"
+def day_on(text: str, d: dt.date) -> str:
+    """Is this day written in the text? "yes", "no year" (written, but its year is not near it) or "no"."""
+    m, n, th, found = MONTHS[d.month - 1], d.day, "(?: ?(?:st|nd|rd|th)\\b)?", False
     mon = rf"(?:{m}|{m[:4]}\.?|{m[:3]}\.?)"
     for pattern in (rf"\b{mon} ?0?{n}{th}\b", rf"\b0?{n}\.?{th}(?: ?(?:-|to|and|&) ?\d\d?\.?{th})?(?: of)? {mon}\b",   # "july 20", "20-29 july"
                     rf"\b{mon} ?\d\d?{th},? ?(?:-|to|through|until) ?0?{n}{th}\b", rf"\b\d\d?\.?{th} ?(?:-|to) ?0?{n}\.?{th} {mon}\b",
                     rf"\b{d.year}-{d.month:02d}-{n:02d}\b", rf"\b0?{n}[./]0?{d.month}[./]{d.year}\b", rf"\b0?{d.month}/0?{n}/{d.year}\b"):
         for hit in re.finditer(pattern, text):
+            found = True
             if str(d.year) in text[max(0, hit.start() - AROUND):hit.end() + AROUND]:
-                return True
-    return False
+                return "yes"
+    return "no year" if found else "no"
+
+
+def missing(text: str, day: dt.date, what: str, url: str) -> list[str]:
+    return {"yes": [], "no year": [f"{what} is on {url}, but without its year"], "no": [f"{what} is not on {url}"]}[day_on(text, day)]
 
 
 def look(c: dict) -> list[str]:
@@ -99,10 +110,10 @@ def look(c: dict) -> list[str]:
     out = [f"cannot read {c['source']} ({why})"] if text is None else []
     if text is not None:
         for day in dict.fromkeys(parse_event_dates(str(c.get("date") or ""), c["year"])):
-            if day and not has_day(text, dt.date.fromisoformat(day)):
-                out.append(f"{day} is not on {c['source']}")
+            if day:
+                out += missing(text, dt.date.fromisoformat(day), day, c["source"])
         for p in split_place(c.get("place"), lambda t: True)[0]:
-            parts = [flat(plain(x)) for x in p.split(",")]
+            parts = [searchable(plain(x)) for x in p.split(",")]
             if not any(x in text for x in parts[:-1] or parts):
                 out.append(f'"{p}" is not on {c["source"]}')
     for t in c.get("timeline") or []:
@@ -110,8 +121,8 @@ def look(c: dict) -> list[str]:
         text, why = page(url)
         if text is None:
             out.append(f"cannot read {url} ({why})")
-        elif not has_day(text, dt.date.fromisoformat(raw)):
-            out.append(f"the deadline {raw} is not on {url}")
+        else:
+            out += missing(text, dt.date.fromisoformat(raw), f"the deadline {raw}", url)
     return list(dict.fromkeys(out))
 
 

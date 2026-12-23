@@ -164,8 +164,14 @@ class Checker:
         start, end = self.date(c, year)
         if isinstance(c.get("place"), str):
             self.locate(c["place"], c.at["place"])
+        moments = set()
         for t in c.get("timeline") or []:
             self.deadline(t, c, start, end)
+            if isinstance(t, Map):
+                moment = tuple(str(t.get(k)) for k in (*KINDS, "timezone"))
+                if moment in moments:
+                    self.say(t.line, "another entry closes at the same moment; write them as one and name both in \"comment\"")
+                moments.add(moment)
         if c.get("timezone") and not c.get("timeline"):
             self.say(c.at["timezone"], '"timezone" without a "timeline"; it is only needed with deadlines')
         return year
