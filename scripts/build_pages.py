@@ -7,6 +7,7 @@
     site/calendar/<slug>/<level>[.<field>].<lang>.ics   calendars of a discipline, by level and field
     site/conferences/index.html               all conferences on one page
     site/data/search.json                     what the search box looks through
+    site/data/trails.json                     the cities of every conference, year by year, for the map
     site/index.html, 404.html, sitemap.xml, robots.txt
 
 Run build_data.py first: the maps read its site/data/<slug>.json. Everything written here is left out
@@ -204,6 +205,10 @@ class Site:
                 shutil.rmtree(os.path.join(self.out, name))
 
     def maps(self):
+        # what the map page needs to know to go from one discipline to another
+        site = {"trails": self.version("data/trails.json"), "disciplines": {d.slug: {
+            "name": {"zh": d.meta["name"], "en": d.meta["name_en"]}, "rank": "f.rank" if d.slug == "cs" else "f.tier",
+            "src": self.version(f"data/{d.slug}.json"), "levels": calendars.level_sets(d.meta["ranks"])} for d in self.all}}
         for d in self.all:
             name, name_en = d.meta["name"], d.meta["name_en"]
             if d.slug == "cs":
@@ -213,8 +218,7 @@ class Site:
                 desc = f"{name}领域主要学术会议的举办城市、会期与投稿截止时间。"
                 rank = ("f.tier", "级别")
             self.page("discipline.html", f"{d.slug}/", kind="app", slug=d.slug, name=name, name_en=name_en, desc=desc,
-                      title=f"{name} · Conference Map", title_en=f"{name_en} · Conference Map", rank_key=rank[0], rank_label=rank[1],
-                      levels=calendars.level_sets(d.meta["ranks"]))
+                      title=f"{name} · Conference Map", title_en=f"{name_en} · Conference Map", rank_key=rank[0], rank_label=rank[1], site=site)
 
     def conferences(self):
         for d in self.all:
@@ -240,6 +244,14 @@ class Site:
                 for d in self.all for s in d.series]
         write(os.path.join(self.out, "data", "search.json"), json.dumps(
             {"disciplines": [{"slug": d.slug, "short": d.short} for d in self.all], "series": rows}, ensure_ascii=False, separators=(",", ":")))
+
+    def trails(self):
+        """{discipline: {series: [[year, latitude, longitude, city], ...]}}, oldest first. A conference in
+        two cities has two entries for that year."""
+        rows = {d.slug: {s["key"]: stops for s in d.series if (stops := [
+                    [e["year"], round(x["lat"], 2), round(x["lon"], 2), x["city"]]
+                    for e in s["past"][::-1] + s["editions"] for x in e["locs"]])} for d in self.all}
+        write(os.path.join(self.out, "data", "trails.json"), json.dumps(rows, ensure_ascii=False, separators=(",", ":")))
 
     def calendars(self):
         base = self.url or "http://localhost/"
@@ -308,6 +320,7 @@ def main():
     live = lambda d: d.slug == DEFAULT or sum(any(e["year"] >= int(today[:4]) for e in s["editions"]) for s in d.series) >= MIN_SERIES
     site = Site(args.site, os.path.join(curated.ROOT, "templates"), args.site_url, [d for d in found if live(d)], today)
     site.clean()
+    site.trails()
     site.maps()
     site.conferences()
     site.directory()

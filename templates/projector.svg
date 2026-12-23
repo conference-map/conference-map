@@ -1,0 +1,13 @@
+<svg class="projector" viewBox="0 0 200 168" aria-hidden="true">
+  <path class="stand" d="M100 74 58 162M100 74l42 88M88 99h24M78 120h44M67 143h66M88 99l34 21M112 99l-34 21M78 120l55 23M122 120l-55 23"/>
+  <path class="foot" d="M40 162h120v4H40z"/>
+  <g class="head">
+    <path class="body" d="M58 58h84v32H58z"/>
+    <path class="cage" d="M58 66h84M58 74h84M58 82h84M72 58v32M86 58v32M114 58v32M128 58v32M58 58l14 32M72 58 58 90M128 58l14 32M142 58l-14 32M72 58l14 32M86 58 72 90M114 58l14 32M128 58l-14 32"/>
+    <path class="body" d="M92 52h16v44H92zM50 57l9-4v42l-9-4zM150 57l-9-4v42l9-4z"/>
+    <circle class="body" cx="27" cy="74" r="25"/><circle class="body" cx="173" cy="74" r="25"/>
+    <path class="cage" d="M66 58v-8M134 90v8"/>
+    <circle class="body" cx="66" cy="45" r="6"/><circle class="body" cx="134" cy="103" r="6"/>
+    <g class="lens"><circle cx="27" cy="74" r="4.6"/><circle cx="13.5" cy="66" r="3.4"/><circle cx="13.5" cy="82" r="3.4"/><circle cx="27" cy="58.5" r="3.4"/><circle cx="27" cy="89.5" r="3.4"/><circle cx="40.5" cy="66" r="3.4"/><circle cx="40.5" cy="82" r="3.4"/><circle cx="173" cy="74" r="4.6"/><circle cx="186.5" cy="66" r="3.4"/><circle cx="186.5" cy="82" r="3.4"/><circle cx="173" cy="58.5" r="3.4"/><circle cx="173" cy="89.5" r="3.4"/><circle cx="159.5" cy="66" r="3.4"/><circle cx="159.5" cy="82" r="3.4"/><circle cx="66" cy="45" r="1.8"/><circle cx="134" cy="103" r="1.8"/></g>
+  </g>
+</svg>

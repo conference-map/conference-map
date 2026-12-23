@@ -7,12 +7,14 @@
   <section>
     <h2><a href="../{{ x.d.slug }}/" data-in data-zh="{{ x.d.name }}" data-en="{{ x.d.name_en }}">{{ x.d.name }}</a></h2>
     {% for f in x.fields %}
-    <h3 data-zh="{{ f.name.zh }}" data-en="{{ f.name.en }}">{{ f.name.zh }}</h3>
-    <ul>
-      {% for s in f.series %}
-      <li><a href="../{{ x.d.slug }}/{{ s.key }}/" data-in>{{ s.title }}</a> <span{% if s.title_zh %} data-zh="{{ s.title_zh }}" data-en="{{ s.full }}"{% endif %}>{{ s.title_zh or s.full }}</span></li>
-      {% endfor %}
-    </ul>
+    <div class="field">
+      <h3 data-zh="{{ f.name.zh }}" data-en="{{ f.name.en }}">{{ f.name.zh }}</h3>
+      <ul>
+        {% for s in f.series %}
+        <li><a href="../{{ x.d.slug }}/{{ s.key }}/" data-in>{{ s.title }}</a> <span{% if s.title_zh %} data-zh="{{ s.title_zh }}" data-en="{{ s.full }}"{% endif %}>{{ s.title_zh or s.full }}</span></li>
+        {% endfor %}
+      </ul>
+    </div>
     {% endfor %}
   </section>
   {% endfor %}

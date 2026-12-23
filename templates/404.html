@@ -1,6 +1,7 @@
 {% extends "base.html" %}
 {% block main %}
-<main class="doc">
+<main class="doc gone">
+  {% include "projector.svg" %}
   <h1 data-t="gone.title">没有这个页面</h1>
   <p class="intro" data-t="gone.text">网址可能写错了，或者会议改了名。可以在上面搜索，或者看全部会议。</p>
   <p class="acts"><a class="btn" href="{{ base }}conferences/" data-in data-t="list.title">全部会议</a></p>

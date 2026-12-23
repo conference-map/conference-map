@@ -1,25 +1,30 @@
 #!/usr/bin/env python3
-"""The small map on the conference pages.
+"""The outlines of the big map, and the small map on the conference pages.
 
-    python scripts/worldmap.py    draws site/assets/geo/world.svg from the country outlines of the big
-                                  map (Natural Earth, public domain). Only needed again when the
-                                  outlines or the colours change.
+    python scripts/worldmap.py    writes site/assets/geo/world.json, the outlines for sky.js, and draws
+                                  site/assets/geo/world.svg, both from scripts/countries-50m.json
+                                  (Natural Earth, public domain) and the stars in sky.json. Only
+                                  needed again when the outlines, the stars or the colours change.
 
-host_cities() places the cities of one conference on it, for build_pages.py. One unit is one degree
-of latitude; longitudes are squeezed by SQUEEZE, which keeps the shapes right at about 32 degrees
-north and south.
+host_cities() places the cities of one conference on the small map, for build_pages.py. One unit is one
+degree of latitude; longitudes are squeezed by SQUEEZE, which keeps the shapes right at about 32
+degrees north and south.
 """
 from __future__ import annotations
 
 import json
 import os
 
-GEO = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "site", "assets", "geo")
+HERE = os.path.dirname(os.path.abspath(__file__))
+GEO = os.path.join(os.path.dirname(HERE), "site", "assets", "geo")
 SQUEEZE = 0.85
 WIDTH, TOP, BOTTOM = 360 * SQUEEZE, -84, 57     # in the units of the drawing, where south is positive
 TOLERANCE = 0.22                                # detail smaller than this is dropped
 SMALLEST = 0.35                                 # and so are islands smaller than this (square units)
 ANTARCTICA = "010"
+FINE = 0.03                                     # the same tolerance for the big map, in degrees
+NIGHT, COAST, BORDER, MILKY = "#0c1433", "#5f79cb", "#22306b", "#8fa6ea"   # as in style.css and sky.js
+SIDEREAL = 85                                   # the turn of the sky on the small map: puts the Milky Way over the oceans
 
 
 def project(lon: float, lat: float) -> tuple[float, float]:
@@ -30,9 +35,27 @@ SMALLEST_VIEW = 78                              # width shown around a single ci
 MAP_PX, PHONE_PX = 620, 340                     # widths on a desktop screen and on a phone, for placing the labels
 
 
+def trail(stops: list[dict]) -> str:
+    """The way of a conference from city to city, as an SVG path. A step of more than half the world goes
+    over the edge of the map and comes in again on the other side."""
+    first = {}
+    for s in stops:
+        first.setdefault(s["year"], project(s["lon"], s["lat"]))
+    pts = [first[y] for y in sorted(first)]
+    out = []
+    for a, b in zip(pts, pts[1:]):
+        if a == b:
+            continue
+        over = WIDTH if b[0] - a[0] < -WIDTH / 2 else -WIDTH if b[0] - a[0] > WIDTH / 2 else 0
+        out.append(f"M{a[0]:.1f} {a[1]:.1f}L{b[0] + over:.1f} {b[1]:.1f}")
+        if over:
+            out.append(f"M{a[0] - over:.1f} {a[1]:.1f}L{b[0]:.1f} {b[1]:.1f}")
+    return "".join(out)
+
+
 def host_cities(stops: list[dict]) -> dict | None:
     """What to draw for the stops {year, city, lat, lon, next: is it still ahead?}, newest first:
-    {"view": the viewBox around them, "dots": [{x, y (percent), years, city, next, side, phone}]}.
+    {"view": the viewBox around them, "line": see trail(), "dots": [{x, y (percent), years, city, next, side, phone}]}.
     `side` is where the label goes; None when there is no room for one. `phone`: it also fits on a phone."""
     groups: dict = {}
     for s in stops:
@@ -70,7 +93,7 @@ def host_cities(stops: list[dict]) -> dict | None:
         out.append({"x": round(x / MAP_PX * 100, 2), "y": round(y / (h * px) * 100, 2), "city": g["city"], "text": text,
                     "all": ", ".join(years), "next": g["next"], "side": side or ("r" if g["next"] else None),
                     "phone": g["next"] and phone[side or "r"]})
-    return {"view": f"{x0:.1f} {y0:.1f} {w:.1f} {h:.1f}", "dots": out[::-1]}   # drawn last = on top
+    return {"view": f"{x0:.1f} {y0:.1f} {w:.1f} {h:.1f}", "line": trail(stops), "dots": out[::-1]}   # drawn last = on top
 
 
 def simplify(pts: list, tol: float) -> list:
@@ -106,24 +129,78 @@ def unwrap(pts: list) -> tuple[list, bool]:
     return out, len({round(q[0] - p[0]) for p, q in zip(pts, out)}) > 1
 
 
+def big_map(arcs: list, countries: list):
+    """world.json: {"arcs": [[x, y, dx, dy, ...]], "land": [[country number, polygon, ...]], "coast": [arc, ...],
+    "borders": [arc, ...]}. Coordinates are hundredths of a degree from 180 W, 90 S; a polygon is a list of
+    rings, a ring a list of arcs, and ~i is arc i backwards, as in TopoJSON."""
+    keep, used, land = {}, {}, []
+    for g in countries:
+        polys = [g["arcs"]] if g["type"] == "Polygon" else g["arcs"]
+        land.append([int(g.get("id") or 0), *polys])
+        for i in {i if i >= 0 else ~i for poly in polys for ring in poly for i in ring}:
+            used[i] = used.get(i, 0) + 1
+    out = []
+    for i in sorted(used):
+        keep[i] = len(out)
+        cells = [(round((lon + 180) * 100), round((lat + 90) * 100)) for lon, lat in simplify(arcs[i], FINE)]
+        out.append([*cells[0], *(v for a, b in zip(cells, cells[1:]) for v in (b[0] - a[0], b[1] - a[1]))])
+    new = lambda i: keep[i] if i >= 0 else ~keep[~i]
+    land = [[num, *([[new(i) for i in ring] for ring in poly] for poly in polys)] for num, *polys in land]
+    data = {"arcs": out, "land": land, "coast": [keep[i] for i in sorted(used) if used[i] == 1],
+            "borders": [keep[i] for i in sorted(used) if used[i] > 1]}
+    path = os.path.join(GEO, "world.json")
+    with open(path, "w") as fh:
+        json.dump(data, fh, separators=(",", ":"))
+        fh.write("\n")
+    print(f"{path}: {os.path.getsize(path) / 1024:.0f} KB, {sum(len(a) // 2 for a in out)} points")
+
+
+def night_sky() -> str:
+    """The Milky Way and the brighter stars, for the small map."""
+    with open(os.path.join(GEO, "sky.json")) as fh:
+        sky = json.load(fh)
+    lon = lambda ra: (ra - SIDEREAL + 540) % 360 - 180
+    out = []
+    for level in sky["milkyWay"]:
+        d = ""
+        for rings in level:
+            shift = lon(rings[0][0][0] / 10) - rings[0][0][0] / 10
+            for turn in (0, -360, 360):                 # what runs over one edge comes in at the other
+                xs = [x / 10 + shift + turn for x, _ in rings[0]]
+                if max(xs) < -180 or min(xs) > 180:
+                    continue
+                for ring in rings:
+                    pts = [project(x / 10 + shift + turn, y / 10) for x, y in ring]
+                    d += "M" + "L".join(f"{x:.0f} {y:.0f}" for x, y in pts) + "z"
+        out.append(f'<path fill="{MILKY}" fill-opacity=".085" fill-rule="evenodd" d="{d}"/>')
+    stars = [sky["stars"][i:i + 4] for i in range(0, len(sky["stars"]), 4)]
+    # thin: Safari draws strokes of a fixed width about twice as wide as Chrome
+    for low, high, width, opacity in ((-20, 22, 1.3, .9), (22, 36, .95, .65), (36, 47, .75, .45)):
+        pts = [project(lon(ra / 10), dec / 10) for ra, dec, mag, _ in stars if low <= mag < high]
+        out.append(f'<path fill="none" stroke="#f4efe2" stroke-opacity="{opacity}" stroke-width="{width}" stroke-linecap="round" vector-effect="non-scaling-stroke" d="'
+                   + "".join(f"M{x:.1f} {y:.1f}h0" for x, y in pts if TOP <= y <= BOTTOM) + '"/>')
+    return "".join(out)
+
+
 def main():
-    with open(os.path.join(GEO, "countries-50m.json")) as fh:
+    with open(os.path.join(HERE, "countries-50m.json")) as fh:
         topo = json.load(fh)
     (kx, ky), (tx, ty) = topo["transform"]["scale"], topo["transform"]["translate"]
-    arcs = []
+    raw = []
     for arc in topo["arcs"]:
         x = y = 0
         pts = []
         for dx, dy in arc:
             x, y = x + dx, y + dy
-            pts.append(project(x * kx + tx, y * ky + ty))
-        arcs.append(simplify(pts, TOLERANCE))
+            pts.append((x * kx + tx, y * ky + ty))
+        raw.append(pts)
+    countries = [g for g in topo["objects"]["countries"]["geometries"] if g.get("id") != ANTARCTICA and g.get("type")]
+    big_map(raw, countries)
+    arcs = [simplify([project(*p) for p in pts], TOLERANCE) for pts in raw]
 
     used = {}       # arc -> the countries it belongs to
     rings = []
-    for g in topo["objects"]["countries"]["geometries"]:
-        if g.get("id") == ANTARCTICA or not g.get("type"):
-            continue
+    for g in countries:
         for poly in [g["arcs"]] if g["type"] == "Polygon" else g["arcs"]:
             for ring in poly:
                 pts = []
@@ -169,9 +246,9 @@ def main():
     borders = [x for i, who in used.items() if len(who) > 1 for x in cut(arcs[i])]
     line = 'fill="none" stroke-linejoin="round" vector-effect="non-scaling-stroke"'
     svg = (f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="{-WIDTH / 2:g} {TOP} {WIDTH:g} {BOTTOM - TOP}"><g id="world">'
-           f'<path fill="#0f2d4d" d="{path(rings, True)}"/>'
-           f'<path {line} stroke="#21496f" stroke-width=".6" d="{path(borders, False)}"/>'
-           f'<path {line} stroke="#3a7ec2" stroke-width=".7" d="{path(coast, False)}"/></g></svg>\n')
+           f'{night_sky()}<path fill="{NIGHT}" d="{path(rings, True)}"/>'
+           f'<path {line} stroke="{BORDER}" stroke-width=".6" d="{path(borders, False)}"/>'
+           f'<path {line} stroke="{COAST}" stroke-width=".7" d="{path(coast, False)}"/></g></svg>\n')
     out = os.path.join(GEO, "world.svg")
     with open(out, "w") as fh:
         fh.write(svg)

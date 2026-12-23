@@ -187,9 +187,21 @@ class Site(unittest.TestCase):
         self.assertEqual((len(page.json), event["name"], event["startDate"], event["location"]["address"]["addressCountry"]),
                          (1, "Conf 0 2099", "2099-07-26", "RO"))
 
-    def test_the_map_page_names_its_data(self):
+    def test_the_map_page_knows_every_discipline(self):
+        """It goes from one to the other without loading another page."""
         text, _ = self.pages["physics/index.html"]
-        self.assertRegex(text, r'data-src="\.\./data/physics\.json\?v=[0-9a-f]{8}"')
+        site = json.loads(re.search(r'<script type="application/json" id="site">(.*?)</script>', text, re.S)[1])
+        self.assertEqual(list(site["disciplines"]), ["cs", "physics"])
+        cs = site["disciplines"]["cs"]
+        self.assertEqual((cs["name"], cs["rank"], cs["levels"][0]["key"]), ({"zh": "计算机科学", "en": "Computer Science"}, "f.rank", "all"))
+        for file in (site["trails"], cs["src"], site["disciplines"]["physics"]["src"]):
+            self.assertRegex(file, r"^data/\w+\.json\?v=[0-9a-f]{8}$")
+            self.assertTrue(os.path.exists(os.path.join(self.site, file.split("?")[0])))
+
+    def test_trails(self):
+        with open(os.path.join(self.site, "data", "trails.json"), encoding="utf-8") as fh:
+            trail = json.load(fh)["physics"]["conf-0"]
+        self.assertEqual([(year, city) for year, _, _, city in trail], [(2023, "Hamburg"), (2025, "Marseille"), (2099, "Bucharest")])
 
     def test_search_index(self):
         with open(os.path.join(self.site, "data", "search.json"), encoding="utf-8") as fh:
@@ -223,6 +235,13 @@ class SmallMap(unittest.TestCase):
 
     def test_no_city(self):
         self.assertIsNone(worldmap.host_cities([]))
+
+    def test_trail(self):
+        stop = lambda year, lat, lon: {"year": year, "lat": lat, "lon": lon}
+        self.assertEqual(worldmap.trail([stop(2027, 0, 20), stop(2026, 10, 10), stop(2025, 10, 10)]), "M8.5 -10.0L17.0 0.0")
+        # Tokyo to Vancouver is shorter over the Pacific: out at one edge of the map, in at the other
+        self.assertEqual(worldmap.trail([stop(2025, 35, 140), stop(2026, 49, -123)]).count("M"), 2)
+        self.assertEqual(worldmap.trail([stop(2027, 0, 20)]), "")
 
 
 if __name__ == "__main__":

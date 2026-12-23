@@ -9,8 +9,8 @@ const tr = I18N.t;
 const zh = () => I18N.lang === 'zh';
 const pad = n => String(n).padStart(2, '0');
 const DAY = 864e5;
-const BASE = document.body.dataset.base || './';
-const SLUG = document.body.dataset.slug || '';
+const BASE = new URL(document.body.dataset.base || './', location.href).href;  // in full: the map page changes its address
+let slug = document.body.dataset.slug || '';                                    // and its discipline
 const now0 = new Date(), thisYear = now0.getFullYear();
 
 /* ---------- places ---------- */
@@ -55,6 +55,8 @@ function zoneName(){
   const m = -now0.getTimezoneOffset(), a = Math.abs(m);
   return `UTC${m < 0 ? '−' : '+'}${Math.floor(a / 60)}${a % 60 ? ':' + pad(a % 60) : ''}`;
 }
+/* "13天", "5时32分"; leftClass() says how large it can be set. */
+const leftClass = ms => ms <= 0 ? 'word' : ms < DAY ? 'hours' : '';
 function countdown(ms){
   if (ms <= 0) return tr('cd.over');
   const d = Math.floor(ms / DAY);
@@ -93,12 +95,14 @@ function search(){
       if (rest.length && !eds.length) continue;
       const ed = eds.find(ahead) || eds.at(-1), inTitle = words.filter(w => s.name.includes(w)).length;
       const score = (s.name === whole || s.other === whole ? 100 : s.name.startsWith(whole) ? 60 : 0) + inTitle * 10 + (rest.length ? 0 : 5)
-        + (ed && ahead(ed) ? 2 : 0) + (s.slug === SLUG ? 1 : 0);
+        + (ed && ahead(ed) ? 2 : 0) + (s.slug === slug ? 1 : 0);
       out.push({s, ed, score});
     }
     return out.sort((a, b) => b.score - a.score || (a.ed?.start || '9').localeCompare(b.ed?.start || '9') || a.s.name.localeCompare(b.s.name));
   }
-  const close = () => { hits.hidden = true; at = -1; q.setAttribute('aria-expanded', 'false'); q.removeAttribute('aria-activedescendant'); };
+  // on a phone the field is only a lens until it is in use, or its results are on screen
+  const spread = () => box.classList.toggle('open', box.contains(document.activeElement) || !hits.hidden);
+  const close = () => { hits.hidden = true; at = -1; q.setAttribute('aria-expanded', 'false'); q.removeAttribute('aria-activedescendant'); spread(); };
   function draw(){
     const text = q.value.trim();
     if (!index || text.length < 2 && !/[\u4e00-\u9fff]/.test(text)) return close();
@@ -120,7 +124,7 @@ function search(){
     rows[at].classList.add('on'); rows[at].scrollIntoView({block: 'nearest'});
     q.setAttribute('aria-activedescendant', rows[at].id);
   }
-  q.addEventListener('focus', () => { load().then(() => { if (document.activeElement === q) draw(); }); });
+  q.addEventListener('focus', () => { spread(); load().then(() => { if (document.activeElement === q) draw(); }); });
   q.addEventListener('input', () => { load().then(draw); });
   q.addEventListener('keydown', e => {
     if (e.key === 'Escape' && !hits.hidden){ e.preventDefault(); close(); }
@@ -128,7 +132,7 @@ function search(){
     else if (e.key === 'Enter'){ const on = hits.hidden ? null : hits.querySelectorAll('a')[at]; if (on) on.click(); else close(); }
   });
   document.addEventListener('pointerdown', e => { if (!box.contains(e.target)) close(); });
-  box.addEventListener('focusout', e => { if (e.relatedTarget && !box.contains(e.relatedTarget)) close(); });
+  box.addEventListener('focusout', e => { if (e.relatedTarget && !box.contains(e.relatedTarget)) close(); setTimeout(spread, 250); });
   document.addEventListener('langchange', () => { if (!hits.hidden) draw(); });
 }
 
@@ -145,7 +149,7 @@ function subscribe({title, choices = [], path}){
       `<option value="${esc(v)}"${v === c.value ? ' selected' : ''}>${esc(l)}</option>`).join('')}</select></label>`).join('')
     + `<div class="to"><a class="btn" data-to="google" target="_blank" rel="noopener">${esc(tr('cal.google'))}</a><a class="btn" data-to="apple">${esc(tr('cal.apple'))}</a>`
     + `<a class="btn" data-to="outlook" target="_blank" rel="noopener">${esc(tr('cal.outlook'))}</a></div>`
-    + `<label class="url"><span>${esc(tr('cal.url'))}</span><input readonly><button type="button" class="chip">${esc(tr('cal.copy'))}</button></label>`
+    + `<label class="url"><span>${esc(tr('cal.url'))}</span><input readonly><button type="button" class="btn">${esc(tr('cal.copy'))}</button></label>`
     + `<p>${esc(tr('cal.note'))}</p>`;
   document.body.append(d);
   const input = d.querySelector('input'), copy = d.querySelector('.url button');
@@ -205,17 +209,37 @@ function stars(){
   refresh();
 }
 
-/* On a narrow screen the discipline bar scrolls sideways: show the current discipline in it. */
-function centerNav(){
-  const bar = $('.disc'), cur = bar?.querySelector('[aria-current]');
-  if (!cur || bar.scrollWidth <= bar.clientWidth) return;
-  const b = bar.getBoundingClientRect(), c = cur.getBoundingClientRect();
-  bar.scrollLeft += c.left - b.left - (b.width - c.width) / 2;
+/* The ribbon under the current discipline; it follows the pointer along the bar. On a narrow screen the
+   bar scrolls sideways, and `center` brings the current discipline into view. */
+const bar = $('.disc'), ribbon = $('.ribbon');
+function mark(a = bar?.querySelector('[aria-current]')){
+  if (!ribbon) return;
+  const pad = 9;
+  ribbon.style.setProperty('--x', `${a ? a.offsetLeft + pad : 0}px`);
+  ribbon.style.setProperty('--w', a ? (a.offsetWidth - 2 * pad) / 100 : 0);
+}
+function center(smooth = false){
+  const cur = bar?.querySelector('[aria-current]');
+  mark();
+  if (cur && bar.scrollWidth > bar.clientWidth) bar.scrollTo({left: cur.offsetLeft - (bar.clientWidth - cur.offsetWidth) / 2, behavior: smooth ? 'smooth' : 'auto'});
+}
+function nav(){
+  if (!bar) return;
+  ribbon.style.transition = 'none';
+  center();
+  requestAnimationFrame(() => requestAnimationFrame(() => { ribbon.style.transition = ''; }));
+  if (matchMedia('(hover: hover)').matches){
+    bar.addEventListener('pointerover', e => { const a = e.target.closest('a'); if (a) mark(a); });
+    bar.addEventListener('pointerleave', () => mark());
+  }
+  new ResizeObserver(() => center()).observe(bar);
+  document.fonts?.ready.then(() => center());
+  document.addEventListener('langchange', () => center());
 }
 search();
 stars();
-centerNav();
-document.addEventListener('langchange', centerNav);
+nav();
 
-return {$, esc, safeUrl, zh, pad, DAY, BASE, SLUG, now0, thisYear, CN, placeName, md, fmtRange, moments, fmtDL, zoneName, countdown, page, subscribe};
+return {$, esc, safeUrl, zh, pad, DAY, BASE, now0, thisYear, CN, placeName, md, fmtRange, moments, fmtDL, zoneName, countdown, leftClass, page, subscribe, center,
+  get slug(){ return slug; }, set slug(v){ slug = v; }};
 })();

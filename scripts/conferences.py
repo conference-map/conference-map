@@ -24,21 +24,22 @@ from times import parse_event_dates, parse_timeline  # noqa: E402
 
 CS_SRC = os.path.join(curated.ROOT, "vendor", "ccf-deadlines")
 
-PINK, AMBER, SKY, WHITE, GREY = "#ff5c8a", "#ffb547", "#7cc8ff", "#eef4fa", "#7b8fa8"
+# The levels are stars on the map: the higher the level, the brighter and warmer.
+GOLD, ICE, BLUE, DIM, FAINT = "#ffe3a1", "#cddaff", "#8ea6ee", "#7086cf", "#5f70b0"
 # Labels are a plain string when both languages use the same text, else {"zh", "en"}.
 UNRANKED = {"zh": "未收录", "en": "Unranked"}
 RANKS_CS = [
     {"key": "ccf", "name": "CCF", "default": ["A"],
-     "levels": [["A", "CCF-A", PINK], ["B", "CCF-B", SKY], ["C", "CCF-C", WHITE],
-                ["N", {"zh": "非 CCF", "en": "Not in CCF"}, GREY]]},
+     "levels": [["A", "CCF-A", GOLD], ["B", "CCF-B", ICE], ["C", "CCF-C", BLUE],
+                ["N", {"zh": "非 CCF", "en": "Not in CCF"}, FAINT]]},
     {"key": "core", "name": "CORE", "default": ["A*"],
-     "levels": [["A*", "A*", PINK], ["A", "A", AMBER], ["B", "B", SKY], ["C", "C", WHITE], ["N", UNRANKED, GREY]]},
+     "levels": [["A*", "A*", GOLD], ["A", "A", ICE], ["B", "B", BLUE], ["C", "C", DIM], ["N", UNRANKED, FAINT]]},
     {"key": "thcpl", "name": {"zh": "清华 TH-CPL", "en": "Tsinghua TH-CPL"}, "default": ["A"],
-     "levels": [["A", {"zh": "A 类", "en": "A"}, PINK], ["B", {"zh": "B 类", "en": "B"}, SKY], ["N", UNRANKED, GREY]]},
+     "levels": [["A", {"zh": "A 类", "en": "A"}, GOLD], ["B", {"zh": "B 类", "en": "B"}, ICE], ["N", UNRANKED, FAINT]]},
 ]
 RANKS_TIER = [
     {"key": "tier", "name": {"zh": "级别", "en": "Tier"}, "default": ["1", "2"],
-     "levels": [["1", {"zh": "旗舰", "en": "Flagship"}, PINK], ["2", {"zh": "重要", "en": "Major"}, SKY]]},
+     "levels": [["1", {"zh": "旗舰", "en": "Flagship"}, GOLD], ["2", {"zh": "重要", "en": "Major"}, ICE]]},
 ]
 CS_META = {"slug": "cs", "name": "计算机科学", "name_en": "Computer Science"}
 CS_SHORT = {"zh": "计算机", "en": "CS"}  # in the discipline bar

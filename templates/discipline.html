@@ -1,49 +1,64 @@
 {% extends "base.html" %}
 {% block styles %}
 <link rel="stylesheet" href="{{ base }}{{ v('assets/lib/maplibre-gl.css') }}">
+<link rel="preload" href="{{ base }}{{ v('data/' ~ slug ~ '.json') }}" as="fetch" crossorigin>
+<link rel="preload" href="{{ base }}{{ v('assets/geo/world.json') }}" as="fetch" crossorigin>
 {% endblock %}
 {% block main %}
-<section class="filters" aria-label="筛选" data-t-aria="filters">
-  <div class="row" id="f-when" role="group" aria-label="时间" data-t-aria="f.when"><i data-t="f.when">时间</i></div>
-  <div class="row" id="f-sys" role="group" aria-label="分级标准" data-t-aria="f.sys" hidden><i data-t="f.sys">分级标准</i></div>
-  <div class="row" id="f-rank" role="group" aria-label="{{ rank_label }}" data-t-aria="{{ rank_key }}"><i data-t="{{ rank_key }}">{{ rank_label }}</i></div>
-  <div class="row" id="f-sub" role="group" aria-label="领域" data-t-aria="f.sub"><i data-t="f.sub">领域</i></div>
-</section>
 <main class="stage">
-  <div class="mapbox">
-    <div id="map"></div>
-    <div class="mapui">
-      <div class="seg" id="proj" role="group" aria-label="投影" data-t-aria="proj"><button type="button" data-proj="mercator" data-t="proj.flat">平面</button><button type="button" data-proj="globe" data-t="proj.globe">球面</button></div>
-      <div class="zoom"><button type="button" id="zin" aria-label="放大" data-t-aria="zoom.in">+</button><button type="button" id="zout" aria-label="缩小" data-t-aria="zoom.out">−</button></div>
+  <section class="dome" aria-label="会议举办城市地图" data-t-aria="map">
+    <div class="sky">
+      <div id="map" data-world="{{ base }}{{ v('assets/geo/world.json') }}" data-sky="{{ base }}{{ v('assets/geo/sky.json') }}"></div>
+      <canvas id="chart" aria-hidden="true"></canvas>
+      <p class="loading" id="loading" data-t="loading">正在加载…</p>
     </div>
-    <div class="loading" id="loading" data-t="loading">正在加载…</div>
-  </div>
-  <aside class="panel" aria-label="会议列表" data-t-aria="panel">
-    <div class="ph">
-      <h1><span data-zh="{{ name }}" data-en="{{ name_en }}">{{ name }}</span><small data-zh="{{ name_en }}" data-en="">{{ name_en }}</small></h1>
-      <p id="summary"></p>
-    </div>
-    <section class="stats">
-      <div><h2 data-t="by.cont">按大洲</h2><div class="tally" id="tally"></div></div>
-      <div><h2 data-t="by.month">按月份</h2><div class="months" id="months"></div></div>
-    </section>
-    <div class="lh">
-      <div class="t"><strong data-t="sort">排序</strong>
-        <span class="seg" role="group" aria-label="排序" data-t-aria="sort"><button type="button" data-sort="ddl" data-t="sort.ddl">截稿</button><button type="button" data-sort="event" data-t="sort.event">会期</button></span>
+    <div class="desk">
+      <div class="ctl">
+        <div class="opts" id="f-when" role="group" aria-label="时间" data-t-aria="f.when"></div>
+        <div class="view">
+          {% include "projector.svg" %}
+          <div class="opts" id="proj" role="group" aria-label="投影" data-t-aria="proj"><button type="button" class="opt" data-proj="mercator" data-t="proj.flat">平面</button><button type="button" class="opt" data-proj="globe" data-t="proj.globe">球面</button></div>
+          <div class="zoom"><button type="button" id="zout" aria-label="缩小" data-t-aria="zoom.out">−</button><button type="button" id="zin" aria-label="放大" data-t-aria="zoom.in">+</button></div>
+        </div>
       </div>
-      <div class="t"><p class="zone" id="zone"></p><button type="button" class="chip" id="cal" data-t="cal">订阅日历</button></div>
-      <div class="active" id="active"></div>
+      <div class="ruler" id="ruler"><canvas aria-hidden="true"></canvas><div class="months" id="months" role="group" aria-label="月份" data-t-aria="by.month"></div></div>
     </div>
-    <ol id="list"></ol>
-    <footer class="pfoot" id="pfoot"></footer>
+  </section>
+  <aside class="panel" id="panel" aria-label="会议列表" data-t-aria="panel">
+    <div class="leaf" id="leaf">
+      <header class="ph">
+        <h1><span id="name" data-zh="{{ name }}" data-en="{{ name_en }}">{{ name }}</span><small id="name2" lang="en" data-zh="{{ name_en }}" data-en="">{{ name_en }}</small></h1>
+        <p id="summary">&nbsp;</p>
+      </header>
+      <details class="filters" id="filters" open>
+        <summary><span data-t="filters">筛选</span><em id="fsum"></em></summary>
+        <div class="row" id="f-sys" role="group" aria-label="分级" data-t-aria="f.sys" hidden></div>
+        <div class="row" id="f-rank" role="group" aria-label="{{ rank_label }}" data-t-aria="{{ rank_key }}"></div>
+        <div class="row" id="f-sub" role="group" aria-label="领域" data-t-aria="f.sub"></div>
+        <div class="row" id="f-cont" role="group" aria-label="地区" data-t-aria="f.cont"></div>
+      </details>
+      <div class="lh">
+        <div class="t">
+          <span class="opts" id="f-sort" role="group" aria-label="排序" data-t-aria="sort"><button type="button" class="opt" data-sort="ddl" data-t="sort.ddl">按截稿</button><button type="button" class="opt" data-sort="event" data-t="sort.event">按会期</button></span>
+          <button class="sw" id="f-open" type="button" role="switch" aria-checked="false"><i aria-hidden="true"></i><span data-t="open">仍可投稿</span></button>
+          <button type="button" class="link" id="cal" data-t="cal">订阅日历</button>
+        </div>
+        <p class="zone" id="zone"></p>
+        <div class="active" id="active"></div>
+      </div>
+      <ol id="list"></ol>
+      <footer class="pfoot" id="pfoot"></footer>
+    </div>
+    <div class="leaf detail" id="detail" hidden></div>
   </aside>
 </main>
 {% endblock %}
 {% block libs %}
 <script src="{{ base }}{{ v('assets/lib/maplibre-gl.js') }}"></script>
-<script src="{{ base }}{{ v('assets/lib/topojson-client.min.js') }}"></script>
 {% endblock %}
 {% block scripts %}
-<script type="application/json" id="levels">{{ levels | tojson }}</script>
+<script type="application/json" id="site">{{ site | tojson }}</script>
+<script src="{{ base }}{{ v('assets/conf.js') }}"></script>
+<script src="{{ base }}{{ v('assets/sky.js') }}"></script>
 <script src="{{ base }}{{ v('assets/app.js') }}"></script>
 {% endblock %}
