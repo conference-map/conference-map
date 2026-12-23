@@ -17,8 +17,8 @@ An edition (or, for a missing next edition, a series) that was looked at on its 
 
 Without options it prints a Markdown report. With --github-issue it keeps one open issue (label
 `data-update`) in sync through the `gh` CLI, and closes it when nothing is left. GitHub failures
-only print a warning, so the daily build never breaks because of this step. scripts/maintain.py
-imports scan() to pick what GPT checks.
+only print a warning, so the daily build never breaks because of this step. The assistant that updates
+the data starts from this report (scripts/prompts/solo.md).
 """
 from __future__ import annotations
 
@@ -38,7 +38,7 @@ RECHECK = {"near": 40, "tbd": 60, "next": 45, "call": 40}   # days until the sam
 BEFORE, AFTER = 10, 21               # "deadline near": from this many days ahead to this many days past
 EARLY, CALL_FROM, CALL_TO = 60, 30, 270
 
-# kind -> heading in the issue; also the order in which maintain.py takes them
+# kind -> heading in the issue; also the order in which they are worked through
 KINDS = {
     "near": "截稿前后，查有没有延期",
     "tbd": "日期或地点仍为 TBD",

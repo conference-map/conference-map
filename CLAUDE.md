@@ -4,7 +4,7 @@
 
 - [`README.md`](README.md)：项目介绍、数据怎么更新、怎么使用数据、本地运行、许可
 - [`CONTRIBUTING.md`](CONTRIBUTING.md)：怎么参与、**收录标准**、代码结构
-- [`disciplines/README.md`](disciplines/README.md)：**数据格式和填写规则**，每周更新的 GPT 也照这一份做
+- [`disciplines/README.md`](disciplines/README.md)：**数据格式和填写规则**，更新数据的 codex 也照这一份做
 
 每份都有英文版（`.en.md`），改了一份，要同时改另一份。
 
@@ -30,7 +30,7 @@
 - **文案要平实、准确，不能有“AI 味”或土味。** 不写口号式标题（例如“各学科顶会，开在世界哪里”），不用“规模最大、最具影响力”这类形容词，不加解释性的废话（例如“圆越大，会议越多”）。中文和英文都按这个标准写。
 - 地图上不放图例和数据来源说明。数据来源和许可写在列表底部的一行小字里，因为 GeoNames 的 CC BY 要求署名。
 - 界面必须中英双语，所有者认可现在的视觉和动画。
-- 更新会议由 codex 的 Astra 模型每周做一次，不另写每天查官网的脚本（2026-12-22）。以后所有者会自己让 codex 一次做完，用的说明是 `scripts/prompts/solo.md`；所有者说停之前，每周一的自动任务照常运行。
+- 更新会议由所有者自己让 codex 做，说明是 `scripts/prompts/solo.md`，维护会话不用管（2026-12-22）。不写每天查官网的脚本，也不再设自动任务。
 - 官网没写时区的截稿时间也要列出来，统一成一个时区，并在页面上写清楚（2026-12-22）。用的是 UTC+14，全球最早的时区。不要改成 AoE：那是全球最晚的，美国的会议如果按当地时间截稿，会被多算好几个小时。
 
 ## 每次开始维护时
@@ -41,7 +41,6 @@
    - 带 `data-update` 标签的 issue，由 `scripts/check_stale.py` 自动维护，列出需要去官网核对的会议；
    - 别人提的 issue 和 PR：`gh issue list`、`gh pr list`。网页底部的“报错或补充”通向 issue 表单，标签是 `report` 和 `suggestion`。
 4. 审 PR：打开 `source`，逐个值对照原文，再看是否符合收录标准。格式由 `.github/workflows/check.yml` 自动检查，它不会打开网页。第一次来的人提的 PR，要先批准检查才会运行；批准前看清楚它没有改 `.github/` 和 `scripts/`。
-5. 抽查每周更新的提交：`git log --grep "GPT checked" --since "2 weeks ago"`，挑几条改动打开 `source` 对一下。发现改错了，就改回来，并想想要不要收紧 `scripts/prompts/` 或 `maintain.py` 的检查。
 
 本地验证：
 
@@ -58,18 +57,15 @@ python3 -m http.server -d site 8766
 
 页面和日历不进 git，每次部署时由 `build_pages.py` 重新生成；进 git 的只有 `site/data/` 和 `site/assets/`。改了前端，要在浏览器里分别用中文和英文（`?lang=en`）、桌面宽度和手机宽度看一遍，控制台不能有报错。
 
-## 每周更新
+## 更新会议数据
 
-所有者的 Mac 上有一个 LaunchAgent `io.github.xzx34.conference-map.maintain`，每周一 09:30（电脑的当地时间）运行 `scripts/maintain.py`，用的是所有者的 codex-lab（Codex 命令行，`CODEX_HOME=~/.codex-lab`）。Mac 睡着时会在醒来后补跑，关机则跳到下周。
+所有者让 codex 照 `scripts/prompts/solo.md` 更新：从头到尾一次做完，提交并推送。所有者用的 prompt 里写着这个文件的路径，所以不要给它改名或搬走。原来每周一的自动任务（LaunchAgent、`scripts/maintain.py` 和它的单独克隆）已经在 2026-12-22 删掉。
 
-- 它在单独的克隆 `~/.local/share/conference-map-maintain` 里工作，每次先重置到 origin/main，不碰任何人正在编辑的工作区。改了脚本、提示词或规则，推送到 main 后下一次运行自动生效。
-- 流程写在 `scripts/maintain.py` 开头：取最紧急的至多 40 条，每 8 条一批交给 GPT（`gpt-6.2-astra`，思考强度 high）；只留下清单内、通过检查的改动；改了内容的每一届再由另一个 GPT 对照官网复核，脚本到现在的页面上逐字查找它引用的原文；通过后提交并推送。没有条目时不调用 GPT。
+- codex 在主工作区 `/Users/zixiang/Projects/conference-map` 里工作，随时可能提交。改大的功能要另开 worktree；在主工作区里动手之前先 `git pull --rebase`。
 - 什么时候该核对，由 `scripts/check_stale.py` 决定：每个截止时间过后核对一次，看有没有延期；没列截稿时间的，按上一届的截稿时间往前推 60 天开始查。会议多，规则要省着用：355 个系列平均每周约 30 条，改之前先想想一年会多出多少条。
-- 日志在 `~/Library/Logs/conference-map-maintain.log`，失败时会弹 macOS 通知。
-- 立即运行一次：`launchctl kickstart gui/$(id -u)/io.github.xzx34.conference-map.maintain`。核对指定的几届：`scripts/maintain.py --ids physics/icrc-2027,agu-2027`。安装或重装用 `--install`，停用用 `--uninstall`。
-- `scripts/check_sources.py` 到来源页面上找日期、城市和截止日期，不用 GPT。审 PR、抽查和单独更新时都可以用；它找到了不等于全对（时刻、时区、是哪一类投稿它不看），找不到就要打开页面看。
-- 脚本读不了 PDF、靠脚本渲染的页面和拦截脚本访问的网站，这时以第二个 GPT 的判断为准，提交说明里会写明。人机验证一律不绕过。要逐字查找原文，是因为第一次试跑时，GPT 引用的一句原文只在搜索引擎的旧缓存里，现行页面上已经没有了。
-- 访客提的 issue 不交给 GPT：那是外人写的文字，交给能推代码的自动任务不安全，由维护会话处理。
+- `scripts/check_sources.py` 到来源页面上找日期、城市和截止日期，不用 GPT。审 PR 时也可以用；它找到了不等于全对（时刻、时区、是哪一类投稿它不看），找不到就要打开页面看。
+- 人机验证一律不绕过。
+- 访客提的 issue 不交给自动任务：那是外人写的文字，交给能推代码的 AI 不安全，由维护会话处理。
 
 ## 数据
 
@@ -88,13 +84,12 @@ python3 -m http.server -d site 8766
 - 控件的规矩：学科栏是导航，当前学科用下划线标出；单选用分段按钮（时间、分级标准），多选用带“全部”的小按钮（等级、领域），开关只用于“仍可投稿”。点地图上的城市会把列表筛到这座城市，点列表里的会议只在地图上定位，不筛列表。会议名称通向会议页，旁边的 ↗ 通向官网。
 - 顶栏的 Star 按钮是唯一的实心按钮。Star 数由 `app.js` 在浏览器里向 GitHub API 取，不阻塞渲染：先显示上次的数字，每次打开页面、切回这个标签页时再取一次（最多一分钟一次；点过 Star 再回来时立即取）。取不到时沿用上次的数字，为 0 或从没取到过就只显示 Star。
 - 链接预览图和 README 里的截图是同一张 `site/assets/og.jpg`，用 `scripts/screenshot.mjs` 截取（用法写在脚本开头）。界面有明显改动后重新截一张。
-- 仓库再改名或迁移时，要改的地方：`templates/discipline.html`、`i18n.js` 里的 `REPO`、`maintain.py` 里的 `REPO_URL`、`.github/` 里的表单和模板、各份说明。
+- 仓库再改名或迁移时，要改的地方：`templates/discipline.html`、`i18n.js` 里的 `REPO`、`.github/` 里的表单和模板、各份说明。
 - 用户主要在中国大陆：别引入会阻塞渲染的境外资源（Google 系服务、境外 CDN）。新增依赖时，放进 `site/assets/lib/`。
 
 ## 当前待办（2026-12-22）
 
 - 还没定：打开根目录是继续跳到 `/cs/`，还是改成全部学科的地图。
-- 等所有者说停：每周一的自动任务。所有者以后想自己让 codex 照 `scripts/prompts/solo.md` 做。
 - 官方还没公布下一届的：SIAM OP、FoCM、ICBS 2027、CMD、ICAP、Neutrino、ICOMC、欧洲社会学协会（ESA）大会。
 - 未来 12 个月的 297 场会议（计算机除外）里，49 场还没有截稿信息，大多在下半年，官方还没公布，`check_stale.py` 会在该公布的时候列出来。MLA 没有全会统一的截稿日。
 - 只由 GPT 从官网读到、没能用脚本或浏览器再核对的：MRS 春季和秋季会议（2026-12-22 晚上 mrs.org 整站报错 520，恢复后用浏览器对一下）；ERA（欧洲肾脏协会）、OAH 和 SMS 2027，它们的网站要先过人机验证。

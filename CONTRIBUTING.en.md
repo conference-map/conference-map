@@ -62,7 +62,7 @@ They also run automatically on every pull request. The [README](README.en.md#run
 | `scripts/moved.yml` | conferences whose address has changed; the old address leads to the new one |
 | `scripts/check_data.py` | checks the format of the data |
 | `scripts/check_stale.py` | finds conferences that need a look at their official website and lists them in the issue labelled `data-update` |
-| `scripts/maintain.py`, `prompts/` | the weekly AI update and its instructions |
+| `scripts/prompts/solo.md` | instructions for an AI assistant that updates the data from start to finish |
 | `scripts/geo_overrides.yml` | coordinates of places that cannot be recognised automatically |
 | `site/` | the deployed site; `assets/` is written by hand, `data/` is generated; pages and calendars are only made for the deployment and are not in the repository |
 | `tests/` | tests |

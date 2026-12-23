@@ -22,7 +22,7 @@ Deadlines are shown in your own time zone. Where the organiser gives no time zon
 ## How the data is kept up to date
 
 - Computer science is synced from ccf-deadlines every day.
-- The other disciplines are updated once a week. An AI model (GPT, run through Codex) looks up on the official websites the meetings whose deadline has just passed (was it extended?), whose date or place is still open, whose next edition is missing, or whose deadline should be out by now but is not listed. A second GPT checks every change against the official page, and a script then looks for the text it quotes on that page. What does not match is not used.
+- The other disciplines are updated regularly by an AI assistant (Codex). It looks up on the official websites the meetings whose deadline has just passed (was it extended?), whose date or place is still open, whose next edition is missing, or whose deadline should be out by now but is not listed. A script then looks for the changed dates, cities and deadline days on the source pages, and whatever it cannot find is checked on the page again.
 - To report a mistake or a missing conference, [fill in a form](https://github.com/conference-map/conference-map/issues/new/choose) or open a pull request; see [Contributing](CONTRIBUTING.en.md).
 
 ## Using the data

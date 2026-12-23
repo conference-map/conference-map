@@ -62,7 +62,7 @@ PR 上也会自动运行这些检查。怎样在本地打开网站，见 [README
 | `scripts/moved.yml` | 改过地址的会议，旧地址会跳到新地址 |
 | `scripts/check_data.py` | 检查数据格式 |
 | `scripts/check_stale.py` | 找出需要去官网核对的会议，写进带 `data-update` 标签的 issue |
-| `scripts/maintain.py`、`prompts/` | 每周的 AI 更新，和给 AI 的说明 |
+| `scripts/prompts/solo.md` | 给 AI 助手的说明：怎样从头到尾更新一次数据 |
 | `scripts/geo_overrides.yml` | 自动识别不了的地点，在这里写坐标 |
 | `site/` | 部署的网站，其中 `assets/` 是手写的，`data/` 由脚本生成；页面和日历只在部署时生成，不放进仓库 |
 | `tests/` | 测试 |
