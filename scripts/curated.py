@@ -16,6 +16,7 @@ import yaml
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 CURATED = os.path.join(ROOT, "disciplines")
+CANCELLED = "Cancelled"   # in `past`: an edition that did not take place
 
 
 class Series(NamedTuple):

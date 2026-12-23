@@ -22,7 +22,7 @@ from zoneinfo import available_timezones
 import yaml
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
-from curated import CURATED, ROOT, text  # noqa: E402
+from curated import CANCELLED, CURATED, ROOT, text  # noqa: E402
 from geocode import Geocoder, load_overrides, split_place  # noqa: E402
 from times import SUBMITTER, UNSTATED, parse_event_dates, parse_local  # noqa: E402
 
@@ -35,7 +35,9 @@ KINDS = ("abstract_deadline", "deadline")
 # field -> must it be there?
 DISCIPLINE = {"name": True, "name_en": True, "short_en": False, "order": True, "subs": True}
 SERIES = {"title": True, "title_zh": True, "description": True, "society": False, "sub": True, "tier": True,
-          "link": True, "checked": False, "confs": True}
+          "link": True, "checked": False, "past": False, "confs": True}
+PAST = {"source": False, "places": True}
+PAST_PLACE = {"place": True, "source": True}
 EDITION = {"year": True, "date": True, "place": True, "link": True, "source": True, "checked": False,
            "timezone": False, "timeline": False}
 DEADLINE = {"abstract_deadline": False, "deadline": False, "timezone": False, "comment": True, "source": False}
@@ -160,7 +162,8 @@ class Checker:
         self.checked(c)
         self.zone(c)
         start, end = self.date(c, year)
-        self.place(c)
+        if isinstance(c.get("place"), str):
+            self.locate(c["place"], c.at["place"])
         for t in c.get("timeline") or []:
             self.deadline(t, c, start, end)
         if c.get("timezone") and not c.get("timeline"):
@@ -180,14 +183,40 @@ class Checker:
             self.say(c.at["date"], f'the date "{v}" is not in {year}')
         return dt.date.fromisoformat(start), dt.date.fromisoformat(end)
 
-    def place(self, c: Map):
-        v = c.get("place")
-        if not isinstance(v, str) or not v:
-            return
-        for p in split_place(v, self.geo.names_country)[0]:
+    def locate(self, place: str, line: int):
+        for p in split_place(place, self.geo.names_country)[0]:
             if not self.geo.locate(p):
-                self.say(c.at["place"], f'cannot find the city in "{p}"; write "Venue, City, Country" (with the state in '
-                                        "the USA and Canada), or give its coordinates in scripts/geo_overrides.yml")
+                self.say(line, f'cannot find the city in "{p}"; write "Venue, City, Country" (with the state in '
+                               "the USA and Canada), or give its coordinates in scripts/geo_overrides.yml")
+
+    def past(self, m, first: int | None):
+        """Where the editions before the first one in `confs` took place."""
+        if not self.fields(m, PAST, '"past"'):
+            return
+        self.url(m, "source")
+        places, before = m.get("places"), first
+        if places and not isinstance(places, Map):
+            self.say(m.at["places"], '"places" must be a list of years such as `2025: Geneva, Switzerland`')
+            return
+        for year, v in (places or {}).items():
+            line = places.at[year]
+            if not isinstance(year, int) or not 1800 < year < 2100:
+                self.say(line, f'"{year}" is not a year')
+                continue
+            if before is not None and year >= before:
+                self.say(line, f"earlier editions go from the newest to the oldest and end before the first one in \"confs\"; "
+                               f"{year} comes after {before}")
+            before = year
+            own = isinstance(v, Map)
+            if own:
+                if not self.fields(v, PAST_PLACE, "an edition"):
+                    continue
+                self.url(v, "source")
+            elif v and not m.get("source"):
+                self.say(line, 'which page lists this place? add "source" to "past"')
+            place = v.get("place") if own else v
+            if isinstance(place, str) and place != CANCELLED:
+                self.locate(place, line)
 
     def deadline(self, t, c: Map, start, end):
         if not self.fields(t, DEADLINE, "a deadline"):
@@ -243,6 +272,9 @@ class Checker:
         last = None
         for c in confs or []:
             last = self.edition(c, last)
+        if "past" in doc and doc["past"]:
+            years = [c.get("year") for c in confs or [] if isinstance(c, Map) and isinstance(c.get("year"), int)]
+            self.past(doc["past"], min(years, default=None))
 
     def discipline(self, here: str):
         slug, path = os.path.basename(here), os.path.join(here, "_discipline.yml")

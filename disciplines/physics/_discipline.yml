@@ -8,3 +8,5 @@ subs:
   ASTRO: {zh: "天文与天体物理", en: "Astronomy & Astrophysics"}
   AMO: {zh: "原子分子与光学", en: "Atomic, Molecular & Optical Physics"}
   PLASMA: {zh: "等离子体", en: "Plasma Physics"}
+  CMP: {zh: "凝聚态物理", en: "Condensed Matter Physics"}
+  FLUID: {zh: "流体与统计物理", en: "Fluids & Statistical Physics"}

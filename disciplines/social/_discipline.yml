@@ -4,9 +4,12 @@ short_en: Social Sciences
 order: 90
 subs:
   PSY: {zh: "心理学", en: "Psychology"}
-  SOC: {zh: "社会学", en: "Sociology"}
+  SOC: {zh: "社会学与人口学", en: "Sociology & Demography"}
   POL: {zh: "政治与国际关系", en: "Political Science & International Relations"}
   COMM: {zh: "传播学", en: "Communication"}
   EDU: {zh: "教育学", en: "Education"}
   LING: {zh: "语言学", en: "Linguistics"}
   HUM: {zh: "文史哲", en: "Humanities"}
+  ANTH: {zh: "人类学与考古学", en: "Anthropology & Archaeology"}
+  LAW: {zh: "法学与公共政策", en: "Law & Public Policy"}
+  AREA: {zh: "区域研究", en: "Area Studies"}

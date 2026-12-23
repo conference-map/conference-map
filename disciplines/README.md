@@ -45,6 +45,7 @@ confs:
 | `tier` | 是 | `1` 旗舰，`2` 重要，见[收录标准](../CONTRIBUTING.md#收录标准) |
 | `link` | 是 | 这个系列的官网 |
 | `checked` | | 最近一次去官网查下一届、但还没公布的日期 |
+| `past` | | 更早的各届在哪里举办，见下 |
 | `confs` | 是 | 各届会议，从早到晚 |
 
 ## 每一届
@@ -86,6 +87,25 @@ confs:
 ## 列哪几届
 
 今年的，和以后已经公布的各届，最多到两年后；隔几年才办一次的，下一届再远也列。会议确定会办、只是日期或城市没公布的，写 `TBD`。
+
+已经办完的留在 `confs` 里，不要删，会议的页面会列出往年的日期和截稿时间。
+
+## 更早的各届
+
+`confs` 里第一届之前的，只记年份和城市，从新到旧，最多十届：
+
+```yaml
+past:
+  source: https://example.org/past-meetings        # 列出历届地点的官方页面
+  places:
+    2025: Geneva, Switzerland
+    2023: Nagoya, Japan
+    2021: Online                                    # 只在线上举办
+    2020: Cancelled                                 # 取消，没有补办
+    2019: {place: "Madison, Wisconsin, USA", source: https://example.org/2019}   # 不在上面那一页的，单独写来源
+```
+
+官网没有历届列表、也查不到的，就不写。
 
 ## 其他
 

@@ -7,4 +7,13 @@ subs:
   CARD: {zh: "心血管", en: "Cardiology"}
   ENDO: {zh: "内分泌与代谢", en: "Endocrinology & Metabolism"}
   RESP: {zh: "呼吸", en: "Respiratory Medicine"}
-  GI: {zh: "消化", en: "Gastroenterology"}
+  GI: {zh: "消化与肝病", en: "Gastroenterology & Hepatology"}
+  NEURO: {zh: "神经与精神", en: "Neurology & Psychiatry"}
+  INF: {zh: "感染", en: "Infectious Diseases"}
+  RHEUM: {zh: "风湿与过敏", en: "Rheumatology & Allergy"}
+  NEPH: {zh: "肾脏与泌尿", en: "Nephrology & Urology"}
+  RAD: {zh: "影像与放疗", en: "Radiology & Radiation Oncology"}
+  SURG: {zh: "外科、麻醉与重症", en: "Surgery, Anesthesiology & Critical Care"}
+  OBPED: {zh: "妇产与儿科", en: "Obstetrics, Reproduction & Pediatrics"}
+  EYE: {zh: "眼科、皮肤与口腔", en: "Ophthalmology, Dermatology & Dentistry"}
+  PUB: {zh: "公共卫生与老年医学", en: "Public Health & Geriatrics"}

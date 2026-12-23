@@ -3,10 +3,11 @@ name_en: Life Sciences
 order: 20
 subs:
   NEURO: {zh: "神经科学", en: "Neuroscience"}
-  CELL: {zh: "细胞与分子生物学", en: "Cell & Molecular Biology"}
+  CELL: {zh: "细胞、分子与发育生物学", en: "Cell, Molecular & Developmental Biology"}
   GEN: {zh: "遗传与基因组", en: "Genetics & Genomics"}
   IMM: {zh: "免疫", en: "Immunology"}
   MICRO: {zh: "微生物", en: "Microbiology"}
   PLANT: {zh: "植物", en: "Plant Biology"}
-  EVO: {zh: "进化与生态", en: "Evolution & Ecology"}
+  EVO: {zh: "进化、生态与动物", en: "Evolution, Ecology & Zoology"}
   BIOPHYS: {zh: "生物物理", en: "Biophysics"}
+  PHYSIO: {zh: "生理与营养", en: "Physiology & Nutrition"}

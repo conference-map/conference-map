@@ -6,3 +6,8 @@ subs:
   PHOT: {zh: "光电、微波与通信", en: "Photonics, Microwaves & Communications"}
   EE: {zh: "电力与能源", en: "Power & Energy"}
   CTRL: {zh: "控制", en: "Control"}
+  MECH: {zh: "机械与力学", en: "Mechanical Engineering & Mechanics"}
+  CIVIL: {zh: "土木、水利与交通", en: "Civil, Water & Transportation Engineering"}
+  AERO: {zh: "航空航天", en: "Aerospace"}
+  CHEM: {zh: "化工", en: "Chemical Engineering"}
+  BME: {zh: "生物医学工程", en: "Biomedical Engineering"}

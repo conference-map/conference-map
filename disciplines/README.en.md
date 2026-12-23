@@ -45,6 +45,7 @@ confs:
 | `tier` | yes | `1` flagship, `2` major, see [What is listed](../CONTRIBUTING.en.md#what-is-listed) |
 | `link` | yes | website of the series |
 | `checked` | | day on which the official website was last searched for the next edition without finding one |
+| `past` | | where earlier editions took place, see below |
 | `confs` | yes | the editions, oldest first |
 
 ## Each edition
@@ -86,6 +87,25 @@ Each entry has either `abstract_deadline` (an abstract or a proposal, shown as "
 ## Which editions to list
 
 This year's edition and every later one that has been announced, up to two years ahead. A meeting held every few years also lists its next edition, however far ahead. When a meeting is certain to take place but its dates or city are not announced, write `TBD`.
+
+Editions that are over stay in `confs`: the page of the conference lists their dates and deadlines.
+
+## Earlier editions
+
+For editions before the first one in `confs`, give only the year and the city, newest first, ten at most:
+
+```yaml
+past:
+  source: https://example.org/past-meetings        # official page that lists the places
+  places:
+    2025: Geneva, Switzerland
+    2023: Nagoya, Japan
+    2021: Online                                    # held online only
+    2020: Cancelled                                 # did not take place
+    2019: {place: "Madison, Wisconsin, USA", source: https://example.org/2019}   # when it is not on the page above
+```
+
+Leave it out when the official website does not say.
 
 ## Other notes
 
