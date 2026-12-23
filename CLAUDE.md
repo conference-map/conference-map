@@ -1,16 +1,16 @@
-# 维护手册（给负责本项目的 Claude）
+# Conference Map 维护手册
 
 公开的说明写在别处，这里不重复：
 
 - [`README.md`](README.md)：项目介绍、数据怎么更新、怎么使用数据、本地运行、许可
 - [`CONTRIBUTING.md`](CONTRIBUTING.md)：怎么参与、**收录标准**、代码结构
-- [`disciplines/README.md`](disciplines/README.md)：**数据格式和填写规则**，更新数据的 codex 也照这一份做
+- [`disciplines/README.md`](disciplines/README.md)：**数据格式和填写规则**
 
 每份都有英文版（`.en.md`），改了一份，要同时改另一份。
 
 ## 角色与授权
 
-2026-12-01，仓库所有者（GitHub `xzx34`）把本项目交给 Claude 作为**总负责人**，负责维护、调整和更新。所有者定下：
+仓库所有者（GitHub `xzx34`）于 2026-12-23 将项目维护和会议数据更新交给 Codex 负责。
 
 - 许可：代码 MIT（`LICENSE`），整理的数据 CC BY 4.0（`disciplines/LICENSE.md`），各自的范围写在 `NOTICE`。`LICENSE` 里只放 MIT 原文，加上别的话 GitHub 就认不出是 MIT（2026-12-22 按所有者的同意挪出来的）。
 - **改动直接提交并推送到 `main`**，不需要走 PR。推送后 Actions 会自动重建并部署。
@@ -30,14 +30,16 @@
 - **文案要平实、准确，不能有“AI 味”或土味。** 不写口号式标题（例如“各学科顶会，开在世界哪里”），不用“规模最大、最具影响力”这类形容词，不加解释性的废话（例如“圆越大，会议越多”）。中文和英文都按这个标准写。
 - 地图上不放图例和数据来源说明。数据来源和许可写在列表底部的一行小字里，因为 GeoNames 的 CC BY 要求署名。字体和星表的许可放在各自的文件旁边。
 - 界面必须中英双语。画风不能像 AI 做的，参考《星之梦》，操作要流畅（2026-12-22，见下面的“界面”）。所有者看过改版后的界面，已经定稿：可以修问题，不要再换画风，想大改先问。
-- 更新会议由所有者自己让 codex 做，说明是 `scripts/prompts/solo.md`，维护会话不用管（2026-12-22）。不写每天查官网的脚本，也不再设自动任务。
+- GitHub Actions 每天同步计算机会议。其余学科由 Codex 每周按待办清单核对官网，见下文“更新会议数据”。
 - 官网没写时区的截稿时间也要列出来，统一成一个时区，并在页面上写清楚（2026-12-22）。用的是 UTC+14，全球最早的时区。不要改成 AoE：那是全球最晚的，美国的会议如果按当地时间截稿，会被多算好几个小时。
 
 ## 每次开始维护时
 
-1. `git pull --rebase`：Actions 每天会提交一次 `data: daily sync from ccf-deadlines`，本地 main 经常落后。
+自动周更做完前两步就转到“更新会议数据”。日常维护再看 issue 和 PR。
+
+1. 用 `git status --short --branch` 检查工作区。确认在干净的 `main` 上且没有待推送的本地提交，再运行 `git pull --rebase origin main`。Actions 同步数据后，本地分支可能落后。
 2. 看网站和 CI 是否健康：`gh run list --limit 5`，失败了就看 `gh run view <id> --log-failed`。
-3. 看待办：
+3. 查看待办。
    - 带 `data-update` 标签的 issue，由 `scripts/check_stale.py` 自动维护，列出需要去官网核对的会议；
    - 别人提的 issue 和 PR：`gh issue list`、`gh pr list`。网页底部的“报错或补充”通向 issue 表单，标签是 `report` 和 `suggestion`。
 4. 审 PR：打开 `source`，逐个值对照原文，再看是否符合收录标准。格式由 `.github/workflows/check.yml` 自动检查，它不会打开网页。第一次来的人提的 PR，要先批准检查才会运行；批准前看清楚它没有改 `.github/` 和 `scripts/`。
@@ -59,9 +61,11 @@ python3 -m http.server -d site 8766
 
 ## 更新会议数据
 
-所有者让 codex 照 `scripts/prompts/solo.md` 更新：从头到尾一次做完，提交并推送。所有者用的 prompt 里写着这个文件的路径，所以不要给它改名或搬走。原来每周一的自动任务（LaunchAgent、`scripts/maintain.py` 和它的单独克隆）已经在 2026-12-22 删掉。
+所有者的 Mac 上已设置 Codex 本地任务“Conference Map 每周会议更新”，每周一当地时间 09:30 运行。调整时间时修改已有任务，避免重复运行。旧的 LaunchAgent 和 `scripts/maintain.py` 已停用。
 
-- codex 在主工作区 `/Users/zixiang/Projects/conference-map` 里工作，随时可能提交。改大的功能要另开 worktree；在主工作区里动手之前先 `git pull --rebase`。
+周更和手动更新都按 [`scripts/prompts/solo.md`](scripts/prompts/solo.md) 执行。保留这个路径。没有待核对的会议时不提交。有改动时先复核来源、运行检查和测试，推送后确认部署成功，抽查受影响的页面和日历。
+
+- 周更在主工作区 `/Users/zixiang/Projects/conference-map` 里运行。工作区有未提交的改动时，保留现场并报告。改大的功能要另开 worktree。
 - 什么时候该核对，由 `scripts/check_stale.py` 决定：每个截止时间过后核对一次，看有没有延期；没列截稿时间的，按上一届的截稿时间往前推 60 天开始查。会议多，规则要省着用：355 个系列平均每周约 30 条，改之前先想想一年会多出多少条。
 - `scripts/check_sources.py` 到来源页面上找日期、城市和截止日期，不用 GPT。审 PR 时也可以用；它找到了不等于全对（时刻、时区、是哪一类投稿它不看），找不到就要打开页面看。
 - 人机验证一律不绕过。
