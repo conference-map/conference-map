@@ -1,0 +1,27 @@
+title: IEEE EMBC
+title_zh: IEEE 医学与生物学工程学会年会
+description: Annual International Conference of the IEEE Engineering in Medicine and Biology Society
+society: IEEE Engineering in Medicine and Biology Society
+sub: BME
+tier: 1
+link: https://embc.embs.org/
+confs:
+  - year: 2026
+    date: July 26-30, 2026
+    place: Metro Toronto Convention Centre, Toronto, Ontario, Canada
+    link: https://embc.embs.org/2026/
+    source: https://embc.embs.org/2026/faqs/
+  - year: 2027
+    date: July 11-15, 2027
+    place: Singapore
+    link: https://embc.embs.org/2027/
+    source: https://embc.embs.org/2027/
+    checked: 2026-12-22
+    timezone: AoE
+    timeline:
+      - deadline: '2027-01-24 23:59:00'
+        comment: Full contributed papers
+        source: https://embc.embs.org/2027/papers/
+      - abstract_deadline: '2027-04-23 23:59:00'
+        comment: One-page research posters
+        source: https://embc.embs.org/2027/papers/

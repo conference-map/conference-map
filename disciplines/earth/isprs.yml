@@ -6,6 +6,19 @@ society: International Society for Photogrammetry and Remote Sensing
 sub: RS
 tier: 2
 link: https://www.isprs.org/society/congress.aspx
+past:
+  source: https://isprs.org/society/congress.aspx
+  places:
+    2022: Nice, France
+    2016: Prague, Czech Republic
+    2012: Melbourne, Australia
+    2008: Beijing, China
+    2004: Istanbul, Turkey
+    2000: Amsterdam, Netherlands
+    1996: Vienna, Austria
+    1992: Washington, DC, USA
+    1988: Kyoto, Japan
+    1984: Rio de Janeiro, Brazil
 confs:
   - year: 2026
     date: July 4-11, 2026

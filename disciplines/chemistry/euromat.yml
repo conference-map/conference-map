@@ -1,0 +1,38 @@
+title: FEMS EUROMAT
+title_zh: 欧洲先进材料与工艺大会暨展览会
+description: European Congress and Exhibition on Advanced Materials and Processes
+society: Federation of European Materials Societies
+sub: MAT
+tier: 2
+link: https://fems.org/about-fems/fems-euromat-conference-series/fems-euromat/
+past:
+  source: https://live.fems.org/fems-euromat-conference-series
+  places:
+    2025: Granada, Spain
+    2023: Frankfurt, Germany
+    2021: Online
+    2019: Stockholm, Sweden
+    2017: Thessaloniki, Greece
+    2015: Warsaw, Poland
+    2013: Seville, Spain
+    2011: Montpellier, France
+    2009: Glasgow, United Kingdom
+    2007: Nuremberg, Germany
+confs:
+  - year: 2027
+    date: September 12-16, 2027
+    place: Graz, Austria
+    link: https://www.euromat2027.com/
+    source: https://fems.org/abtract-submission-is-now-open-for-fems-euromat-2027/
+    checked: 2026-12-22
+    timezone: unstated
+    timeline:
+      - abstract_deadline: '2027-01-31'
+        comment: Oral and poster abstracts
+  # AIM's Calendario iniziative lists EUROMAT 2029 without an abstract deadline.
+  - year: 2029
+    date: September 2-6, 2029
+    place: Rimini, Italy
+    link: https://fems.org/about-fems/fems-euromat-conference-series/fems-euromat/
+    source: https://www.aimnet.it/public/PDF/calendario_iniziative.pdf#page=4
+    checked: 2026-12-22

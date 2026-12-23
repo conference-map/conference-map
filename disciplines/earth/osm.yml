@@ -6,6 +6,19 @@ society: American Geophysical Union; Association for the Sciences of Limnology a
 sub: OCEAN
 tier: 1
 link: https://www.agu.org/ocean-sciences-meeting
+past:
+  source: https://tos.org/events/past-events
+  places:
+    2024: New Orleans, Louisiana, USA
+    2022: Online
+    2020: San Diego, California, USA
+    2018: Portland, Oregon, USA
+    2016: New Orleans, Louisiana, USA
+    2014: Honolulu, Hawaii, USA
+    2012: Salt Lake City, Utah, USA
+    2010: Portland, Oregon, USA
+    2008: Orlando, Florida, USA
+    2006: Honolulu, Hawaii, USA
 confs:
   - year: 2026
     date: February 22-27, 2026

@@ -1,0 +1,28 @@
+title: TAUP
+title_zh: 国际天体粒子与地下物理大会
+description: International Conference on Topics in Astroparticle and Underground Physics
+society: TAUP Steering Committee
+sub: ASTRO
+tier: 2
+link: https://www.taup-conference.to.infn.it/
+past:
+  source: https://www.taup-conference.to.infn.it/
+  places:
+    2025: Xichang, China
+    2023: Vienna, Austria
+    2021: {place: Online, source: https://indico.ific.uv.es/event/6178/}
+    2019: Toyama, Japan
+    2017: Sudbury, Ontario, Canada
+    2015: Torino, Italy
+    2013: Asilomar, Pacific Grove, California, USA
+    2011: Munich, Germany
+    2009: Rome, Italy
+    2007: Sendai, Japan
+confs:
+  # No submission deadline is listed on https://taup2027.ph.tum.de/event/1/.
+  - year: 2027
+    date: August 30-September 3, 2027
+    place: Munich, Germany
+    link: https://taup2027.ph.tum.de/
+    source: https://taup2027.ph.tum.de/event/1/
+    checked: 2026-12-22

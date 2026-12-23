@@ -1,0 +1,35 @@
+title: CIES Annual Meeting
+title_zh: 比较与国际教育学会年会
+description: Comparative and International Education Society Annual Meeting
+society: Comparative and International Education Society
+sub: EDU
+tier: 2
+link: https://cies.us/future-conferences/
+confs:
+  - year: 2026
+    date: March 28-April 1, 2026
+    place: San Francisco, California, USA
+    link: https://conference.cies.us/wp-content/uploads/2025/04/CIES2026-Theme.pdf
+    source: https://conference.cies.us/wp-content/uploads/2025/04/CIES2026-Theme.pdf
+    timezone: America/New_York
+    timeline:
+      - abstract_deadline: '2025-08-26 23:59:00'
+        comment: Presentation proposals
+        source: https://conference.cies.us/wp-content/uploads/2025/05/Formal-Paper-Presentation-Instructions-CIES2026.pdf
+  - year: 2027
+    date: April 3-7, 2027
+    place: Monona Terrace Community & Convention Center, Madison, Wisconsin, USA
+    link: https://www.cies2027.org/
+    source: https://www.cies2027.org/
+    checked: 2026-12-22
+    timezone: America/New_York
+    timeline:
+      - abstract_deadline: '2026-09-03 23:59:00'
+        comment: Paper, poster and session proposals
+  # No submission deadline is listed on the CIES Future Conferences page.
+  - year: 2028
+    date: April 8-12, 2028
+    place: Seattle, Washington, USA
+    link: https://cies.us/future-conferences/
+    source: https://cies.us/future-conferences/
+    checked: 2026-12-22

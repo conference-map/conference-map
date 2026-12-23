@@ -1,0 +1,29 @@
+title: IDWeek
+title_zh: 感染病周
+description: IDWeek
+society: Infectious Diseases Society of America, Society for Healthcare Epidemiology of America, HIV Medicine Association and Pediatric Infectious Diseases Society
+sub: INF
+tier: 1
+link: https://www.idweek.org/
+confs:
+  - year: 2026
+    date: October 21-24, 2026
+    place: Walter E. Washington Convention Center, Washington, D.C., USA
+    link: https://www.idweek.org/faqs/
+    source: https://www.idweek.org/faqs/
+    timezone: America/New_York
+    timeline:
+      - abstract_deadline: '2026-04-30 23:59:00'
+        comment: Regular abstracts; the IDSA reviewer calendar lists May 1
+        source: https://www.idweek.org/abstracts/abstracts
+      - abstract_deadline: '2026-08-04'
+        comment: Late-breaking abstracts; the IDSA reviewer calendar lists August 5
+        source: https://www.idweek.org/abstracts/abstracts
+        timezone: unstated
+  # The abstract submission page still lists the 2026 deadlines: https://www.idweek.org/abstracts/abstracts
+  - year: 2027
+    date: October 6-9, 2027
+    place: Boston, Massachusetts, USA
+    link: https://www.idweek.org/
+    source: https://www.idweek.org/
+    checked: 2026-12-22

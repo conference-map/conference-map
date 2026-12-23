@@ -1,0 +1,48 @@
+title: ACS Clinical Congress
+title_zh: 美国外科医师学会临床大会
+description: American College of Surgeons Clinical Congress
+society: American College of Surgeons
+sub: SURG
+tier: 1
+link: https://www.facs.org/for-medical-professionals/conferences-and-meetings/future-clinical-congress/
+past:
+  source: https://www.facs.org/about-acs/acs-history/past-clinical-congresses/
+  places:
+    2025: Chicago, Illinois, USA
+    2024: San Francisco, California, USA
+    2023: Boston, Massachusetts, USA
+    2022: San Diego, California, USA
+    2021: Online
+    2020: Online
+    2019: San Francisco, California, USA
+    2018: Boston, Massachusetts, USA
+    2017: San Diego, California, USA
+    2016: Washington, D.C., USA
+confs:
+  - year: 2026
+    date: September 26-29, 2026
+    place: Washington, D.C., USA
+    link: https://www.facs.org/for-medical-professionals/conferences-and-meetings/clinical-congress-2026/
+    source: https://www.facs.org/for-medical-professionals/news-publications/news-and-articles/acs-brief/february-24-2026-issue/last-call-for-clinical-congress-2026-abstracts-submit-by-march-2/
+    timezone: America/Chicago
+    timeline:
+      - abstract_deadline: '2026-03-02 13:00:00'
+        comment: Scientific Forum abstracts, video-based education, History of Surgery posters
+  - year: 2027
+    date: October 16-19, 2027
+    place: San Diego, California, USA
+    link: https://www.facs.org/for-medical-professionals/conferences-and-meetings/clinical-congress-2027/
+    source: https://www.facs.org/for-medical-professionals/conferences-and-meetings/future-clinical-congress/
+    checked: 2026-12-22
+    timezone: America/Chicago
+    timeline:
+      - abstract_deadline: '2027-03-01 13:00:00'
+        comment: Scientific Forum abstracts, video-based education, History of Surgery posters
+        source: https://www.facs.org/for-medical-professionals/conferences-and-meetings/clinical-congress-2027/contribute-to-clinical-congress-2027/call-for-abstracts/
+  # No submission deadlines listed on https://www.facs.org/for-medical-professionals/conferences-and-meetings/future-clinical-congress/
+  - year: 2028
+    date: October 21-24, 2028
+    place: Boston, Massachusetts, USA
+    link: https://www.facs.org/for-medical-professionals/conferences-and-meetings/future-clinical-congress/
+    source: https://www.facs.org/for-medical-professionals/conferences-and-meetings/future-clinical-congress/
+    checked: 2026-12-22

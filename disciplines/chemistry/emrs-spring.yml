@@ -1,0 +1,48 @@
+title: E-MRS Spring Meeting
+title_zh: 欧洲材料研究学会春季会议
+description: European Materials Research Society Spring Meeting & Exhibit
+society: European Materials Research Society
+sub: MAT
+tier: 2
+link: https://www.european-mrs.com/meetings/deadlines
+past:
+  source: https://www.european-mrs.com/about/history
+  places:
+    2025: Strasbourg, France
+    2024: Strasbourg, France
+    2023: Strasbourg, France
+    2022: Online
+    2021: Online
+    2020: Cancelled
+    2019: Nice, France
+    2018: Strasbourg, France
+    2017: Strasbourg, France
+    2016: Lille, France
+confs:
+  - year: 2026
+    date: May 25-29, 2026
+    place: Convention & Exhibition Centre, Strasbourg, France
+    link: https://www.european-mrs.com/meetings/archives/2026/2026-spring-meeting-exhibit
+    source: https://www.european-mrs.com/meetings/archives/2026/2026-spring-meeting-exhibit
+    timezone: Europe/Paris
+    timeline:
+      - abstract_deadline: '2026-01-28 23:59:00'
+        comment: Oral and poster abstracts
+        source: https://www.european-mrs.com/meetings/2026-spring/practical-information
+  - year: 2027
+    date: May 17-21, 2027
+    place: Convention & Exhibition Centre, Strasbourg, France
+    link: https://www.european-mrs.com/meetings/2027-spring-meeting-exhibit
+    source: https://www.european-mrs.com/meetings/2027-spring-meeting-exhibit
+    checked: 2026-12-22
+    timezone: Europe/Paris
+    timeline:
+      - abstract_deadline: '2027-01-20 23:59:00'
+        comment: Oral and poster abstracts
+  # The E-MRS Deadlines page marks May 29-June 2 as tentative and lists no abstract deadline.
+  - year: 2028
+    date: TBD
+    place: Convention & Exhibition Centre, Strasbourg, France
+    link: https://www.european-mrs.com/meetings/deadlines
+    source: https://www.european-mrs.com/meetings/deadlines
+    checked: 2026-12-22

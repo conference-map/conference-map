@@ -1,0 +1,34 @@
+title: IAH Congress
+title_zh: 国际水文地质学家协会大会
+description: Congress of the International Association of Hydrogeologists
+society: International Association of Hydrogeologists
+sub: GEO
+tier: 2
+link: https://iah.org/events
+past:
+  source: https://sociohydrogeo.iah.org/events/past-events
+  places:
+    2025: Melbourne, Australia
+    2024: Davos, Switzerland
+    2023: Cape Town, South Africa
+confs:
+  - year: 2026
+    date: September 14-18, 2026
+    place: Budapest Congress Center, Budapest, Hungary
+    link: https://iah2026budapest.com/
+    source: https://iah2026budapest.com/agenda/
+    timezone: unstated
+    timeline:
+      - abstract_deadline: '2026-02-28'
+        comment: Conference abstracts; extended from February 15
+        source: https://iah2026budapest.com/key-dates/
+  - year: 2027
+    date: September 20-24, 2027
+    place: Guadalajara, Mexico
+    link: https://www.iah2027mexico.org/
+    source: https://www.iah2027mexico.org/
+    checked: 2026-12-22
+    timezone: unstated
+    timeline:
+      - abstract_deadline: '2027-01-31'
+        comment: Abstract and GWi3m submissions

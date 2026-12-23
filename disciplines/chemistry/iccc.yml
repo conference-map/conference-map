@@ -1,0 +1,30 @@
+title: ICCC
+title_zh: 国际配位化学会议
+description: International Conference on Coordination Chemistry
+society: ICCC Organising Committee
+sub: CAT
+tier: 2
+link: https://iccc2028.com/
+past:
+  source: https://iccc2026.com/icccs-scandinavian-history/
+  places:
+    1962: Stockholm, Sweden
+    1953: Copenhagen, Denmark
+confs:
+  - year: 2026
+    date: June 28-July 3, 2026
+    place: ODEON, Odense, Denmark
+    link: https://iccc2026.com/
+    source: https://kemisamfundet.se/event/join-us-in-odense-for-the-46th-iccc-a-global-gathering-celebrating-coordination-chemistry/
+    timezone: unstated
+    timeline:
+      - abstract_deadline: '2026-05-17'
+        comment: Poster abstracts
+        source: https://iccc2026.com/important-dates/
+  # No submission deadline is listed at https://iccc2028.com/
+  - year: 2028
+    date: July 9-14, 2028
+    place: Dublin, Ireland
+    link: https://iccc2028.com/
+    source: https://iccc2028.com/
+    checked: 2026-12-22

@@ -1,0 +1,31 @@
+title: MACRO
+title_zh: 国际纯粹与应用化学联合会世界高分子大会
+description: IUPAC World Polymer Congress
+society: International Union of Pure and Applied Chemistry, Polymer Division
+sub: POLY
+tier: 1
+link: https://www.macro2028.org/
+past:
+  source: https://www.polymer.or.kr/e-book02/catImage/45/image/30-2-13.pdf#page=6
+  places:
+    2018: Cairns, Australia
+    2016: Istanbul, Turkey
+    2014: Chiang Mai, Thailand
+    2010: Glasgow, United Kingdom
+confs:
+  - year: 2026
+    date: July 28-31, 2026
+    place: Kuching, Malaysia
+    link: https://macro2026.org/
+    source: https://macro2026.org/
+  # The homepage places the poster deadline next to an inconsistent year. The Abstract page gives no date: https://macro2028.org/en/abstract/15
+  - year: 2028
+    date: August 28-31, 2028
+    place: Strasbourg, France
+    link: https://www.macro2028.org/en/home/14
+    source: https://www.macro2028.org/en/home/14
+    checked: 2026-12-22
+    timezone: unstated
+    timeline:
+      - abstract_deadline: '2028-03-30'
+        comment: Oral abstracts

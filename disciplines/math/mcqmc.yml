@@ -1,0 +1,41 @@
+title: MCQMC
+title_zh: 科学计算中的蒙特卡洛与拟蒙特卡洛方法国际会议
+description: International Conference on Monte Carlo and Quasi-Monte Carlo Methods in Scientific Computing
+society: MCQMC Steering Committee
+sub: APPL
+tier: 2
+link: https://maths.ed.ac.uk/events/mcqmc-2026
+past:
+  source: https://maths.ed.ac.uk/events/mcqmc-2026/other-mcqmcs
+  places:
+    2024: Waterloo, Ontario, Canada
+    2022: Linz, Austria
+    2020: {place: Online, source: https://www.ricam.oeaw.ac.at/events/conferences/mcqmc2022/schedule/MCQMC2022_book_final_version.pdf}
+    2018: Rennes, France
+    2016: Stanford, California, USA
+    2014: Leuven, Belgium
+    2012: Sydney, Australia
+    2010: Warsaw, Poland
+    2008: Montréal, Quebec, Canada
+    2006: Ulm, Germany
+confs:
+  - year: 2026
+    date: June 8-12, 2026
+    place: University of Edinburgh, Edinburgh, United Kingdom
+    link: https://maths.ed.ac.uk/events/mcqmc-2026
+    source: https://maths.ed.ac.uk/sites/default/files/2026-06/Final%20Arrangement%20Details.pdf
+    timezone: unstated
+    timeline:
+      - abstract_deadline: '2026-02-23'
+        comment: Contributed talks
+        source: https://maths.ed.ac.uk/events/mcqmc-2026
+  - year: 2028
+    date: September 25-29, 2028
+    place: TU Chemnitz, Chemnitz, Germany
+    link: https://www.chemnitz-am.de/mcqmc2028/
+    source: https://www.chemnitz-am.de/mcqmc2028/
+    checked: 2026-12-22
+    timezone: unstated
+    timeline:
+      - abstract_deadline: '2028-05-15'
+        comment: Talk abstracts

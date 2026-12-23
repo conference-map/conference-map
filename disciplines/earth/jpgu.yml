@@ -6,6 +6,11 @@ society: Japan Geoscience Union
 sub: GEN
 tier: 2
 link: https://www.jpgu.org/en/
+past:
+  places:
+    2025: {place: "Chiba, Japan", source: https://www.jpgu.org/meeting_e2025/about.php}
+    2024: {place: "Chiba, Japan", source: https://www.jpgu.org/meeting_e2024/about.php}
+    2020: {place: "Online", source: https://www.jpgu.org/en/meeting/}
 confs:
   - year: 2026
     date: May 24-29, 2026

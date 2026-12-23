@@ -1,0 +1,34 @@
+title: GSA Annual Scientific Meeting
+title_zh: 美国老年学会年度科学会议
+description: Gerontological Society of America Annual Scientific Meeting
+society: Gerontological Society of America
+sub: PUB
+tier: 2
+link: https://www.geron.org/news-events/calendar-of-events
+confs:
+  - year: 2026
+    date: November 4-7, 2026
+    place: National Harbor, Maryland, USA
+    link: https://www.gsa2026.org/
+    source: https://www.gsa2026.org/Portals/GSA26/GSA%202026%20Files/2026_GSA_Submission%20Planning%20Guide%202.19.pdf#page=1
+    timezone: America/New_York
+    timeline:
+      - abstract_deadline: '2026-03-05 23:59:00'
+        comment: Regular abstracts
+      - abstract_deadline: '2026-08-13 23:59:00'
+        comment: Late-breaking posters and papers; the planning guide lists August 13
+        source: https://www.gsa2026.org/Portals/GSA26/GSA%202026%20Files/2026_GSA_Abstracts_Late%20Breaking%20Submission%20Planning%20Guide.pdf
+  # No abstract deadline listed on https://www.geron.org/news-events/calendar-of-events
+  - year: 2027
+    date: November 3-6, 2027
+    place: Phoenix, Arizona, USA
+    link: https://www.geron.org/news-events/calendar-of-events
+    source: https://www.geron.org/news-events/calendar-of-events
+    checked: 2026-12-22
+  # No abstract deadline listed on https://www.geron.org/news-events/calendar-of-events
+  - year: 2028
+    date: November 1-4, 2028
+    place: Charlotte, North Carolina, USA
+    link: https://www.geron.org/news-events/calendar-of-events
+    source: https://www.geron.org/news-events/calendar-of-events
+    checked: 2026-12-22

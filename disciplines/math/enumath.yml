@@ -1,0 +1,32 @@
+title: ENUMATH
+title_zh: 欧洲数值数学与前沿应用会议
+description: European Conference on Numerical Mathematics and Advanced Applications
+society: Department of Mathematics, University of Padova
+sub: APPL
+tier: 2
+link: https://www.enumath2027.eu/home
+past:
+  source: https://www.enumath2027.eu/home
+  places:
+    2025: Heidelberg, Germany
+    2023: Lisbon, Portugal
+    2019: Egmond aan Zee, Netherlands
+    2017: Bergen, Norway
+    2015: Ankara, Türkiye
+    2013: Lausanne, Switzerland
+    2011: Leicester, United Kingdom
+    2009: Uppsala, Sweden
+    2007: Graz, Austria
+    2005: Santiago de Compostela, Spain
+confs:
+  - year: 2027
+    date: August 30-September 3, 2027
+    place: University of Padova, Padova, Italy
+    link: https://www.enumath2027.eu/home
+    source: https://www.enumath2027.eu/home
+    checked: 2026-12-22
+    timezone: unstated
+    timeline:
+      - abstract_deadline: '2027-04-02'
+        comment: Talk and poster abstracts
+        source: https://www.enumath2027.eu/important-dates

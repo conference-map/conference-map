@@ -1,0 +1,35 @@
+title: IAU General Assembly
+title_zh: 国际天文学联合会大会
+description: General Assembly of the International Astronomical Union
+society: International Astronomical Union
+sub: ASTRO
+tier: 1
+link: https://www.iau.org/Iau/Iau/Science/Scientific-Meetings/General-Assemblies.aspx
+past:
+  source: https://iau.org/DivisionD/DivisionD/Meetings.aspx
+  places:
+    2022: Busan, South Korea
+    2018: Vienna, Austria
+    2015: Honolulu, Hawaii, USA
+confs:
+  - year: 2027
+    date: August 10-19, 2027
+    place: Auditorium Parco della Musica Ennio Morricone, Rome, Italy
+    link: https://iaurome2027.org/
+    source: https://iau.org/Iau/News/Ann2026/GA2027-registration-open.aspx
+    checked: 2026-12-22
+    timezone: CET
+    timeline:
+      - abstract_deadline: '2027-01-15 23:59:00'
+        comment: Talk and poster abstracts
+        source: https://iaurome2027.org/call-for-contributions/
+      - abstract_deadline: '2027-06-16 23:59:00'
+        comment: Late posters
+        source: https://iaurome2027.org/call-for-contributions/
+  # The IAU General Assemblies page and the SOCHIAS host page give no submission deadlines.
+  - year: 2030
+    date: TBD
+    place: Santiago, Chile
+    link: https://sochias.cl/iaugeneralasembly2030/
+    source: https://www.iau.org/Iau/Iau/Science/Scientific-Meetings/General-Assemblies.aspx
+    checked: 2026-12-22

@@ -5,6 +5,19 @@ society: Geological Society of America
 sub: GEO
 tier: 1
 link: https://connects.geosociety.org/
+past:
+  source: https://my.geosociety.org/GSA/Events/Abstracts.aspx
+  places:
+    2025: San Antonio, Texas, USA
+    2024: Anaheim, California, USA
+    2023: Pittsburgh, Pennsylvania, USA
+    2022: Denver, Colorado, USA
+    2021: Portland, Oregon, USA
+    2020: Online
+    2019: Phoenix, Arizona, USA
+    2018: Indianapolis, Indiana, USA
+    2017: Seattle, Washington, USA
+    2016: Denver, Colorado, USA
 confs:
   - year: 2026
     date: October 11-14, 2026
@@ -14,17 +27,15 @@ confs:
   - year: 2027
     date: October 17-20, 2027
     place: Montréal, Quebec, Canada
-    link: https://connects.geosociety.org/future-meetings
-    source: https://connects.geosociety.org/future-meetings
+    link: https://connects.geosociety.org/
+    source: https://connects.geosociety.org/
     checked: 2026-12-22
     timezone: unstated
     timeline:
       - abstract_deadline: '2027-05-18'
         comment: Early decision abstracts
-        source: https://connects.geosociety.org/
       - abstract_deadline: '2027-08-05'
         comment: Regular abstracts
-        source: https://connects.geosociety.org/
   - year: 2028
     date: October 8-11, 2028
     place: Portland, Oregon, USA

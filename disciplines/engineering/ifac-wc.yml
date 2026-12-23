@@ -1,0 +1,48 @@
+title: IFAC World Congress
+title_zh: 国际自动控制联合会世界大会
+description: IFAC World Congress
+society: International Federation of Automatic Control
+sub: CTRL
+tier: 1
+link: https://ifac-control.org/conferences/ifac-congresses/
+past:
+  source: https://ifac2026.org/pages/IFACWorldCongress.html
+  places:
+    2023: Yokohama, Japan
+    2020: {place: Online, source: https://www.ifac2020.org/}
+    2017: Toulouse, France
+    2014: Cape Town, South Africa
+    2011: Milan, Italy
+    2008: Seoul, South Korea
+    2005: Prague, Czech Republic
+    2002: Barcelona, Spain
+    1999: Beijing, China
+    1996: San Francisco, California, USA
+confs:
+  - year: 2026
+    date: August 23-28, 2026
+    place: Busan, South Korea
+    link: https://ifac2026.org/
+    source: https://ifac2026.org/pages/IFACWorldCongress.html
+    timezone: unstated
+    timeline:
+      - deadline: '2025-12-05'
+        comment: Regular, survey and demonstration papers
+        source: https://ifac2026.org/pages/ImportantDates.html
+      - deadline: '2026-02-28'
+        comment: Late-breaking, discussion, dissemination and tutorial papers
+        source: https://ifac2026.org/pages/ImportantDates.html
+  # IFAC's 24th World Congress announcement gives no submission deadlines.
+  - year: 2029
+    date: July 8-13, 2029
+    place: RAI Amsterdam Convention Centre, Amsterdam, Netherlands
+    link: https://conferences.ifac-control.org/wc2029/
+    source: https://ifac-control.org/conferences/24th-ifac-world-congress/
+    checked: 2026-12-22
+  # IFAC Congresses lists the 2032 host city without dates or submission deadlines.
+  - year: 2032
+    date: TBD
+    place: Honolulu, Hawaii, USA
+    link: https://ifac-control.org/conferences/ifac-congresses/
+    source: https://ifac-control.org/conferences/ifac-congresses/
+    checked: 2026-12-22

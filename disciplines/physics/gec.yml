@@ -1,0 +1,37 @@
+title: GEC
+title_zh: 气体电子学会议
+description: Gaseous Electronics Conference
+society: American Physical Society
+sub: PLASMA
+tier: 2
+link: https://apsgec.org/main/
+past:
+  source: https://apsgec.org/main/conferences.php
+  places:
+    2025: Seoul, South Korea
+    2024: San Diego, California, USA
+    2023: Ann Arbor, Michigan, USA
+    2022: Sendai, Japan
+    2021: Huntsville, Alabama, USA
+    2020: Online
+    2019: College Station, Texas, USA
+    2018: Portland, Oregon, USA
+    2017: Pittsburgh, Pennsylvania, USA
+    2016: Bochum, Germany
+confs:
+  - year: 2026
+    date: November 2-6, 2026
+    place: Hilton Chicago, Chicago, Illinois, USA
+    link: https://apsgec.org/gec2026/
+    source: https://apsgec.org/gec2026/
+    timezone: unstated
+    timeline:
+      - abstract_deadline: '2026-07-29'
+        comment: Contributed abstracts
+  # The GEC site names only Lisbon. Minutes of APS DBIO (March 2026) give October 18-22, but their date for DPP 2027 has changed since.
+  - year: 2027
+    date: TBD
+    place: Lisbon, Portugal
+    link: https://apsgec.org/main/conferences.php
+    source: https://apsgec.org/main/conferences.php
+    checked: 2026-12-22

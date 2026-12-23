@@ -1,0 +1,31 @@
+title: EPS Plasma
+title_zh: 欧洲物理学会等离子体物理会议
+description: EPS Conference on Plasma Physics
+society: European Physical Society, Plasma Physics Division
+sub: PLASMA
+tier: 2
+link: https://plasma.ciemat.es/eps/
+confs:
+  # The 31 July proceedings deadline on the conference homepage was after the meeting.
+  - year: 2026
+    date: June 29-July 3, 2026
+    place: Edinburgh International Conference Centre, Edinburgh, UK
+    link: https://epsplasma2026.com/
+    source: https://epsplasma2026.com/
+    timezone: Europe/London
+    timeline:
+      - abstract_deadline: '2026-02-15 23:59:00'
+        comment: Contributed abstracts
+        source: https://epsplasma2026.com/wp-content/uploads/2025/12/EPS-Abstract-Submission-Guidance.pdf
+  - year: 2027
+    date: July 5-9, 2027
+    place: Lausanne, Switzerland
+    link: https://epsplasma2027.epfl.ch/
+    source: https://epsplasma2027.epfl.ch/
+    checked: 2026-12-22
+    timezone: unstated
+    timeline:
+      - abstract_deadline: '2027-02-11'
+        comment: Regular abstracts
+      - abstract_deadline: '2027-04-30'
+        comment: Postdeadline abstracts

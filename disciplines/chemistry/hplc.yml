@@ -1,0 +1,57 @@
+title: HPLC
+title_zh: 国际高效液相分离及相关技术研讨会
+description: International Symposium on High Performance Liquid Phase Separations and Related Techniques
+society: HPLC Permanent Scientific Committee
+sub: ANAL
+tier: 2
+link: https://hplc2027.com/conference-history/
+past:
+  source: https://hplc2027.com/conference-history/
+  places:
+    2025: Bruges, Belgium
+    2024: Denver, Colorado, USA; Dalian, China
+    2023: Düsseldorf, Germany
+    2022: San Diego, California, USA
+    2019: Milan, Italy; Kyoto, Japan
+    2018: Washington, D.C., USA
+    2017: Prague, Czech Republic; Jeju Island, South Korea
+confs:
+  - year: 2026
+    date: June 6-11, 2026
+    place: Indianapolis, Indiana, USA
+    link: https://hplc2026-symposium.org/
+    source: https://hplc2026-symposium.org/
+    timezone: unstated
+    timeline:
+      - abstract_deadline: '2026-01-25'
+        comment: Oral abstracts
+        source: https://hplc2026-symposium.org/authors/call-for-abstracts/
+      - abstract_deadline: '2026-03-30'
+        comment: Poster abstracts
+        source: https://hplc2026-symposium.org/authors/call-for-abstracts/
+  - year: 2027
+    date: June 20-24, 2027
+    place: Innsbruck, Austria
+    link: https://hplc2027.com/
+    source: https://hplc2027.com/key-dates/
+    checked: 2026-12-22
+    timezone: unstated
+    timeline:
+      - abstract_deadline: '2027-01-22'
+        comment: Oral abstracts
+      - abstract_deadline: '2027-04-23'
+        comment: Poster abstracts
+  # The 57th symposium is a separate 2027 edition at Kyushu University, Fukuoka, Japan, November 8-11.
+  # No abstract deadline found on https://soyaku.phar.kyushu-u.ac.jp/HPLC2027/index.html (checked 2026-12-22).
+  - year: 2028
+    date: June 10-15, 2028
+    place: Las Vegas, Nevada, USA
+    link: https://hplc-symposium.org/2028
+    source: https://hplc-symposium.org/2028
+    checked: 2026-12-22
+    timezone: unstated
+    timeline:
+      - abstract_deadline: '2028-01-17'
+        comment: Oral abstracts
+      - abstract_deadline: '2028-04-03'
+        comment: Poster abstracts

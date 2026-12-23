@@ -1,0 +1,37 @@
+title: ESICM LIVES
+title_zh: 欧洲重症医学会年会
+description: European Society of Intensive Care Medicine Annual Congress
+society: European Society of Intensive Care Medicine
+sub: SURG
+tier: 2
+link: https://www.esicm.org/congresses-events/
+past:
+  source: https://www.esicm.org/congresses-events/
+  places:
+    2025: Munich, Germany
+    2024: Barcelona, Spain
+    2023: Milan, Italy
+    2022: Paris, France
+    2021: Online
+    2020: Online
+    2019: Berlin, Germany
+    2018: Paris, France
+    2017: Vienna, Austria
+confs:
+  - year: 2026
+    date: October 10-14, 2026
+    place: Lisbon, Portugal
+    link: https://www.esicm.org/events/39th-annual-congress-lisbon/
+    source: https://www.esicm.org/events/39th-annual-congress-lisbon/
+    timezone: unstated
+    timeline:
+      - abstract_deadline: '2026-04-22'
+        comment: Abstract submission
+  # The heading and ESICM events calendar give September 25-29. The welcome text says September 25-27.
+  # Abstracts: the congress page only says "Abstracts opening 12 January 2027 / 16 March 2027".
+  - year: 2027
+    date: September 25-29, 2027
+    place: Bella Center Copenhagen, Copenhagen, Denmark
+    link: https://www.esicm.org/events/40th-annual-congress-copenhagen/
+    source: https://www.esicm.org/events/40th-annual-congress-copenhagen/
+    checked: 2026-12-22

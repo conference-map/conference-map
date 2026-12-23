@@ -5,6 +5,11 @@ society: American Association of Geographers
 sub: RS
 tier: 1
 link: https://www.aag.org/all-events/
+past:
+  places:
+    2025: {place: "Detroit, Michigan, USA", source: https://www.aag.org/events/aag2025/}
+    2024: {place: "Honolulu, Hawaii, USA", source: https://www.aag.org/climate-change-and-carbon-emissions-at-the-aag/}
+    2023: {place: "Denver, Colorado, USA", source: https://www.aag.org/climate-change-and-carbon-emissions-at-the-aag/}
 confs:
   - year: 2026
     date: March 17-21, 2026

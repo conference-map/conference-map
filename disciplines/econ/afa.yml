@@ -5,6 +5,19 @@ society: American Finance Association
 sub: FIN
 tier: 1
 link: https://afajof.org/annual-meeting/
+past:
+  source: https://afajof.org/past-meetings/
+  places:
+    2026: Philadelphia, Pennsylvania, USA
+    2025: San Francisco, California, USA
+    2024: San Antonio, Texas, USA
+    2023: New Orleans, Louisiana, USA
+    2022: Online
+    2021: Online
+    2020: San Diego, California, USA
+    2019: Atlanta, Georgia, USA
+    2018: Philadelphia, Pennsylvania, USA
+    2017: Chicago, Illinois, USA
 confs:
   - year: 2027
     date: January 3-5, 2027

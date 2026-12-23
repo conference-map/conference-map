@@ -5,6 +5,19 @@ society: Society of Environmental Toxicology and Chemistry
 sub: ECO
 tier: 2
 link: https://www.setac.org/discover-events/global-meetings.html
+past:
+  source: https://www.setac.org/career-development/awards-and-grants/hall-of-fame/past-europe-award-winners.html
+  places:
+    2025: Vienna, Austria
+    2024: Seville, Spain
+    2023: Dublin, Ireland
+    2022: Copenhagen, Denmark
+    2021: Online
+    2020: Online
+    2019: Helsinki, Finland
+    2018: Rome, Italy
+    2017: Brussels, Belgium
+    2016: Nantes, France
 confs:
   - year: 2026
     date: May 17-21, 2026

@@ -5,6 +5,19 @@ society: American Accounting Association
 sub: ACC
 tier: 1
 link: https://aaahq.org/Meetings/Annual-Meeting
+past:
+  source: https://aaahq.org/Meetings/Archive
+  places:
+    2026: {place: "Las Vegas, Nevada, USA", source: https://aaahq.org/Meetings/2026/AAA-Global-Connect}
+    2025: Chicago, Illinois, USA
+    2024: Washington, DC, USA
+    2023: Denver, Colorado, USA
+    2022: San Diego, California, USA
+    2021: Online
+    2020: Online
+    2019: San Francisco, California, USA
+    2018: Washington, DC, USA
+    2017: San Diego, California, USA
 confs:
   - year: 2027
     date: August 2-4, 2027
@@ -19,9 +32,7 @@ confs:
       - deadline: '2027-02-08'
         comment: The Accounting Review early-stage papers
       - abstract_deadline: '2027-03-10'
-        comment: Effective Learning Strategies poster proposals
-      - abstract_deadline: '2027-03-10'
-        comment: Emerging and innovative research abstracts
+        comment: Effective Learning Strategies poster proposals, emerging and innovative research abstracts
   - year: 2028
     date: August 7-9, 2028
     place: Hilton Anaheim and Anaheim Marriott, Anaheim, California, USA

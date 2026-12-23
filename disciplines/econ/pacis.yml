@@ -5,6 +5,19 @@ society: Association for Information Systems
 sub: IS
 tier: 2
 link: https://aisnet.org/conferences/pacis/
+past:
+  source: https://aisnet.org/conferences/pacis/
+  places:
+    2026: {place: "Jakarta, Indonesia", source: "https://aisnet.org/event/pacis-2026/"}
+    2025: Kuala Lumpur, Malaysia
+    2024: Ho Chi Minh City, Vietnam
+    2023: Nanchang, China
+    2022: Online
+    2021: Online
+    2020: Online
+    2019: Xi'an, China
+    2018: {place: "Yokohama, Japan", source: "https://aisel.aisnet.org/pacis2018/"}
+    2017: Langkawi, Malaysia
 confs:
   - year: 2027
     date: July 5-9, 2027

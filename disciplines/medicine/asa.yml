@@ -1,0 +1,34 @@
+title: ANESTHESIOLOGY
+title_zh: 美国麻醉医师学会年会
+description: American Society of Anesthesiologists Annual Meeting
+society: American Society of Anesthesiologists
+sub: SURG
+tier: 1
+link: https://www.asahq.org/annualmeeting
+confs:
+  - year: 2026
+    date: October 16-20, 2026
+    place: San Diego, California, USA
+    link: https://posters.asahq.org/asa/
+    source: https://posters.asahq.org/asa/
+  - year: 2027
+    date: October 15-19, 2027
+    place: Boston, Massachusetts, USA
+    link: https://www.asahq.org/annualmeeting
+    source: https://sitecore-prod-scus-001-89790f-cd.azurewebsites.net/annualmeeting/attend/futuredates
+    checked: 2026-12-22
+    timezone: unstated
+    timeline:
+      - abstract_deadline: '2027-03-30'
+        comment: Scientific abstracts, scientific and educational exhibits
+        source: https://www.asahq.org/annualmeeting/education/submissions/
+      - abstract_deadline: '2027-04-27'
+        comment: Medically challenging cases and quality improvement projects
+        source: https://www.asahq.org/annualmeeting/education/submissions/
+  # No submission deadlines listed on https://sitecore-prod-scus-001-89790f-cd.azurewebsites.net/annualmeeting/attend/futuredates
+  - year: 2028
+    date: October 20-24, 2028
+    place: Chicago, Illinois, USA
+    link: https://www.asahq.org/annualmeeting
+    source: https://sitecore-prod-scus-001-89790f-cd.azurewebsites.net/annualmeeting/attend/futuredates
+    checked: 2026-12-22

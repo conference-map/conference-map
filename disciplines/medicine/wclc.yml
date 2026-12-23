@@ -1,0 +1,54 @@
+title: WCLC
+title_zh: 世界肺癌大会
+description: IASLC World Conference on Lung Cancer
+society: International Association for the Study of Lung Cancer
+sub: ONC
+tier: 2
+link: https://wclc.iaslc.org/
+past:
+  source: https://www.iaslc.org/file/12213/download?token=IS78bMNe#page=23
+  places:
+    2025: {place: "Barcelona, Spain", source: https://wclc.iaslc.org/archive-wclc-2025-preview/}
+    2024: San Diego, California, USA
+    2023: Singapore
+    2022: Vienna, Austria
+    2021: Online
+    2020: Online
+    2019: Barcelona, Spain
+    2018: Toronto, Ontario, Canada
+    2017: Yokohama, Japan
+    2016: Vienna, Austria
+confs:
+  # The meeting program and submission guidelines start September 12; the retrospective lists September 11.
+  - year: 2026
+    date: September 12-15, 2026
+    place: COEX Convention & Exhibition Center, Seoul, South Korea
+    link: https://meetingsapp.iaslc.org/
+    source: https://meetingsapp.iaslc.org/
+    timezone: America/Phoenix
+    timeline:
+      - abstract_deadline: '2026-04-01 23:59:00'
+        comment: Regular abstracts
+        source: https://wclc.iaslc.org/wp-content/uploads/2026/01/WCLC2026-Abstract-Submission-Guidelines-External.pdf#page=2
+      - abstract_deadline: '2026-08-05 23:59:00'
+        comment: Late-breaking abstracts
+        source: https://wclc.iaslc.org/wp-content/uploads/2026/01/WCLC2026-Abstract-Submission-Guidelines-External.pdf#page=2
+  - year: 2027
+    date: September 11-14, 2027
+    place: Denver, Colorado, USA
+    link: https://wclc.iaslc.org/
+    source: https://wclc.iaslc.org/important-dates/
+    checked: 2026-12-22
+    timezone: unstated
+    timeline:
+      - abstract_deadline: '2027-04-02'
+        comment: Regular abstracts and late-breaking notices of intent
+      - abstract_deadline: '2027-08-04'
+        comment: Late-breaking abstracts
+  # No 2028 abstract deadlines are listed at https://www.iaslc.org/iaslc-news/press-release/iaslc-names-co-chairs-2028-world-conference-lung-cancer-copenhagen
+  - year: 2028
+    date: September 9-12, 2028
+    place: Copenhagen, Denmark
+    link: https://wclc.iaslc.org/
+    source: https://www.iaslc.org/iaslc-news/press-release/iaslc-names-co-chairs-2028-world-conference-lung-cancer-copenhagen
+    checked: 2026-12-22

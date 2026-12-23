@@ -1,0 +1,53 @@
+title: MRS Spring Meeting
+title_zh: 美国材料研究学会春季会议
+description: Materials Research Society Spring Meeting & Exhibit
+society: Materials Research Society
+sub: MAT
+tier: 1
+link: https://www.mrs.org/meetings-events/annual-meetings
+past:
+  source: https://www.mrs.org/meetings-events/annual-meetings/archive/1
+  places:
+    2025: Seattle, Washington, USA
+    2024: Seattle, Washington, USA
+    2023: San Francisco, California, USA
+    2022: Honolulu, Hawaii, USA
+    2021: Online
+    2020: Online
+    2019: Phoenix, Arizona, USA
+    2018: Phoenix, Arizona, USA
+    2017: Phoenix, Arizona, USA
+    2016: Phoenix, Arizona, USA
+confs:
+  - year: 2026
+    date: April 26-May 1, 2026
+    place: Honolulu, Hawaii, USA
+    link: https://www.mrs.org/meetings-events/annual-meetings/2026-mrs-spring-meeting-exhibit
+    source: https://www.mrs.org/docs/default-source/meetings-events/symposium-organizer-handbooks/2026-mrs-spring-meeting-symposium-organizer-handbook.pdf
+    timezone: America/New_York
+    timeline:
+      - abstract_deadline: '2025-10-16 23:59:00'
+        comment: Regular abstracts
+        source: https://www.mrs.org/docs/default-source/meetings-events/symposium-organizer-handbooks/2026-mrs-spring-meeting-symposium-organizer-handbook.pdf#page=9
+      - abstract_deadline: '2026-01-08 23:59:00'
+        comment: Breaking News abstracts
+        source: https://www.mrs.org/docs/default-source/meetings-events/symposium-organizer-handbooks/2026-mrs-spring-meeting-symposium-organizer-handbook.pdf#page=10
+  # The edition's Call for Abstracts page gives no verified Breaking News deadline.
+  - year: 2027
+    date: April 5-9, 2027
+    place: Seattle, Washington, USA
+    link: https://www.mrs.org/meetings-events/annual-meetings/2027-mrs-spring-meeting-exhibit
+    source: https://www.mrs.org/meetings-events/annual-meetings/2027-mrs-spring-meeting-exhibit
+    checked: 2026-12-22
+    timezone: America/New_York
+    timeline:
+      - abstract_deadline: '2026-10-14 23:59:00'
+        comment: Regular abstracts; the submission schedule gives October 14, while the closing notice says October 15
+        source: https://www.mrs.org/meetings-events/annual-meetings/2027-mrs-spring-meeting-exhibit/call-for-abstracts
+  # The MRS Annual Meetings page lists the meeting without an abstract deadline.
+  - year: 2028
+    date: March 27-31, 2028
+    place: Vancouver, British Columbia, Canada
+    link: https://www.mrs.org/meetings-events/annual-meetings
+    source: https://www.mrs.org/meetings-events/annual-meetings
+    checked: 2026-12-22

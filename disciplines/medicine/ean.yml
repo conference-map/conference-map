@@ -1,0 +1,54 @@
+title: EAN Congress
+title_zh: 欧洲神经病学学会大会
+description: Congress of the European Academy of Neurology
+society: European Academy of Neurology
+sub: NEURO
+tier: 2
+link: https://www.ean.org/meet/congresses
+past:
+  source: https://www.ean.org/meet/congresses/history
+  places:
+    2025: Helsinki, Finland
+    2024: Helsinki, Finland
+    2023: Budapest, Hungary
+    2021: Online
+    2020: Online
+    2019: Oslo, Norway
+    2018: Lisbon, Portugal
+    2017: Amsterdam, Netherlands
+    2016: Copenhagen, Denmark
+confs:
+  - year: 2026
+    date: June 27-30, 2026
+    place: Geneva, Switzerland
+    link: https://www.ean.org/congress2026
+    source: https://www.ean.org/meet/congresses/history
+    timezone: Europe/Zurich
+    timeline:
+      - abstract_deadline: '2026-01-28 23:59:00'
+        comment: Regular abstracts; extended from 2026-01-15
+        source: https://www.ean.org/congress2026/abstracts/public-submission/public-submission-instructions
+      - abstract_deadline: '2026-05-27 23:59:00'
+        comment: Late-breaking abstracts
+        source: https://www.ean.org/congress2026/abstracts/public-submission/public-submission-instructions
+  - year: 2027
+    date: June 12-15, 2027
+    place: Gothenburg, Sweden
+    link: https://www.ean.org/congress2027
+    source: https://www.ean.org/meet/congresses/future-congresses
+    checked: 2026-12-22
+    timezone: Europe/Stockholm
+    timeline:
+      - abstract_deadline: '2027-01-14 23:59:00'
+        comment: Regular abstracts
+        source: https://www.ean.org/congress2027/abstracts/public-submission-instructions
+      - abstract_deadline: '2027-05-05 23:59:00'
+        comment: Late-breaking abstracts
+        source: https://www.ean.org/congress2027/abstracts/public-submission-instructions
+  # No submission deadline listed on https://www.ean.org/meet/congresses/ean-congress-2028-rotterdam
+  - year: 2028
+    date: June 17-20, 2028
+    place: Rotterdam, Netherlands
+    link: https://www.ean.org/meet/congresses/ean-congress-2028-rotterdam
+    source: https://www.ean.org/meet/congresses/future-congresses
+    checked: 2026-12-22

@@ -1,0 +1,34 @@
+title: ECCE & ECAB
+title_zh: 欧洲化学工程大会暨欧洲应用生物技术大会
+description: European Congress of Chemical Engineering and European Congress of Applied Biotechnology
+society: European Federation of Chemical Engineering and European Society of Biochemical Engineering Sciences
+sub: CHEM
+tier: 2
+link: https://efce.info/Events/ECCEs-p-2464.html
+past:
+  source: https://esbes.org/Activities/European%2BCongress%2Bof%2BApplied%2BBiotechnology%2B(ECAB).html
+  places:
+    2025: {place: "Lisbon, Portugal", source: https://efce.info/Events/ECCEs-p-2464.html}
+    2023: Berlin, Germany
+    2021: Online
+    2019: Florence, Italy
+    2017: Barcelona, Spain
+    2015: Nice, France
+    2013: The Hague, Netherlands
+    2011: Berlin, Germany
+confs:
+  # The edition website and official call give September 13 as the start; the EFCE series listing gives September 12.
+  - year: 2027
+    date: September 13-16, 2027
+    place: Edinburgh, United Kingdom
+    link: https://www.ecce-ecab2027.org/
+    source: https://www.ecce-ecab2027.org/
+    checked: 2026-12-22
+    timezone: unstated
+    timeline:
+      - abstract_deadline: '2027-01-25'
+        comment: Regular abstracts
+        source: https://efce.info/efce_media/Downloads/Events/ECCE%2BECAB%2B2027%2BCall%2Bfor%2BPapers%2BOfficial.pdf
+      - abstract_deadline: '2027-07-30'
+        comment: Poster submissions
+        source: https://efce.info/efce_media/Downloads/Events/ECCE%2BECAB%2B2027%2BCall%2Bfor%2BPapers%2BOfficial.pdf

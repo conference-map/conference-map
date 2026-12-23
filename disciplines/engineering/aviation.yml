@@ -1,0 +1,47 @@
+title: AIAA AVIATION Forum
+title_zh: 美国航空航天学会航空论坛
+description: AIAA Aviation and Aeronautics Forum and Exposition
+society: American Institute of Aeronautics and Astronautics
+sub: AERO
+tier: 2
+link: https://aviation.aiaa.org/
+past:
+  source: https://aviation.aiaa.org/about/past-forums/
+  places:
+    2025: Las Vegas, Nevada, USA
+    2024: Las Vegas, Nevada, USA
+    2023: San Diego, California, USA
+    2022: Chicago, Illinois, USA
+    2021: Online
+    2020: Online
+    2019: Dallas, Texas, USA
+    2018: Atlanta, Georgia, USA
+    2017: Denver, Colorado, USA
+    2016: Washington, D.C., USA
+confs:
+  - year: 2026
+    date: June 8-12, 2026
+    place: San Diego, California, USA
+    link: https://aviation.aiaa.org/about/past-forums/
+    source: https://aviation.aiaa.org/about/past-forums/
+  - year: 2027
+    date: June 7-11, 2027
+    place: Manchester Grand Hyatt, San Diego, California, USA
+    link: https://aviation.aiaa.org/
+    source: https://aviation.aiaa.org/registration/faq/
+    checked: 2026-12-22
+    timezone: America/New_York
+    timeline:
+      - abstract_deadline: '2026-11-12 20:00:00'
+        comment: Regular abstracts
+        source: https://aviation.aiaa.org/call-for-content/call-for-papers/abstract-submission-process-requirements/
+      - deadline: '2027-05-04 20:00:00'
+        comment: Full manuscripts
+        source: https://aviation.aiaa.org/call-for-content/call-for-papers/abstract-submission-process-requirements/
+  # The AIAA Events listing for AVIATION Forum 2028 gives no submission deadline.
+  - year: 2028
+    date: June 5-9, 2028
+    place: Manchester Grand Hyatt, San Diego, California, USA
+    link: https://aviation.aiaa.org/
+    source: https://aiaa.org/events-learning/events/
+    checked: 2026-12-22

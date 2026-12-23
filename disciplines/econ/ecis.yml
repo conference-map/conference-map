@@ -5,6 +5,19 @@ society: Association for Information Systems
 sub: IS
 tier: 2
 link: https://aisnet.org/conferences/ecis/
+past:
+  source: https://aisnet.org/conferences/ecis/
+  places:
+    2026: {place: "Milan, Italy", source: https://aisnet.org/event/ecis-2026/}
+    2025: Amman, Jordan
+    2024: Paphos, Cyprus
+    2023: Kristiansand, Norway
+    2022: Timisoara, Romania
+    2021: Online
+    2020: Online
+    2019: Stockholm, Sweden
+    2018: Portsmouth, United Kingdom
+    2017: Guimaraes, Portugal
 confs:
   - year: 2027
     date: May 24-26, 2027

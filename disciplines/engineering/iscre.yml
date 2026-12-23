@@ -1,0 +1,34 @@
+title: ISCRE
+title_zh: 国际化学反应工程研讨会
+description: International Symposium on Chemical Reaction Engineering
+society: International Symposia on Chemical Reaction Engineering
+sub: CHEM
+tier: 2
+link: https://www.iscre.org/
+past:
+  source: https://www.iscre.org/past-symposia/
+  places:
+    2018: Florence, Italy
+    2016: Minneapolis, Minnesota, USA
+    2012: Maastricht, Netherlands
+    2010: Philadelphia, Pennsylvania, USA
+    2008: Kyoto, Japan
+    2004: Chicago, Illinois, USA
+confs:
+  - year: 2026
+    date: May 10-13, 2026
+    place: COEX, Seoul, South Korea
+    link: https://iscre29.org/
+    source: https://iscre29.org/info/welcome
+    timezone: unstated
+    timeline:
+      - abstract_deadline: '2026-02-07'
+        comment: Regular abstracts
+        source: https://iscre29.org/abstract/guideline
+  # The ISCRE30 announcement on the ISCRE homepage gives no submission deadline.
+  - year: 2028
+    date: June 11-14, 2028
+    place: Toronto, Ontario, Canada
+    link: https://www.iscre.org/
+    source: https://www.iscre.org/
+    checked: 2026-12-22

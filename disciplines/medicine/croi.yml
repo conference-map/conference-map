@@ -1,0 +1,25 @@
+title: CROI
+title_zh: 逆转录病毒和机会性感染大会
+description: Conference on Retroviruses and Opportunistic Infections
+society: CROI Foundation and International Antiviral Society-USA
+sub: INF
+tier: 1
+link: https://www.croiconference.org/
+confs:
+  - year: 2026
+    date: February 22-25, 2026
+    place: Denver, Colorado, USA
+    link: https://www.croiconference.org/croi-2026-resources/
+    source: https://www.croiconference.org/croi-2026-resources/
+  - year: 2027
+    date: March 21-24, 2027
+    place: San Diego, California, USA
+    link: https://www.croiconference.org/
+    source: https://www.croiconference.org/about/croi-2027-preliminary-important-dates-and-deadlines/
+    checked: 2026-12-22
+    timezone: America/Los_Angeles
+    timeline:
+      - abstract_deadline: '2026-10-01 17:00:00'
+        comment: General abstracts
+      - abstract_deadline: '2027-01-19 17:00:00'
+        comment: Late-breaking abstracts

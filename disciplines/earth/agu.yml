@@ -7,6 +7,10 @@ society: American Geophysical Union
 sub: GEN
 tier: 1
 link: https://www.agu.org/annual-meeting
+past:
+  places:
+    2025: {place: "New Orleans, Louisiana, USA", source: https://www.agu.org/meetings}
+    2024: {place: "Washington, DC, USA", source: https://www.agu.org/annual-meeting-2024}
 confs:
   - year: 2026
     date: December 7-11, 2026

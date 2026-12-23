@@ -1,0 +1,47 @@
+title: TMS Annual Meeting
+title_zh: 美国矿物、金属与材料学会年会暨展览会
+description: TMS Annual Meeting & Exhibition
+society: The Minerals, Metals & Materials Society
+sub: MAT
+tier: 1
+link: https://www.tms.org/AnnualMeeting/AnnualMeeting/Home.aspx
+past:
+  source: https://www.tms.org/AnnualMeeting/AnnualMeeting/Home.aspx
+  places:
+    2025: Las Vegas, Nevada, USA
+    2024: Orlando, Florida, USA
+    2023: San Diego, California, USA
+    2022: Anaheim, California, USA
+    2021: Online
+    2020: San Diego, California, USA
+    2019: San Antonio, Texas, USA
+    2018: Phoenix, Arizona, USA
+confs:
+  - year: 2026
+    date: March 15-19, 2026
+    place: San Diego, California, USA
+    link: https://www.tms.org/TMS2026/TMS2026/Default.aspx
+    source: https://www.tms.org/AnnualMeeting/AnnualMeeting/Home.aspx
+    timezone: unstated
+    timeline:
+      - abstract_deadline: '2025-07-01'
+        comment: Oral and poster abstracts
+        source: https://www.tms.org/TMS2026/TMS2026/Attendee-Toolbox/Frequently_Asked_Questions.aspx
+  - year: 2027
+    date: March 14-18, 2027
+    place: Orlando World Center Marriott, Orlando, Florida, USA
+    link: https://www.tms.org/AnnualMeeting/TMS2027
+    source: https://www.tms.org/AnnualMeeting/TMS2027
+    checked: 2026-12-22
+    timezone: unstated
+    timeline:
+      - abstract_deadline: '2026-07-01'
+        comment: Oral and poster abstracts
+        source: https://www.tms.org/TMS2027/TMS2027/Attendee-Toolbox/Frequently_Asked_Questions.aspx
+  # The TMS 2028 homepage lists the call opening in May 2027 without a closing date.
+  - year: 2028
+    date: March 12-16, 2028
+    place: MGM Grand Las Vegas Hotel & Convention Center, Las Vegas, Nevada, USA
+    link: https://www.tms.org/TMS2028/TMS2028/Default.aspx
+    source: https://www.tms.org/TMS2028/TMS2028/Default.aspx
+    checked: 2026-12-22

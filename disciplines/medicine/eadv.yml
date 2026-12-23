@@ -1,0 +1,48 @@
+title: EADV Congress
+title_zh: 欧洲皮肤病与性病学会大会
+description: European Academy of Dermatology and Venereology Congress
+society: European Academy of Dermatology and Venereology
+sub: EYE
+tier: 2
+link: https://eadv.org/congress/
+past:
+  source: https://eadv.org/events/
+  places:
+    2025: Paris, France
+    2024: Amsterdam, Netherlands
+    2023: Berlin, Germany
+    2022: Milan, Italy
+    2021: Online
+    2020: Online
+    2019: Madrid, Spain
+    2018: Paris, France
+    2017: Geneva, Switzerland
+    2016: Vienna, Austria
+confs:
+  - year: 2026
+    date: September 30-October 3, 2026
+    place: Vienna, Austria
+    link: https://eadv.org/events/calendar/congress-2026-vienna/
+    source: https://eadv.org/events/
+    timezone: unstated
+    timeline:
+      - abstract_deadline: '2026-05-14'
+        comment: Regular abstracts
+        source: https://eadv.org/congress/scientific-programme/abstracts/
+      - abstract_deadline: '2026-09-07'
+        comment: Late-breaking abstracts
+        source: https://eadv.org/congress/scientific-programme/late-breaking-abstracts/
+  # No abstract deadline listed on https://eadv.org/congress/scientific-programme/abstracts/ or https://eadv.org/congress/scientific-programme/late-breaking-abstracts/
+  - year: 2027
+    date: September 22-25, 2027
+    place: Amsterdam, Netherlands
+    link: https://eadv.org/congress/
+    source: https://eadv.org/events/
+    checked: 2026-12-22
+  # No abstract deadline listed on https://eadv.org/events/
+  - year: 2028
+    date: September 13-16, 2028
+    place: Paris, France
+    link: https://eadv.org/events/
+    source: https://eadv.org/events/
+    checked: 2026-12-22

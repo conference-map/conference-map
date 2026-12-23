@@ -1,0 +1,45 @@
+title: AAR & SBL Annual Meetings
+title_zh: 美国宗教学会与圣经文学学会年会
+description: American Academy of Religion and Society of Biblical Literature Annual Meetings
+society: American Academy of Religion and Society of Biblical Literature
+sub: HUM
+tier: 2
+link: https://www.sbl-site.org/meetings/annual-meeting/
+past:
+  source: https://aarweb.org/events/annual-meetings/future-dates/
+  places:
+    2025: Boston, Massachusetts, USA
+    2024: San Diego, California, USA
+    2023: San Antonio, Texas, USA
+    2022: Denver, Colorado, USA
+    2021: San Antonio, Texas, USA
+    2020: Online
+    2019: San Diego, California, USA
+    2018: Denver, Colorado, USA
+    2017: Boston, Massachusetts, USA
+    2016: San Antonio, Texas, USA
+confs:
+  - year: 2026
+    date: November 21-24, 2026
+    place: Denver, Colorado, USA
+    link: https://www.sbl-site.org/meetings/annual-meeting/
+    source: https://aarweb.org/events/annual-meetings/future-dates/
+    timezone: America/New_York
+    timeline:
+      - abstract_deadline: '2026-03-06 17:00:00'
+        comment: AAR proposals
+        source: https://papers.aarweb.org/group/15568
+  # No submission deadline listed on https://aarweb.org/events/annual-meetings/future-dates/
+  - year: 2027
+    date: November 20-23, 2027
+    place: Washington, D.C., USA
+    link: https://www.sbl-site.org/meetings/annual-meeting/
+    source: https://aarweb.org/events/annual-meetings/future-dates/
+    checked: 2026-12-22
+  # No submission deadline listed on https://aarweb.org/events/annual-meetings/future-dates/
+  - year: 2028
+    date: November 18-21, 2028
+    place: Boston, Massachusetts, USA
+    link: https://www.sbl-site.org/meetings/annual-meeting/
+    source: https://aarweb.org/events/annual-meetings/future-dates/
+    checked: 2026-12-22

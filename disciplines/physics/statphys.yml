@@ -1,0 +1,28 @@
+title: STATPHYS
+title_zh: 国际统计物理大会
+description: International Conference on Statistical Physics
+society: International Union of Pure and Applied Physics (IUPAP), Commission C3
+sub: FLUID
+tier: 1
+link: https://www.statphys30.org/
+past:
+  source: https://www.statphys28.org/welcome.html
+  places:
+    2025: {place: "Florence, Italy", source: https://statphys29.org/wp-content/uploads/2025/04/Call-for-Proposals-StatPhys30_2028.pdf}
+    2023: Tokyo, Japan
+    2019: Buenos Aires, Argentina
+    2016: Lyon, France
+    2013: Seoul, South Korea
+    2010: Cairns, Australia
+    2007: Genoa, Italy
+    2004: Bangalore, India
+    2001: Cancun, Mexico
+    1998: Paris, France
+confs:
+  # The call at https://www.statphys30.org/call gives a deadline only for satellite meetings.
+  - year: 2028
+    date: July 17-21, 2028
+    place: Salvador, Brazil
+    link: https://www.statphys30.org/
+    source: https://www.statphys30.org/
+    checked: 2026-12-22

@@ -1,0 +1,40 @@
+title: COSPAR Scientific Assembly
+title_zh: 国际空间研究委员会科学大会
+description: Committee on Space Research Scientific Assembly
+society: Committee on Space Research
+sub: ASTRO
+tier: 1
+link: https://cosparhq.cnes.fr/events/scientific-assemblies/
+past:
+  source: https://cosparhq.cnes.fr/events/scientific-assemblies/
+  places:
+    2024: Busan, South Korea
+    2022: Athens, Greece
+    2021: Online
+    2018: Pasadena, California, USA
+    2016: Cancelled
+    2014: Moscow, Russia
+    2012: Mysore, India
+    2010: Bremen, Germany
+    2008: Montréal, Quebec, Canada
+    2006: Beijing, China
+confs:
+  - year: 2026
+    date: August 1-9, 2026
+    place: Florence, Italy
+    link: https://cospar2026.org/
+    source: https://cospar2026.org/abstract-submission-deadline-extended-2/
+    timezone: unstated
+    timeline:
+      - abstract_deadline: '2026-02-20'
+        comment: Regular abstracts; extended deadline
+  - year: 2028
+    date: July 8-16, 2028
+    place: Dubai, United Arab Emirates
+    link: https://cospar2028.org/
+    source: https://cospar2028.org/
+    checked: 2026-12-22
+    timezone: unstated
+    timeline:
+      - abstract_deadline: '2028-02-11'
+        comment: Regular abstracts (tentative)

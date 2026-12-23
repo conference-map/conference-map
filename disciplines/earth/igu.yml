@@ -1,0 +1,32 @@
+title: IGC (IGU)
+title_zh: 国际地理大会
+description: International Geographical Congress
+society: International Geographical Union
+sub: RS
+tier: 2
+link: https://igu-online.org/events/international-geographical-congress/
+past:
+  source: https://igu-online.org/events/international-geographical-congress/
+  places:
+    2024: Dublin, Ireland
+    2022: Paris, France
+    2021: Istanbul, Turkey
+    2016: Beijing, China
+    2012: Cologne, Germany
+    2008: Tunis, Tunisia
+    2004: Glasgow, UK
+    2000: Seoul, South Korea
+    1996: The Hague, Netherlands
+    1992: Washington, D.C., USA
+confs:
+  - year: 2028
+    date: July 10-14, 2028
+    place: Melbourne Convention and Exhibition Centre, Melbourne, Australia
+    link: https://igc2028melbourne.org/
+    source: https://igc2028melbourne.org/
+    checked: 2026-12-22
+    timezone: unstated
+    timeline:
+      - abstract_deadline: '2027-09-03'
+        comment: Conference abstracts
+        source: https://igc2028melbourne.org/key-dates/

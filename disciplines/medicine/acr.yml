@@ -1,0 +1,32 @@
+title: ACR Convergence
+title_zh: 美国风湿病学会年会
+description: ACR Convergence, the American College of Rheumatology Annual Meeting
+society: American College of Rheumatology
+sub: RHEUM
+tier: 1
+link: https://rheumatology.org/meetings/acr-convergence
+confs:
+  - year: 2026
+    date: November 6-11, 2026
+    place: Orange County Convention Center, Orlando, Florida, USA
+    link: https://rheumatology.org/annual-meeting-attendees
+    source: https://rheumatology.org/annual-meeting-attendees
+    timezone: America/New_York
+    timeline:
+      - abstract_deadline: '2026-06-09 12:00:00'
+        comment: Regular abstracts
+        source: https://rheumatology.org/the-rheum-advocate-march-26-2026
+  - year: 2027
+    date: October 29-November 3, 2027
+    place: San Francisco, California, USA
+    link: https://rheumatology.org/meetings/acr-convergence
+    source: https://rheumatology.org/meetings/acr-convergence
+    checked: 2026-12-22
+    timezone: unstated
+    timeline:
+      - abstract_deadline: '2027-04-05'
+        comment: Regular abstracts
+        source: https://rheumatology.org/annual-meeting-abstract-submission
+      - abstract_deadline: '2027-09-10'
+        comment: Late-breaking abstracts
+        source: https://rheumatology.org/annual-meeting-abstract-submission

@@ -5,6 +5,19 @@ society: European Geosciences Union
 sub: GEN
 tier: 1
 link: https://www.egu.eu/meetings/general-assembly/meetings/
+past:
+  source: https://www.egu.eu/meetings/general-assembly/meetings/
+  places:
+    2025: Vienna, Austria
+    2024: Vienna, Austria
+    2023: Vienna, Austria
+    2022: Vienna, Austria
+    2021: Online
+    2020: Online
+    2019: Vienna, Austria
+    2018: Vienna, Austria
+    2017: Vienna, Austria
+    2016: Vienna, Austria
 confs:
   - year: 2026
     date: May 3-8, 2026

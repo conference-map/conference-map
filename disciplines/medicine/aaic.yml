@@ -1,0 +1,50 @@
+title: AAIC
+title_zh: 阿尔茨海默病协会国际会议
+description: Alzheimer's Association International Conference
+society: Alzheimer's Association
+sub: NEURO
+tier: 2
+link: https://aaic.alz.org/
+past:
+  source: https://aaic.alz.org/abstracts/abstracts-archive.asp
+  places:
+    2025: Toronto, Ontario, Canada
+    2024: Philadelphia, Pennsylvania, USA
+    2023: Amsterdam, Netherlands
+    2022: San Diego, California, USA
+    2021: Denver, Colorado, USA
+    2020: Online
+    2019: Los Angeles, California, USA
+    2018: Chicago, Illinois, USA
+    2017: London, United Kingdom
+    2016: Toronto, Ontario, Canada
+confs:
+  - year: 2026
+    date: July 12-15, 2026
+    place: London, United Kingdom
+    link: https://aaic.alz.org/program/schedule.asp
+    source: https://aaic.alz.org/program/schedule.asp
+  - year: 2027
+    date: July 18-21, 2027
+    place: Chicago, Illinois, USA
+    link: https://aaic.alz.org/
+    source: https://aaic.alz.org/about/overview.asp
+    checked: 2026-12-22
+    timezone: unstated
+    timeline:
+      - abstract_deadline: '2027-01-11'
+        comment: General abstracts and sessions
+        source: https://aaic.alz.org/abstracts/
+      - abstract_deadline: '2027-01-18'
+        comment: ISTAART member abstracts and sessions
+        source: https://aaic.alz.org/abstracts/
+      - abstract_deadline: '2027-04-09'
+        comment: Developing Topics abstracts and sessions
+        source: https://aaic.alz.org/abstracts/
+  # No submission deadline listed on https://aaic.alz.org/about/overview.asp
+  - year: 2028
+    date: July 30-August 3, 2028
+    place: San Francisco, California, USA
+    link: https://aaic.alz.org/
+    source: https://aaic.alz.org/about/overview.asp
+    checked: 2026-12-22

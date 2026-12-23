@@ -1,0 +1,39 @@
+title: WCN
+title_zh: 世界神经病学大会
+description: World Congress of Neurology
+society: World Federation of Neurology
+sub: NEURO
+tier: 2
+link: https://wfneurology.org/wcn-meetings
+past:
+  source: https://wfneurology.org/wcn-meetings
+  places:
+    2025: Seoul, South Korea
+    2023: Montreal, Quebec, Canada
+    2021: Online
+    2019: Dubai, United Arab Emirates
+    2017: Kyoto, Japan
+    2015: Santiago, Chile
+    2013: Vienna, Austria
+    2011: Marrakesh, Morocco
+    2009: Bangkok, Thailand
+    2005: Sydney, Australia
+confs:
+  - year: 2027
+    date: October 23-25, 2027
+    place: Cape Town, South Africa
+    link: https://wcn-neurology.com/
+    source: https://wcn-neurology.com/welcome-message/
+    checked: 2026-12-22
+    timezone: CET
+    timeline:
+      - abstract_deadline: '2027-04-06 00:00:00'
+        comment: Abstract submission; midnight interpreted as the start of 6 April
+        source: https://wcn-neurology.com/abstract-submission/
+  # No submission deadline listed on https://wfneurology.org/wcn-meetings
+  - year: 2028
+    date: TBD
+    place: Copenhagen, Denmark
+    link: https://wfneurology.org/wcn-meetings
+    source: https://wfneurology.org/wcn-meetings
+    checked: 2026-12-22

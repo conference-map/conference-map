@@ -1,0 +1,19 @@
+title: SIAM CSE
+title_zh: SIAM 计算科学与工程会议
+description: SIAM Conference on Computational Science and Engineering
+society: Society for Industrial and Applied Mathematics
+sub: APPL
+tier: 2
+link: https://www.siam.org/conferences-events/siam-conferences/cse27/
+confs:
+  - year: 2027
+    date: February 22-26, 2027
+    place: David L. Lawrence Convention Center, Pittsburgh, Pennsylvania, USA
+    link: https://www.siam.org/conferences-events/siam-conferences/cse27/
+    source: https://www.siam.org/conferences-events/siam-conferences/cse27/
+    checked: 2026-12-22
+    timezone: America/New_York
+    timeline:
+      - abstract_deadline: '2026-08-25 23:59:00'
+        comment: Contributed lectures, posters, minisymposterium posters and minisymposium talks
+        source: https://www.siam.org/conferences-events/siam-conferences/cse27/submissions/

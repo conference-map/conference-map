@@ -1,0 +1,39 @@
+title: ECTRIMS Congress
+title_zh: 欧洲多发性硬化治疗与研究委员会大会
+description: European Committee for Treatment and Research in Multiple Sclerosis Congress
+society: European Committee for Treatment and Research in Multiple Sclerosis
+sub: NEURO
+tier: 2
+link: https://ectrims.eu/events-ectrims-congress
+past:
+  source: https://ectrims.eu/previous-congresses/
+  places:
+    2025: Barcelona, Spain
+    2024: Copenhagen, Denmark
+    2023: Milan, Italy
+    2022: Amsterdam, Netherlands
+    2021: Online
+    2019: Stockholm, Sweden
+    2018: Berlin, Germany
+confs:
+  - year: 2026
+    date: October 21-23, 2026
+    place: Toronto, Ontario, Canada
+    link: https://mstoronto2026.org/
+    source: https://ectrims.eu/previous-congresses/
+    timezone: unstated
+    timeline:
+      - abstract_deadline: '2026-05-07'
+        comment: Regular abstracts
+        source: https://mstoronto2026.org/
+      - abstract_deadline: '2026-07-16 23:59:00'
+        comment: Late-breaking abstracts
+        source: https://mstoronto2026.org/call-for-abstracts/
+        timezone: America/Toronto
+  # No submission deadline listed on https://ectrims.eu/events/ectrims-global-2027/
+  - year: 2027
+    date: October 5-8, 2027
+    place: Vienna, Austria
+    link: https://ectrims.eu/events/ectrims-global-2027/
+    source: https://ectrims.eu/events-ectrims-congress
+    checked: 2026-12-22

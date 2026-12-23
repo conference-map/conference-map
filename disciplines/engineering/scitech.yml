@@ -1,0 +1,47 @@
+title: AIAA SciTech Forum
+title_zh: 美国航空航天学会科技论坛
+description: AIAA Science and Technology Forum and Exposition
+society: American Institute of Aeronautics and Astronautics
+sub: AERO
+tier: 1
+link: https://scitech.aiaa.org/
+past:
+  source: https://scitech.aiaa.org/about/past-forums/
+  places:
+    2025: Orlando, Florida, USA
+    2024: Orlando, Florida, USA
+    2023: National Harbor, Maryland, USA
+    2022: San Diego, California, USA
+    2021: Online
+    2020: Orlando, Florida, USA
+    2019: San Diego, California, USA
+    2018: Kissimmee, Florida, USA
+    2017: Grapevine, Texas, USA
+    2016: San Diego, California, USA
+confs:
+  - year: 2026
+    date: January 12-16, 2026
+    place: Orlando, Florida, USA
+    link: https://scitech.aiaa.org/program/general-faqs-2026/
+    source: https://scitech.aiaa.org/program/general-faqs-2026/
+  - year: 2027
+    date: January 11-15, 2027
+    place: Orlando, Florida, USA
+    link: https://scitech.aiaa.org/
+    source: https://scitech.aiaa.org/about/future-scitech-dates/
+    checked: 2026-12-22
+    timezone: America/New_York
+    timeline:
+      - abstract_deadline: '2026-05-21 20:00:00'
+        comment: Abstracts
+        source: https://scitech.aiaa.org/call-for-content/call-for-papers/abstract-submission-process-requirements/
+      - deadline: '2026-12-01 20:00:00'
+        comment: Manuscripts
+        source: https://scitech.aiaa.org/call-for-content/call-for-papers/abstract-submission-process-requirements/
+  # No submission dates listed on https://scitech.aiaa.org/about/future-scitech-dates/
+  - year: 2028
+    date: January 10-14, 2028
+    place: Orlando, Florida, USA
+    link: https://scitech.aiaa.org/
+    source: https://scitech.aiaa.org/about/future-scitech-dates/
+    checked: 2026-12-22

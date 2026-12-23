@@ -1,0 +1,19 @@
+title: CLEO/Europe-EQEC
+title_zh: 欧洲激光与电光会议暨欧洲量子电子学会议
+description: European Conference on Lasers and Electro-Optics and European Quantum Electronics Conference
+society: European Physical Society, Optica and IEEE Photonics Society
+sub: AMO
+tier: 2
+link: https://cleoeurope.org/
+confs:
+  # The post-deadline paper submission date is TBA on https://cleoeurope.org/deadlines/.
+  - year: 2027
+    date: June 21-25, 2027
+    place: ICM, Munich, Germany
+    link: https://cleoeurope.org/
+    source: https://cleoeurope.org/deadlines/
+    checked: 2026-12-22
+    timezone: unstated
+    timeline:
+      - deadline: '2027-01-25'
+        comment: Regular papers

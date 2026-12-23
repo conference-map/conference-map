@@ -1,0 +1,47 @@
+title: SDB Annual Meeting
+title_zh: 发育生物学学会年会
+description: Society for Developmental Biology Annual Meeting
+society: Society for Developmental Biology
+sub: CELL
+tier: 2
+link: https://www.sdbonline.org/meetings?meetingtypeid=1
+past:
+  source: https://www.sdbonline.org/meetings?upcomingpast=upcomingandpast
+  places:
+    2025: San Juan, Puerto Rico
+    2024: Atlanta, Georgia, USA
+    2023: Chicago, Illinois, USA
+    2022: Vancouver, British Columbia, Canada
+    2021: Online
+    2020: Online
+    2019: Boston, Massachusetts, USA
+    2018: Portland, Oregon, USA
+confs:
+  - year: 2026
+    date: July 23-26, 2026
+    place: Planet Hollywood Las Vegas, Las Vegas, Nevada, USA
+    link: https://www.sdbonline.org/2026mtg
+    source: https://www.sdbonline.org/meetings?upcomingpast=upcomingandpast
+    timezone: unstated
+    timeline:
+      - abstract_deadline: '2026-04-15'
+        comment: Regular abstracts
+        source: https://www.sdbonline.org/2026mtg
+      - abstract_deadline: '2026-05-06 23:59:00'
+        comment: Late poster abstracts
+        source: https://www.sdbonline.org/2026mtg_abstract
+        timezone: America/New_York
+  # No abstract deadline listed on https://www.sdbonline.org/meetings?upcomingpast=upcomingandpast
+  - year: 2027
+    date: July 17-20, 2027
+    place: St. Louis Union Station Hotel, St. Louis, Missouri, USA
+    link: https://www.sdbonline.org/meetings?meetingtypeid=1
+    source: https://www.sdbonline.org/meetings?upcomingpast=upcomingandpast
+    checked: 2026-12-22
+  # No abstract deadline listed on https://www.sdbonline.org/meetings?upcomingpast=upcomingandpast
+  - year: 2028
+    date: July 13-16, 2028
+    place: Hilton Boston Park Plaza, Boston, Massachusetts, USA
+    link: https://www.sdbonline.org/meetings?meetingtypeid=1
+    source: https://www.sdbonline.org/meetings?upcomingpast=upcomingandpast
+    checked: 2026-12-22

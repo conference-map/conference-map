@@ -1,0 +1,28 @@
+title: A-SSCC
+title_zh: 亚洲固态电路会议
+description: IEEE Asian Solid-State Circuits Conference
+society: IEEE Solid-State Circuits Society
+sub: IC
+tier: 2
+link: https://www.asscc.org/
+confs:
+  - year: 2026
+    date: November 1-4, 2026
+    place: Taichung, Taiwan
+    link: https://a-sscc2026.org/
+    source: https://a-sscc2026.org/
+    timezone: UTC
+    timeline:
+      - deadline: '2026-06-03 20:00:00'
+        comment: Paper submission
+        source: https://ieee.org.tw/wp-content/uploads/2026/05/A-SSCC_2026_CFP_260408.pdf
+  - year: 2028
+    date: November 6-9, 2028
+    place: Kumamoto, Japan
+    link: https://www.a-sscc2028.org/
+    source: https://sscs.ieee.org/conferences/upcoming-conferences/
+    checked: 2026-12-22
+    timezone: unstated
+    timeline:
+      - abstract_deadline: '2028-06-01'
+        comment: Abstract submission

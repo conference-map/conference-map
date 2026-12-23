@@ -1,0 +1,20 @@
+title: OAH Conference on American History
+title_zh: 美国历史学家组织美国史会议
+description: OAH Conference on American History
+society: Organization of American Historians
+sub: HUM
+tier: 2
+link: https://www.oah.org/conferences/future-conferences/
+confs:
+  - year: 2026
+    date: April 16-19, 2026
+    place: Philadelphia, Pennsylvania, USA
+    link: https://www.oah.org/conferences/future-conferences/
+    source: https://academic.oup.com/jah/article-pdf/111/1/223/58269957/jaae091.pdf
+  # No submission deadline listed on https://academic.oup.com/jah/article-pdf/111/1/223/58269957/jaae091.pdf
+  - year: 2027
+    date: April 1-4, 2027
+    place: San Francisco, California, USA
+    link: https://www.oah.org/conferences/future-conferences/
+    source: https://academic.oup.com/jah/article-pdf/111/1/223/58269957/jaae091.pdf
+    checked: 2026-12-22

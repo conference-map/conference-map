@@ -1,0 +1,31 @@
+title: ICPhS
+title_zh: 国际语音科学大会
+description: International Congress of Phonetic Sciences
+society: International Phonetic Association
+sub: LING
+tier: 2
+link: https://www.internationalphoneticassociation.org/content/icphs
+past:
+  source: https://www.internationalphoneticassociation.org/content/icphs
+  places:
+    2023: Prague, Czech Republic
+    2019: Melbourne, Australia
+    2015: Glasgow, United Kingdom
+    2011: Hong Kong, China
+    2007: Saarbrücken, Germany
+    2003: Barcelona, Spain
+    1999: San Francisco, California, USA
+    1995: Stockholm, Sweden
+    1991: Aix-en-Provence, France
+    1987: Tallinn, Estonia
+confs:
+  - year: 2027
+    date: August 9-13, 2027
+    place: Victoria, British Columbia, Canada
+    link: https://icphs2027.ca/
+    source: https://icphs2027.ca/call-for-papers/
+    checked: 2026-12-22
+    timezone: unstated
+    timeline:
+      - deadline: '2026-10-09'
+        comment: Papers for oral or poster presentation

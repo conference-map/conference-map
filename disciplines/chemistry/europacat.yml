@@ -1,0 +1,32 @@
+title: EuropaCat
+title_zh: 欧洲催化大会
+description: European Congress on Catalysis
+society: European Federation of Catalysis Societies
+sub: CAT
+tier: 2
+link: https://europacat2027.com/
+past:
+  source: https://efcats.org/Activities/Past%2BEuropacat%2BCongresses.html
+  places:
+    2019: Aachen, Germany
+    2017: Florence, Italy
+    2015: Kazan, Russia
+    2013: Lyon, France
+    2011: Glasgow, United Kingdom
+    2009: Salamanca, Spain
+    2007: Turku, Finland
+    2005: Sofia, Bulgaria
+    2003: Innsbruck, Austria
+    2001: Limerick, Ireland
+confs:
+  - year: 2027
+    date: August 29-September 3, 2027
+    place: Ljubljana, Slovenia
+    link: https://europacat2027.com/
+    source: https://apacs.dicp.ac.cn/UPCOMING_EVENTS.htm
+    checked: 2026-12-22
+    timezone: unstated
+    timeline:
+      - abstract_deadline: '2027-02-01'
+        comment: Oral and poster abstracts
+        source: https://europacat2027.com/

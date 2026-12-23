@@ -1,0 +1,37 @@
+title: Pittcon
+title_zh: 匹兹堡分析化学与应用光谱会议暨展览会
+description: Pittsburgh Conference on Analytical Chemistry and Applied Spectroscopy
+society: The Pittsburgh Conference on Analytical Chemistry and Applied Spectroscopy
+sub: ANAL
+tier: 1
+link: https://pittcon.org/
+confs:
+  - year: 2026
+    date: March 7-11, 2026
+    place: San Antonio, Texas, USA
+    link: https://www.pittcon.org/2026/2026-Attendee-Brochure.pdf
+    source: https://www.pittcon.org/2026/2026-Attendee-Brochure.pdf
+  # https://pittcon.org/conference/ still invites poster submissions without a new closing date.
+  - year: 2027
+    date: April 24-28, 2027
+    place: David L. Lawrence Convention Center, Pittsburgh, Pennsylvania, USA
+    link: https://pittcon.org/pittcon-2027/
+    source: https://pittcon.org/pittcon-2027/
+    checked: 2026-12-22
+    timezone: unstated
+    timeline:
+      - abstract_deadline: '2026-09-28'
+        comment: Oral abstracts
+        source: https://pittcon.org/conference/call-for-submissions/
+      - abstract_deadline: '2026-10-15'
+        comment: Poster abstracts; the call for submissions lists November 13
+      - abstract_deadline: '2026-11-20'
+        comment: Undergraduate poster abstracts
+        source: https://pittcon.org/conference/call-for-submissions/
+  # No abstract deadline found on https://pittcon.org/.
+  - year: 2028
+    date: February 19-23, 2028
+    place: Boston, Massachusetts, USA
+    link: https://pittcon.org/
+    source: https://pittcon.org/
+    checked: 2026-12-22

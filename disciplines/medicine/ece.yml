@@ -1,0 +1,38 @@
+title: ECE
+title_zh: 欧洲内分泌学大会
+description: European Congress of Endocrinology
+society: European Society of Endocrinology
+sub: ENDO
+tier: 2
+link: https://www.ese-hormones.org/education-and-training/european-congress-of-endocrinology/
+past:
+  source: https://www.ese-hormones.org/education-and-training/european-congress-of-endocrinology/
+  places:
+    2025: Copenhagen, Denmark
+confs:
+  - year: 2026
+    date: May 9-12, 2026
+    place: Prague Congress Centre, Prague, Czech Republic
+    link: https://www.ese-hormones.org/education-and-training/european-congress-of-endocrinology/
+    source: https://www.ese-hormones.org/news/the-28th-european-congress-of-endocrinology-ece-hosts-the-largest-gathering-of-endocrine-specialists-in-europe/
+  - year: 2027
+    date: May 8-11, 2027
+    place: Basel, Switzerland
+    link: https://www.ese-hormones.org/education-and-training/european-congress-of-endocrinology/ece-2027/
+    source: https://www.ese-hormones.org/education-and-training/european-congress-of-endocrinology/ece-2027/
+    checked: 2026-12-22
+    timezone: Europe/Zurich
+    timeline:
+      - abstract_deadline: '2027-01-20 23:59:00'
+        comment: Regular abstracts
+        source: https://www.ese-hormones.org/education-and-training/european-congress-of-endocrinology/ece-2027/abstracts-and-posters/
+      - abstract_deadline: '2027-03-23 23:59:00'
+        comment: Late-breaking abstracts
+        source: https://www.ese-hormones.org/education-and-training/european-congress-of-endocrinology/ece-2027/abstracts-and-posters/
+  # No 2028 abstract deadlines are listed at https://www.ese-hormones.org/media/q0pa0i4l/draft-agm-minutes_2025.pdf#page=5
+  - year: 2028
+    date: TBD
+    place: Sava Center, Belgrade, Serbia
+    link: https://www.ese-hormones.org/education-and-training/european-congress-of-endocrinology/
+    source: https://www.ese-hormones.org/media/q0pa0i4l/draft-agm-minutes_2025.pdf#page=5
+    checked: 2026-12-22

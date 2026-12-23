@@ -1,0 +1,25 @@
+title: INPC
+title_zh: 国际核物理大会
+description: International Nuclear Physics Conference
+society: IUPAP Commission C12 (Nuclear Physics)
+sub: HEP
+tier: 1
+link: https://iupap.org/who-we-are/internal-organization/commissions/c12-nuclear-physics/
+past:
+  source: https://indico.global/event/15318/contributions/131513/attachments/63419/122410/C12_report%202024-2025.pdf
+  places:
+    2025: Daejeon, South Korea
+    2022: Cape Town, South Africa
+    2019: Glasgow, UK
+    2016: Adelaide, Australia
+    2013: Florence, Italy
+    2010: Vancouver, British Columbia, Canada
+    2007: Tokyo, Japan
+confs:
+  # The IUPAP C12 report names the host city without dates or submission deadlines.
+  - year: 2028
+    date: TBD
+    place: Deauville, France
+    link: https://iupap.org/who-we-are/internal-organization/commissions/c12-nuclear-physics/
+    source: https://indico.global/event/15318/contributions/131513/attachments/63419/122410/C12_report%202024-2025.pdf
+    checked: 2026-12-22

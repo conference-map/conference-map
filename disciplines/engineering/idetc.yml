@@ -1,0 +1,39 @@
+title: IDETC-CIE
+title_zh: 国际设计工程技术会议暨计算机与工程信息会议
+description: International Design Engineering Technical Conferences & Computers and Information in Engineering Conference
+society: American Society of Mechanical Engineers
+sub: MECH
+tier: 2
+link: https://event.asme.org/IDETC-CIE
+past:
+  source: https://www.asme.org/get-involved/groups-sections-and-technical-divisions/technical-divisions-community-pages/design-engineering-division/past-ded-events
+  places:
+    2025: Anaheim, California, USA
+    2021: Online
+    2020: Online
+    2019: Anaheim, California, USA
+confs:
+  - year: 2026
+    date: August 23-26, 2026
+    place: Hilton Americas-Houston, Houston, Texas, USA
+    link: https://event.asme.org/IDETC-CIE-2026
+    source: https://event.asme.org/IDETC-CIE-2026
+    timezone: unstated
+    timeline:
+      - deadline: '2026-03-23'
+        comment: Full papers
+      - abstract_deadline: '2026-04-20'
+        comment: Presentation and poster abstracts
+  - year: 2027
+    date: August 1-4, 2027
+    place: Philadelphia, Pennsylvania, USA
+    link: https://event.asme.org/IDETC-CIE
+    source: https://event.asme.org/IDETC-CIE
+    checked: 2026-12-22
+    timezone: America/New_York
+    timeline:
+      - deadline: '2027-02-22 23:59:00'
+        comment: Full papers
+        source: https://idetc.secure-platform.com/a/page/Publication_Schedule
+      - abstract_deadline: '2027-03-22 23:59:00'
+        comment: Presentation and poster abstracts; time for all deadlines from https://idetc.secure-platform.com/a/page/Publication_Schedule

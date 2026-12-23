@@ -1,0 +1,48 @@
+title: SAA Annual Meeting
+title_zh: 美国考古学会年会
+description: Society for American Archaeology Annual Meeting
+society: Society for American Archaeology
+sub: ANTH
+tier: 1
+link: https://www.saa.org/annualmeeting
+past:
+  source: https://saa.org/AnnualMeeting/SAAAnnualMeeting/Program-Archives.aspx
+  places:
+    2025: Denver, Colorado, USA
+    2024: New Orleans, Louisiana, USA
+    2023: Portland, Oregon, USA
+    2022: Chicago, Illinois, USA
+    2021: Online
+    2020: {place: Cancelled, source: https://saa.org/common/Uploaded%20files/saadocs/AnnualMeeting/Final%20Program/85th-annual-meeting-%282020%29.pdf}
+    2019: Albuquerque, New Mexico, USA
+    2018: Washington, D.C., USA
+    2017: Vancouver, British Columbia, Canada
+    2016: Orlando, Florida, USA
+confs:
+  - year: 2026
+    date: April 29-May 3, 2026
+    place: San Francisco, California, USA
+    link: https://saa.org/AnnualMeeting/iCore/Events/Event_display.aspx?EventKey=SANFRAN26
+    source: https://saa.org/AnnualMeeting/iCore/Events/Event_display.aspx?EventKey=SANFRAN26
+    timezone: America/New_York
+    timeline:
+      - abstract_deadline: '2025-09-04 15:00:00'
+        comment: Paper proposals, poster proposals
+        source: https://ecommerce.saa.org/common/Uploaded%20files/saadocs/coas/Spring%202025%20CoAS%20Newsletter.pdf#page=9
+  - year: 2027
+    date: April 7-11, 2027
+    place: Indianapolis, Indiana, USA
+    link: https://www.saa.org/annualmeeting
+    source: https://www.saa.org/annualmeeting
+    checked: 2026-12-22
+    timezone: America/New_York
+    timeline:
+      - abstract_deadline: '2026-09-10 15:00:00'
+        comment: Paper proposals, poster proposals, session proposals
+  # No submission deadline found on https://www.saa.org/annualmeeting
+  - year: 2028
+    date: March 29-April 2, 2028
+    place: New Orleans, Louisiana, USA
+    link: https://www.saa.org/annualmeeting
+    source: https://www.saa.org/annualmeeting
+    checked: 2026-12-22

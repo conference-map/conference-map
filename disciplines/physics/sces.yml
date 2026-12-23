@@ -1,0 +1,48 @@
+title: SCES
+title_zh: 国际强关联电子系统会议
+description: International Conference on Strongly Correlated Electron Systems
+society: SCES International Advisory Committee
+sub: CMP
+tier: 2
+link: https://www.isces.org/
+past:
+  source: https://www.isces.org/previous-conferences/
+  places:
+    2025: Montreal, Quebec, Canada
+    2024: Bologna, Italy
+    2023: Incheon, South Korea
+    2022: Amsterdam, Netherlands
+    2018: {place: "San Francisco, California, USA", source: https://smartconf.jp/content/sces2026/info}
+    2017: Prague, Czech Republic
+    2016: Hangzhou, China
+    2015: Barcelona, Spain
+    2014: Grenoble, France
+confs:
+  - year: 2026
+    date: September 27-October 2, 2026
+    place: Toyama International Conference Center, Toyama, Japan
+    link: https://smartconf.jp/content/sces2026
+    source: https://smartconf.jp/content/sces2026/info
+    timezone: Asia/Tokyo
+    timeline:
+      - abstract_deadline: '2026-05-14 23:59:00'
+        comment: Regular abstracts
+        source: https://smartconf.jp/content/sces2026/cfp_en
+  # SCES participates in ICM 2027: https://www.isces.org/
+  - year: 2027
+    date: June 13-18, 2027
+    place: Puerto Rico Convention Center, San Juan, Puerto Rico
+    link: https://icm2027.org/
+    source: https://icm2027.org/
+    checked: 2026-12-22
+    timezone: unstated
+    timeline:
+      - abstract_deadline: '2026-11-20'
+        comment: Regular abstracts
+        source: https://icm2027.org/important-dates
+      - abstract_deadline: '2027-03-26'
+        comment: Late-breaking posters
+        source: https://icm2027.org/important-dates
+      - deadline: '2027-04-30'
+        comment: Manuscripts
+        source: https://icm2027.org/important-dates

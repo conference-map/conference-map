@@ -1,0 +1,31 @@
+title: ICC
+title_zh: 国际催化大会
+description: International Congress on Catalysis
+society: International Association of Catalysis Societies
+sub: CAT
+tier: 1
+link: https://iacs-catalysis.org/
+past:
+  source: https://iacs-catalysis.org/?page_id=287
+  places:
+    2024: Lyon, France
+    2020: Cancelled
+    2016: Beijing, China
+    2012: Munich, Germany
+    2008: Seoul, South Korea
+    2004: Paris, France
+    2000: Granada, Spain
+    1996: Baltimore, Maryland, USA
+    1992: Budapest, Hungary
+    1988: Calgary, Alberta, Canada
+confs:
+  - year: 2028
+    date: June 25-30, 2028
+    place: Kyoto International Conference Center, Kyoto, Japan
+    link: https://icc2028-kyoto.jp/
+    source: https://icc2028-kyoto.jp/
+    checked: 2026-12-22
+    timezone: unstated
+    timeline:
+      - abstract_deadline: '2027-08-31'
+        comment: Congress abstracts

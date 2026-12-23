@@ -1,0 +1,51 @@
+title: ECR
+title_zh: 欧洲放射学大会
+description: European Congress of Radiology
+society: European Society of Radiology
+sub: RAD
+tier: 1
+link: https://www.myesr.org/congress/
+past:
+  source: https://www.myesr.org/congress/about-ecr/past-congresses/
+  places:
+    2025: Vienna, Austria
+    2024: Vienna, Austria
+    2023: Vienna, Austria
+    2022: Vienna, Austria
+    2021: Online
+    2020: Online
+    2019: Vienna, Austria
+    2018: Vienna, Austria
+    2017: Vienna, Austria
+    2016: Vienna, Austria
+confs:
+  - year: 2026
+    date: March 4-8, 2026
+    place: Austria Center Vienna, Vienna, Austria
+    link: https://www.myesr.org/congress/
+    source: https://www.myesr.org/congress/about-ecr/past-congresses/
+    timezone: unstated
+    timeline:
+      - abstract_deadline: '2026-01-04'
+        comment: Late-breaking abstracts
+        source: https://www.myesr.org/record-abstract-numbers-put-ecr-2026-on-track-for-all-time-high/
+  - year: 2027
+    date: March 3-7, 2027
+    place: Austria Center Vienna, Vienna, Austria
+    link: https://www.myesr.org/congress/
+    source: https://www.myesr.org/congress/attend/
+    checked: 2026-12-22
+    timezone: unstated
+    timeline:
+      - abstract_deadline: '2026-10-05'
+        comment: Oral, poster and student abstracts
+      - abstract_deadline: '2027-01-11'
+        comment: Late-breaking abstracts
+        source: https://www.myesr.org/congress/submit/
+  # No submission deadlines listed on https://www.myesr.org/congress/about-ecr/.
+  - year: 2028
+    date: March 1-5, 2028
+    place: Vienna, Austria
+    link: https://www.myesr.org/congress/
+    source: https://www.myesr.org/congress/about-ecr/
+    checked: 2026-12-22

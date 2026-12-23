@@ -5,6 +5,19 @@ society: European Meteorological Society
 sub: ATM
 tier: 2
 link: https://www.emetsoc.org/events/ems-annual-meetings/
+past:
+  source: https://www.emetsoc.org/events/ems-annual-meetings/
+  places:
+    2025: Ljubljana, Slovenia
+    2024: Barcelona, Spain
+    2023: Bratislava, Slovakia
+    2022: Bonn, Germany
+    2021: Online
+    2020: {place: "Cancelled", source: https://www.emetsoc.org/ems2020-cancelled-due-to-covid-19/}
+    2019: Copenhagen, Denmark
+    2018: Budapest, Hungary
+    2017: Dublin, Ireland
+    2016: Trieste, Italy
 confs:
   - year: 2026
     date: September 6-11, 2026

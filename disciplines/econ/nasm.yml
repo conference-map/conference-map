@@ -5,6 +5,10 @@ society: The Econometric Society
 sub: ECON
 tier: 2
 link: https://www.econometricsociety.org/
+past:
+  places:
+    2026: {place: "Atlanta, Georgia, USA", source: "https://economics.emory.edu/news/nasmes-2026/conference-faqs.html"}
+    2024: {place: "Nashville, Tennessee, USA", source: "https://as.vanderbilt.edu/economics/economics-professors-tong-li-and-mattias-polborn-to-host-2024-north-american-summer-meeting/"}
 confs:
   # The Econometric Society meeting page was inaccessible; the host lists the closing date.
   - year: 2027

@@ -1,0 +1,48 @@
+title: MMM
+title_zh: 磁学与磁性材料年会
+description: Annual Conference on Magnetism and Magnetic Materials
+society: AIP Publishing and IEEE Magnetics Society
+sub: CMP
+tier: 2
+link: https://magnetism.org/2026
+past:
+  source: https://magnetism.org/2026/past-conferences
+  places:
+    2025: Palm Beach, Florida, USA
+    2023: Dallas, Texas, USA
+    2022: Minneapolis, Minnesota, USA
+    2020: Online
+    2019: Las Vegas, Nevada, USA
+    2017: Pittsburgh, Pennsylvania, USA
+    2016: New Orleans, Louisiana, USA
+    2014: Honolulu, Hawaii, USA
+    2013: Denver, Colorado, USA
+    2011: Scottsdale, Arizona, USA
+confs:
+  - year: 2026
+    date: November 2-6, 2026
+    place: Hilton Hawaiian Village Waikiki Beach Resort, Honolulu, Hawaii, USA
+    link: https://magnetism.org/2026
+    source: https://magnetism.org/2026
+    timezone: unstated
+    timeline:
+      - abstract_deadline: '2026-02-27'
+        comment: Early decision abstracts
+        source: https://magnetism.org/2026/important-dates
+      - abstract_deadline: '2026-04-29'
+        comment: Regular abstracts
+        source: https://magnetism.org/2026/important-dates
+      - abstract_deadline: '2026-09-14'
+        comment: Late-breaking posters
+        source: https://magnetism.org/2026/important-dates
+      - deadline: '2026-10-05'
+        comment: Manuscripts
+        source: https://magnetism.org/2026/important-dates
+  # No verified submission deadline on https://magnetism.org/2026/future-conference
+  # The January joint meeting in Vancouver is listed under INTERMAG.
+  - year: 2028
+    date: October 30-November 3, 2028
+    place: San Antonio, Texas, USA
+    link: https://magnetism.org/2026
+    source: https://magnetism.org/2026/future-conference
+    checked: 2026-12-22

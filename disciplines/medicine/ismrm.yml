@@ -1,0 +1,52 @@
+title: ISMRM Annual Meeting
+title_zh: 国际医学磁共振学会年会暨展览会
+description: ISMRM & ISMRT Annual Meeting & Exhibition
+society: International Society for Magnetic Resonance in Medicine
+sub: RAD
+tier: 2
+link: https://www.ismrm.org/meetings-workshops/future-ismrm-meetings/
+past:
+  source: https://www.ismrm.org/meetings-workshops/past-annual-meetings/
+  places:
+    2025: Honolulu, Hawaii, USA
+    2024: Singapore
+    2023: Toronto, Ontario, Canada
+    2022: London, United Kingdom
+    2021: Online
+    2020: Online
+    2019: Montréal, Quebec, Canada
+    2018: Paris, France
+    2017: Honolulu, Hawaii, USA
+    2016: Singapore
+confs:
+  - year: 2026
+    date: May 9-14, 2026
+    place: Cape Town, South Africa
+    link: https://www.ismrm.org/26m/
+    source: https://www.ismrm.org/meetings-workshops/past-annual-meetings/
+    timezone: UTC
+    timeline:
+      - abstract_deadline: '2025-10-29 23:59:00'
+        comment: Regular abstracts
+        source: https://www.ismrm.org/mrm-letter-from-the-editor-october-2025/
+  - year: 2027
+    date: May 8-13, 2027
+    place: Vancouver, British Columbia, Canada
+    link: https://www.ismrm.org/27m/
+    source: https://www.ismrm.org/meetings-workshops/future-ismrm-meetings/
+    checked: 2026-12-22
+    timezone: UTC
+    timeline:
+      - abstract_deadline: '2026-10-28 23:59:00'
+        comment: Regular abstracts
+        source: https://www.ismrm.org/mrm-letter-from-the-editor-october-2026/
+  - year: 2028
+    date: May 13-18, 2028
+    place: Copenhagen, Denmark
+    link: https://www.ismrm.org/meetings-workshops/future-ismrm-meetings/
+    source: https://www.ismrm.org/meetings-workshops/future-ismrm-meetings/
+    checked: 2026-12-22
+    timezone: unstated
+    timeline:
+      - abstract_deadline: '2027-11-03'
+        comment: Regular abstracts

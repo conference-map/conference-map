@@ -1,0 +1,51 @@
+title: IEEE AP-S/URSI
+title_zh: IEEE 天线与传播国际研讨会暨 URSI 无线电科学会议
+description: IEEE International Symposium on Antennas and Propagation and USNC-URSI Radio Science Meeting
+society: IEEE Antennas and Propagation Society
+sub: PHOT
+tier: 1
+link: https://ieeeaps.org/conferences/upcoming-conferences
+past:
+  source: https://ieeeaps.org/conferences/summary-of-past-symposia
+  places:
+    2025: Ottawa, Ontario, Canada
+    2024: Florence, Italy
+    2023: Portland, Oregon, USA
+    2022: Denver, Colorado, USA
+    2021: Singapore
+    2019: Atlanta, Georgia, USA
+    2018: Boston, Massachusetts, USA
+    2017: San Diego, California, USA
+confs:
+  - year: 2026
+    date: July 12-17, 2026
+    place: Detroit, Michigan, USA
+    link: https://2026.apsursi.org/
+    source: https://2026.apsursi.org/papers.php
+    timezone: AoE
+    timeline:
+      - abstract_deadline: '2026-02-06 23:59:00'
+        comment: One-page abstracts
+      - deadline: '2026-02-06 23:59:00'
+        comment: Technical papers
+  - year: 2027
+    date: June 20-25, 2027
+    place: Kyoto International Conference Center, Kyoto, Japan
+    link: https://2027.apsursi.org/
+    source: https://2027.apsursi.org/
+    checked: 2026-12-22
+    timezone: AoE
+    timeline:
+      - abstract_deadline: '2027-01-11 23:59:00'
+        comment: One-page abstracts
+        source: https://2027.apsursi.org/papers.php
+      - deadline: '2027-01-11 23:59:00'
+        comment: Technical papers
+        source: https://2027.apsursi.org/papers.php
+  # No submission deadline is listed on https://ieeeaps.org/conferences/upcoming-conferences
+  - year: 2028
+    date: July 2-7, 2028
+    place: Marriott Marquis San Diego Marina, San Diego, California, USA
+    link: https://2028.apsursi.org/
+    source: https://ieeeaps.org/conferences/upcoming-conferences
+    checked: 2026-12-22

@@ -1,0 +1,51 @@
+title: OHBM
+title_zh: 人脑图谱组织年会
+description: Organization for Human Brain Mapping Annual Meeting
+society: Organization for Human Brain Mapping
+sub: NEURO
+tier: 2
+link: https://www.humanbrainmapping.org/FutureMeetings/
+past:
+  source: https://humanbrainmapping.org/AboutOHBM/
+  places:
+    2025: Brisbane, Australia
+    2024: Seoul, South Korea
+    2023: Montreal, Quebec, Canada
+    2022: Glasgow, UK
+    2021: Online
+    2020: Online
+    2019: Rome, Italy
+    2018: Singapore
+    2017: Vancouver, British Columbia, Canada
+    2016: Geneva, Switzerland
+confs:
+  - year: 2026
+    date: June 14-18, 2026
+    place: Bordeaux, France
+    link: https://www.humanbrainmapping.org/FutureMeetings/
+    source: https://humanbrainmapping.org/files/2026%20-%20Bordeaux/092325_OHBM_2026_Abstract_Guidelines_FINAL.pdf
+    timezone: America/New_York
+    timeline:
+      - abstract_deadline: '2025-12-15 23:59:00'
+        comment: Poster abstracts
+  - year: 2027
+    date: June 26-30, 2027
+    place: Toronto, Ontario, Canada
+    link: https://www.humanbrainmapping.org/2027CallforContent/
+    source: https://www.humanbrainmapping.org/files/2027-Toronto/OHBM_2027_Abstract_Submission_Guidelines_FINAL_docx_%282%29.pdf
+    checked: 2026-12-22
+    timezone: America/New_York
+    timeline:
+      - abstract_deadline: '2026-12-14 23:59:00'
+        comment: Poster abstracts, Registered Report snapshots
+      - deadline: '2027-02-26'
+        comment: Invited Stage 1 reports; tentative latest date
+        timezone: unstated
+        source: https://www.humanbrainmapping.org/files/2027-Toronto/OHBM_2027_Registered_Reports_Submission_Guidelines_Updated_12_01_26.pdf
+  # No abstract deadline listed on https://www.humanbrainmapping.org/FutureMeetings/
+  - year: 2028
+    date: June 18-22, 2028
+    place: Yokohama, Japan
+    link: https://www.humanbrainmapping.org/FutureMeetings/
+    source: https://www.humanbrainmapping.org/FutureMeetings/
+    checked: 2026-12-22

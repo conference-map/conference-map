@@ -1,0 +1,53 @@
+title: NUTRITION
+title_zh: 美国营养学会年会
+description: American Society for Nutrition Annual Meeting
+society: American Society for Nutrition
+sub: PHYSIO
+tier: 2
+link: https://nutrition.org/meeting/
+past:
+  source: https://nutrition.org/meetings
+  places:
+    2025: Orlando, Florida, USA
+    2024: Chicago, Illinois, USA
+    2023: Boston, Massachusetts, USA
+    2022: Online
+    2021: Online
+    2020: Online
+    2019: Baltimore, Maryland, USA
+    2018: Boston, Massachusetts, USA
+confs:
+  - year: 2026
+    date: July 25-28, 2026
+    place: National Harbor, Maryland, USA
+    link: https://nutrition.org/meeting/
+    source: https://nutrition.org/asn-announces-program-for-nutrition-2026/
+    timezone: America/New_York
+    timeline:
+      - abstract_deadline: '2026-03-09 23:59:00'
+        comment: Regular abstracts
+        source: https://nutrition.org/wp-content/uploads/2026/02/N26-Abstract-Submission-Checklist-fillable-1.pdf
+      - abstract_deadline: '2026-05-11 23:59:00'
+        comment: Late-breaking or rapid science, encore abstracts
+        source: https://nutrition.org/wp-content/uploads/2026/03/N26-Late-Breaking-Rapid-Science-Submissions-1.pdf
+  - year: 2027
+    date: July 26-29, 2027
+    place: Las Vegas, Nevada, USA
+    link: https://nutrition.org/meeting/
+    source: https://nutrition.org/american-society-for-nutrition-announces-locations-for-nutrition-2027-and-nutrition-2028/
+    checked: 2026-12-22
+    timezone: America/New_York
+    timeline:
+      - abstract_deadline: '2027-03-08 23:59:00'
+        comment: Regular abstracts
+        source: https://www.abstractscorecard.com/cfp/submit/login.asp?EventKey=JDTAXHPT
+      - abstract_deadline: '2027-05-10 23:59:00'
+        comment: Late-breaking or rapid science, encore abstracts
+        source: https://www.abstractscorecard.com/cfp/submit/login.asp?EventKey=JDTAXHPT
+  # No abstract deadline listed on https://nutrition.org/american-society-for-nutrition-announces-locations-for-nutrition-2027-and-nutrition-2028/
+  - year: 2028
+    date: June 10-13, 2028
+    place: Boston, Massachusetts, USA
+    link: https://nutrition.org/meeting/
+    source: https://nutrition.org/american-society-for-nutrition-announces-locations-for-nutrition-2027-and-nutrition-2028/
+    checked: 2026-12-22

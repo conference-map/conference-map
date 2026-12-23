@@ -5,6 +5,19 @@ society: European Marketing Academy
 sub: MKT
 tier: 2
 link: https://www.emac.academy/emac-spring-conference/
+past:
+  source: https://www.emac.academy/past-conferences/
+  places:
+    2026: Bath, UK
+    2025: {place: "Madrid, Spain", source: "https://proceedings.emac-online.org/"}
+    2024: Bucharest, Romania
+    2023: {place: "Odense, Denmark", source: "https://proceedings.emac-online.org/"}
+    2022: Budapest, Hungary
+    2021: {place: Online, source: "https://www.esic.edu/sites/default/files/2022-09/Memoria%20ESIC%20Business%20Marketing%20School.pdf#page=11"}
+    2020: Cancelled
+    2019: Hamburg, Germany
+    2018: Glasgow, UK
+    2017: Groningen, Netherlands
 confs:
   - year: 2027
     date: May 25-28, 2027

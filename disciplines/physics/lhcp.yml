@@ -1,0 +1,38 @@
+title: LHCP
+title_zh: 大型强子对撞机物理会议
+description: Large Hadron Collider Physics Conference
+society: LHCP International Advisory Committee
+sub: HEP
+tier: 2
+link: https://indico.cern.ch/event/1689315/
+past:
+  source: https://indico.cern.ch/event/1537360/page/38701-previous-lhcp-editions
+  places:
+    2025: Taipei, Taiwan
+    2024: Boston, Massachusetts, USA
+    2023: Belgrade, Serbia
+    2022: Online
+    2021: Online
+    2020: Online
+    2019: Puebla, Mexico
+    2018: Bologna, Italy
+    2017: Shanghai, China
+    2016: Lund, Sweden
+confs:
+  - year: 2026
+    date: May 18-22, 2026
+    place: Paris, France
+    link: https://indico.cern.ch/event/1537360/
+    source: https://indico.cern.ch/event/1537360/
+    timezone: Europe/Paris
+    timeline:
+      - abstract_deadline: '2026-03-20 23:59:00'
+        comment: Poster abstracts
+        source: https://indico.cern.ch/event/1537360/abstracts/
+  # No deadline yet on the poster call: https://indico.cern.ch/event/1689315/page/45308-poster-abstracts
+  - year: 2027
+    date: May 31-June 4, 2027
+    place: Vancouver, British Columbia, Canada
+    link: https://indico.cern.ch/event/1689315/
+    source: https://indico.cern.ch/event/1689315/
+    checked: 2026-12-22

@@ -1,0 +1,53 @@
+title: ENDO
+title_zh: 美国内分泌学会年会
+description: Endocrine Society Annual Meeting
+society: Endocrine Society
+sub: ENDO
+tier: 1
+link: https://www.endocrine.org/meetings-and-events/endo-future-meetings
+past:
+  source: https://www.endocrine.org/meetings-and-events/endo-annual-meetings
+  places:
+    2025: San Francisco, California, USA
+    2024: Boston, Massachusetts, USA
+    2023: Chicago, Illinois, USA
+    2022: Atlanta, Georgia, USA
+    2021: Online
+    2020: Online
+    2019: New Orleans, Louisiana, USA
+    2018: Chicago, Illinois, USA
+    2017: Orlando, Florida, USA
+    2016: Boston, Massachusetts, USA
+confs:
+  - year: 2026
+    date: June 13-16, 2026
+    place: Chicago, Illinois, USA
+    link: https://endo2026.endocrine.org/
+    source: https://www.endocrine.org/meetings-and-events/endo-annual-meetings
+    timezone: unstated
+    timeline:
+      - abstract_deadline: '2026-04-21'
+        comment: Late-breaking abstracts
+        source: https://endo2026.endocrine.org/aaStatic.asp?SFP=R0NIRFZZSkRAMjUyMTRAU3VibWlzc2lvbiBJbnN0cnVjdGlvbnM
+  - year: 2027
+    date: June 5-7, 2027
+    place: Toronto, Ontario, Canada
+    link: https://endo2027.endocrine.org/
+    source: https://www.endocrine.org/meetings-and-events/endo-future-meetings
+    checked: 2026-12-22
+    timezone: America/New_York
+    timeline:
+      - abstract_deadline: '2027-01-14 13:00:00'
+        comment: Regular abstracts
+        source: https://endo2027.endocrine.org/aaStatic.asp?SFP=R1hZRlpVQ1ZAMjgyNTBAQWJzdHJhY3QgSW5mb3JtYXRpb24
+      - abstract_deadline: '2027-04-13'
+        comment: Late-breaking abstracts
+        source: https://endo2027.endocrine.org/aaStatic.asp?SFP=R1hZRlpVQ1ZAMjgyNTBAQWJzdHJhY3QgSW5mb3JtYXRpb24
+        timezone: unstated
+  # No 2028 abstract deadlines are listed at https://www.endocrine.org/meetings-and-events/endo-future-meetings
+  - year: 2028
+    date: June 3-6, 2028
+    place: Boston, Massachusetts, USA
+    link: https://www.endocrine.org/meetings-and-events/endo-future-meetings
+    source: https://www.endocrine.org/meetings-and-events/endo-future-meetings
+    checked: 2026-12-22

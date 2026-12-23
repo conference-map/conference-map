@@ -1,0 +1,57 @@
+title: INTER-NOISE
+title_zh: 国际噪声控制工程大会暨博览会
+description: International Congress and Exposition on Noise Control Engineering
+society: International Institute of Noise Control Engineering
+sub: MECH
+tier: 2
+link: https://i-ince.org/congresses/
+past:
+  source: https://www.inceusa.org/conferences/
+  places:
+    2025: São Paulo, Brazil
+    2024: Nantes, France
+    2023: Chiba, Japan
+    2022: Glasgow, UK
+confs:
+  - year: 2026
+    date: August 9-12, 2026
+    place: Adelaide Convention Centre, Adelaide, Australia
+    link: https://internoise2026.org/
+    source: https://internoise2026.org/
+    timezone: unstated
+    timeline:
+      - abstract_deadline: '2026-02-01'
+        comment: Abstract submission
+        source: https://internoise2026.org/wp-content/uploads/2025/12/IN26-Call-for-Papers-Flyer-A5-1-1.pdf
+      - deadline: '2026-04-01'
+        comment: Assessed papers
+        source: https://internoise2026.org/wp-content/uploads/2025/12/IN26-Call-for-Papers-Flyer-A5-1-1.pdf
+      - deadline: '2026-04-22'
+        comment: Unassessed papers
+        source: https://internoise2026.org/wp-content/uploads/2025/12/IN26-Call-for-Papers-Flyer-A5-1-1.pdf
+  - year: 2027
+    date: August 22-25, 2027
+    place: Padova Congress Centre, Padova, Italy
+    link: https://internoise2027.org/
+    source: https://internoise2027.org/
+    checked: 2026-12-22
+    timezone: unstated
+    timeline:
+      - abstract_deadline: '2027-02-28'
+        comment: Abstract submission
+      - deadline: '2027-04-11'
+        comment: Assessed papers
+      - deadline: '2027-04-25'
+        comment: Unassessed papers
+  - year: 2028
+    date: August 6-9, 2028
+    place: Vancouver Convention Centre, Vancouver, British Columbia, Canada
+    link: https://i-ince.org/congresses/
+    source: https://bod.inceusa.org/bod/194/Files/04.03_2026-09-22_IN28_INCEUSA_BOD.pdf
+    checked: 2026-12-22
+    timezone: unstated
+    timeline:
+      - abstract_deadline: '2028-02-28'
+        comment: Abstract submission
+      - deadline: '2028-05-01'
+        comment: Paper submission

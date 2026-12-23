@@ -1,0 +1,27 @@
+title: LT
+title_zh: 国际低温物理大会
+description: International Conference on Low Temperature Physics
+society: IUPAP Commission C5
+sub: CMP
+tier: 2
+link: https://www.lt30.es/
+past:
+  source: https://www.lt29.jp/invitation.html
+  places:
+    2025: {place: "Bilbao, Spain", source: https://www.lt30.es/}
+    2022: Sapporo, Japan
+    2017: Gothenburg, Sweden
+    2014: Buenos Aires, Argentina
+    2011: Beijing, China
+    2008: Leiden, Netherlands
+    2002: Hiroshima, Japan
+    1999: Helsinki, Finland
+    1996: Prague, Czech Republic
+confs:
+  # No verified submission deadline on https://www.lt30.es/
+  - year: 2028
+    date: TBD
+    place: Pittsburgh, Pennsylvania, USA
+    link: https://www.lt30.es/
+    source: https://www.lt30.es/
+    checked: 2026-12-22

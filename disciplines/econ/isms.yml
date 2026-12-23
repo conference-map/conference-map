@@ -5,6 +5,19 @@ society: INFORMS Society for Marketing Science
 sub: MKT
 tier: 2
 link: https://connect.informs.org/isms/conferences/marketing-science-conference
+past:
+  source: https://connect.informs.org/isms/conferences/marketing-science-conference
+  places:
+    2026: Carcavelos, Portugal
+    2025: Washington, DC, USA
+    2024: Sydney, Australia
+    2023: {place: "Miami, Florida, USA", source: "https://www.informs.org/Meetings-Conferences/INFORMS-Conference-Calendar/2023-ISMS-Marketing-Science-Conference"}
+    2022: Online
+    2021: Online
+    2020: Online
+    2019: Rome, Italy
+    2018: {place: "Philadelphia, Pennsylvania, USA", source: "https://connect.informs.org/communities/community-home/digestviewer/viewthread?CommunityKey=1d5653fa-85c8-46b3-8176-869b140e5e3c&GroupId=469&MessageKey=f363b12d-f30c-4a0c-aec7-b367ba5b48ee&hlmlt=ED&tab=digestviewer"}
+    2017: Los Angeles, California, USA
 confs:
   # The conference submission page was inaccessible. The ISMS December newsletter publishes the call below.
   - year: 2027

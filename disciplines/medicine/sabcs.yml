@@ -1,0 +1,35 @@
+title: SABCS
+title_zh: 圣安东尼奥乳腺癌研讨会
+description: San Antonio Breast Cancer Symposium
+society: Mays Cancer Center at UT Health San Antonio and American Association for Cancer Research
+sub: ONC
+tier: 2
+link: https://sabcs.org/
+confs:
+  - year: 2026
+    date: December 8-11, 2026
+    place: Henry B. González Convention Center, San Antonio, Texas, USA
+    link: https://sabcs.org/
+    source: https://sabcs.org/news/charles-m-perou-phd-faacr-honored-with-2026-william-l-mcguire-memorial-lecture-award/
+    timezone: America/Chicago
+    timeline:
+      - abstract_deadline: '2026-07-13 23:59:00'
+        comment: Regular abstracts
+        source: https://sabcs.org/key-dates/
+      - abstract_deadline: '2026-09-30 23:59:00'
+        comment: Late-breaking abstracts
+        source: https://sabcs.org/key-dates/
+  # No 2027 abstract deadlines are listed at https://www.aacr.org/meeting/san-antonio-breast-cancer-symposium-2027/
+  - year: 2027
+    date: December 7-10, 2027
+    place: Henry B. González Convention Center, San Antonio, Texas, USA
+    link: https://www.aacr.org/meeting/san-antonio-breast-cancer-symposium-2027/
+    source: https://www.aacr.org/meeting/san-antonio-breast-cancer-symposium-2027/
+    checked: 2026-12-22
+  # No 2028 abstract deadlines are listed at https://sabcs.org/media/future-symposia/
+  - year: 2028
+    date: December 5-8, 2028
+    place: TBD
+    link: https://sabcs.org/
+    source: https://sabcs.org/media/future-symposia/
+    checked: 2026-12-22

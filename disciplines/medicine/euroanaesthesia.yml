@@ -1,0 +1,35 @@
+title: Euroanaesthesia
+title_zh: 欧洲麻醉学大会
+description: Euroanaesthesia Congress
+society: European Society of Anaesthesiology and Intensive Care
+sub: SURG
+tier: 2
+link: https://euroanaesthesia.org/
+confs:
+  - year: 2026
+    date: June 6-8, 2026
+    place: Rotterdam, Netherlands
+    link: https://euroanaesthesia.org/2026/
+    source: https://euroanaesthesia.org/2026/
+    timezone: unstated
+    timeline:
+      - abstract_deadline: '2025-12-05'
+        comment: Abstract submission
+  - year: 2027
+    date: May 29-31, 2027
+    place: Copenhagen, Denmark
+    link: https://euroanaesthesia.org/2027/
+    source: https://euroanaesthesia.org/2027/
+    checked: 2026-12-22
+    timezone: CET
+    timeline:
+      - abstract_deadline: '2026-12-10 23:59:00'
+        comment: Abstract submission
+        source: https://euroanaesthesia.org/2027/wp-content/uploads/sites/7/2026/10/EA27_Abstract_Submission_Guidelines-2.0.pdf
+  # No submission deadlines listed on https://euroanaesthesia.org/2028/
+  - year: 2028
+    date: May 20-22, 2028
+    place: Vienna, Austria
+    link: https://euroanaesthesia.org/2028/
+    source: https://euroanaesthesia.org/2028/
+    checked: 2026-12-22

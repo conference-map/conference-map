@@ -1,0 +1,42 @@
+title: ECPR General Conference
+title_zh: 欧洲政治研究联盟大会
+description: European Consortium for Political Research General Conference
+society: European Consortium for Political Research
+sub: POL
+tier: 2
+link: https://ecpr.eu/GeneralConference
+past:
+  source: https://ecpr.eu/events/pasteventlist.aspx?EventTypeID=2
+  places:
+    2025: Thessaloniki, Greece
+    2024: Dublin, Ireland
+    2023: Prague, Czech Republic
+    2022: Innsbruck, Austria
+    2021: Online
+    2020: Online
+    2019: Wrocław, Poland
+    2018: Hamburg, Germany
+    2017: Oslo, Norway
+    2016: Prague, Czech Republic
+confs:
+  - year: 2026
+    date: September 8-11, 2026
+    place: Jagiellonian University, Kraków, Poland
+    link: https://ecpr.eu/Events/349
+    source: https://ecpr.eu/Events/349
+    timezone: Europe/London
+    timeline:
+      - abstract_deadline: '2026-01-09 00:00:00'
+        comment: Panel and paper proposals; earlier interpretation of midnight UK time
+        source: https://ecpr.eu/Events/Event/Content?EventID=349&ID=1588
+  - year: 2027
+    date: September 7-10, 2027
+    place: Pompeu Fabra University, Barcelona, Spain
+    link: https://ecpr.eu/Events/373
+    source: https://ecpr.eu/Events/373
+    checked: 2026-12-22
+    timezone: Europe/London
+    timeline:
+      - abstract_deadline: '2027-01-08 00:00:00'
+        comment: Panel and paper proposals; earlier interpretation of midnight UK time
+        source: https://ecpr.eu/Events/Event/Content?EventID=373&ID=1710

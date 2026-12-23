@@ -1,0 +1,41 @@
+title: IAHR World Congress
+title_zh: 国际水利与环境工程学会世界大会
+description: IAHR World Congress
+society: International Association for Hydro-Environment Engineering and Research
+sub: CIVIL
+tier: 2
+link: https://www.iahr.org/index/detail/201
+past:
+  source: https://www.iahr.org/index/detail/201
+  places:
+    2025: Singapore
+    2023: Vienna, Austria
+    2022: Granada, Spain
+    2019: Panama City, Panama
+    2017: Kuala Lumpur, Malaysia
+    2015: The Hague, Netherlands
+    2013: Chengdu, China
+    2011: Brisbane, Australia
+    2009: Vancouver, British Columbia, Canada
+    2007: Venice, Italy
+confs:
+  - year: 2027
+    date: June 28-July 2, 2027
+    place: Bari, Italy
+    link: https://www.iahr2027.org/
+    source: https://www.iahr.org/index/detail/2530
+    checked: 2026-12-22
+    timezone: unstated
+    timeline:
+      - abstract_deadline: '2027-01-15'
+        comment: Abstracts
+      - deadline: '2027-03-15'
+        comment: Optional proceedings papers
+        source: https://www.iahr2027.org/paper-submission.htm
+  # No submission dates listed on https://www.iahr.org/index/detail/201
+  - year: 2029
+    date: August 26-September 1, 2029
+    place: Kobe, Japan
+    link: https://www.iahr.org/index/detail/201
+    source: https://www.iahr.org/index/detail/201
+    checked: 2026-12-22

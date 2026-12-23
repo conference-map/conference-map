@@ -5,6 +5,10 @@ society: American Marketing Association
 sub: MKT
 tier: 1
 link: https://www.ama.org/events/?event_type=academic
+past:
+  places:
+    2026: {place: "Denver, Colorado, USA", source: https://www.ama.org/events/general/2026-ama-summer-academic-conference/}
+    2025: {place: "Chicago, Illinois, USA", source: https://www.ama.org/events/academic/2025-ama-summer-academic-conference/}
 confs:
   - year: 2027
     date: August 6-8, 2027

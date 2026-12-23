@@ -1,0 +1,30 @@
+title: Neutrino
+title_zh: 国际中微子物理与天体物理会议
+description: International Conference on Neutrino Physics and Astrophysics
+society: International Neutrino Conference Committee
+sub: HEP
+tier: 2
+link: https://conferences.fnal.gov/nu2020/conference-series/
+past:
+  source: https://conferences.fnal.gov/nu2020/conference-series/
+  places:
+    2024: Milan, Italy
+    2020: Online
+    2018: Heidelberg, Germany
+    2016: London, UK
+    2014: Boston, Massachusetts, USA
+    2012: Kyoto, Japan
+    2010: Athens, Greece
+    2008: Christchurch, New Zealand
+    2006: Santa Fe, New Mexico, USA
+confs:
+  # The first bulletin dates the scientific meeting from June 22. Indico includes June 21.
+  - year: 2026
+    date: June 22-26, 2026
+    place: University of California, Irvine, California, USA
+    link: https://indico.global/event/15740/
+    source: https://indico.global/event/15740/attachments/68079/132025/Bulletin%201.pdf
+    timezone: unstated
+    timeline:
+      - abstract_deadline: '2026-02-15'
+        comment: Poster abstracts; first bulletin cutoff, Indico lists March 1 at 23:59 Pacific

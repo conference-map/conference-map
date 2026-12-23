@@ -1,0 +1,41 @@
+title: IADR General Session
+title_zh: 国际牙科、口腔与颅面研究协会大会
+description: IADR General Session & Exhibition
+society: International Association for Dental, Oral, and Craniofacial Research
+sub: EYE
+tier: 1
+link: https://www.iadr.org/events
+past:
+  source: https://www.iadr.org/events
+  places:
+    2025: Barcelona, Spain
+    2024: New Orleans, Louisiana, USA
+confs:
+  - year: 2026
+    date: March 25-28, 2026
+    place: San Diego, California, USA
+    link: https://www.iadr.org/events/2026iags
+    source: https://www.iadr.org/events/2026iags
+    timezone: America/Los_Angeles
+    timeline:
+      - abstract_deadline: '2025-10-27 23:59:00'
+        comment: Regular abstracts
+        source: https://www.iadr.org/26IAGS_CallforAbstracts#page=1
+  - year: 2027
+    date: June 23-26, 2027
+    place: Melbourne, Australia
+    link: https://www.iadr.org/events/2027iags
+    source: https://www.iadr.org/events/2027iags
+    checked: 2026-12-22
+    timezone: America/Los_Angeles
+    timeline:
+      - abstract_deadline: '2027-01-26 23:59:00'
+        comment: Regular abstracts
+        source: https://www.iadr.org/events/2027iags/2027-iadrapr-general-session-frequently-asked-questions
+  # No abstract deadline listed on https://www.iadr.org/events/2028-iadraadocrcadr-general-session-exhibition
+  - year: 2028
+    date: March 15-18, 2028
+    place: Baltimore, Maryland, USA
+    link: https://www.iadr.org/events/2028-iadraadocrcadr-general-session-exhibition
+    source: https://www.iadr.org/events/2028-iadraadocrcadr-general-session-exhibition
+    checked: 2026-12-22

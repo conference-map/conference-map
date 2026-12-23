@@ -5,6 +5,19 @@ society: Association for Information Systems
 sub: IS
 tier: 2
 link: https://aisnet.org/conferences/amcis/
+past:
+  source: https://aisnet.org/conferences/amcis/
+  places:
+    2026: Reno, Nevada, USA
+    2025: Montreal, Quebec, Canada
+    2024: Salt Lake City, Utah, USA
+    2023: Panama City, Panama
+    2022: Minneapolis, Minnesota, USA
+    2021: Online
+    2020: Online
+    2019: Cancun, Mexico
+    2018: New Orleans, Louisiana, USA
+    2017: Boston, Massachusetts, USA
 confs:
   # The call for minitrack proposals gives July 26-30, 2027:
   # https://amcis2027.aisconferences.org/submissions/call-for-minitrack-proposals/

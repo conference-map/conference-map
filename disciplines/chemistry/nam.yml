@@ -1,0 +1,38 @@
+title: NAM
+title_zh: 北美催化学会会议
+description: North American Catalysis Society Meeting
+society: North American Catalysis Society
+sub: CAT
+tier: 2
+link: https://nacatsoc.org/resources/list-of-future-nam/
+past:
+  source: https://nacatsoc.org/resources/nam/
+  places:
+    2025: Atlanta, Georgia, USA
+    2023: Providence, Rhode Island, USA
+    2022: New York City, New York, USA
+    2019: Chicago, Illinois, USA
+    2017: Denver, Colorado, USA
+    2015: Pittsburgh, Pennsylvania, USA
+    2013: Louisville, Kentucky, USA
+    2011: Detroit, Michigan, USA
+    2009: San Francisco, California, USA
+    2007: Houston, Texas, USA
+confs:
+  - year: 2027
+    date: June 13-18, 2027
+    place: Toronto, Ontario, Canada
+    link: https://www.nam30.org/
+    source: https://iacs-catalysis.org/?tribe_events=nam30
+    checked: 2026-12-22
+    timezone: unstated
+    timeline:
+      - abstract_deadline: '2026-11-15'
+        comment: Regular abstracts
+  # No submission deadline is listed at https://nacatsoc.org/resources/list-of-future-nam/
+  - year: 2029
+    date: TBD
+    place: Philadelphia, Pennsylvania, USA
+    link: https://nacatsoc.org/resources/list-of-future-nam/
+    source: https://nacatsoc.org/resources/list-of-future-nam/
+    checked: 2026-12-22

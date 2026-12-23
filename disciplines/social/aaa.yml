@@ -1,0 +1,45 @@
+title: AAA Annual Meeting
+title_zh: 美国人类学会年会
+description: American Anthropological Association Annual Meeting
+society: American Anthropological Association
+sub: ANTH
+tier: 1
+link: https://annualmeeting.americananthro.org/
+past:
+  source: https://annualmeeting.americananthro.org/future-past/
+  places:
+    2025: New Orleans, Louisiana, USA
+    2024: Tampa, Florida, USA
+    2023: Toronto, Ontario, Canada
+    2022: Seattle, Washington, USA
+    2021: Baltimore, Maryland, USA
+    2020: Cancelled
+    2019: Vancouver, British Columbia, Canada
+    2018: San Jose, California, USA
+    2017: Washington, D.C., USA
+    2016: Minneapolis, Minnesota, USA
+confs:
+  - year: 2026
+    date: November 18-22, 2026
+    place: St. Louis, Missouri, USA
+    link: https://annualmeeting.americananthro.org/
+    source: https://annualmeeting.americananthro.org/future-past/
+    timezone: America/New_York
+    timeline:
+      - abstract_deadline: '2026-05-06 23:59:00'
+        comment: Paper proposals, poster proposals, session proposals
+        source: https://annualmeeting.americananthro.org/submit/embed/
+  # No submission deadline found on https://annualmeeting.americananthro.org/future-past/
+  - year: 2027
+    date: November 17-21, 2027
+    place: Portland, Oregon, USA
+    link: https://annualmeeting.americananthro.org/future-past/
+    source: https://annualmeeting.americananthro.org/future-past/
+    checked: 2026-12-22
+  # No submission deadline found on https://annualmeeting.americananthro.org/future-past/
+  - year: 2028
+    date: November 1-4, 2028
+    place: Denver, Colorado, USA
+    link: https://annualmeeting.americananthro.org/future-past/
+    source: https://annualmeeting.americananthro.org/future-past/
+    checked: 2026-12-22

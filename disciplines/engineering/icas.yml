@@ -1,0 +1,47 @@
+title: ICAS Congress
+title_zh: 国际航空科学理事会大会
+description: Congress of the International Council of the Aeronautical Sciences
+society: International Council of the Aeronautical Sciences
+sub: AERO
+tier: 2
+link: https://icas.org/
+past:
+  source: https://www.icas.org/history/history.php
+  places:
+    2024: Florence, Italy
+    2022: Stockholm, Sweden
+    2021: {place: "Shanghai, China", source: https://www.icas.org/archive/congress_reports/report2021.php}
+    2018: Belo Horizonte, Brazil
+    2016: Daejeon, South Korea
+    2014: Saint Petersburg, Russia
+    2012: Brisbane, Australia
+    2010: Nice, France
+    2008: Anchorage, Alaska, USA
+    2006: Hamburg, Germany
+confs:
+  - year: 2026
+    date: September 13-18, 2026
+    place: Sydney, Australia
+    link: https://icas2026.com/
+    source: https://icas2026.com/news/registration-opens-for-icas-2026-in-sydney/
+    timezone: unstated
+    timeline:
+      - abstract_deadline: '2026-01-24 23:59:00'
+        comment: Abstracts; extended from January 10
+        timezone: CET
+      - deadline: '2026-06-15'
+        comment: Full papers
+  # The ICAS event table lists September 17-22; the introduction says September 17-25. No deadlines listed at https://icas.org/
+  - year: 2028
+    date: September 17-22, 2028
+    place: Montréal, Quebec, Canada
+    link: https://www.icas2028.com/
+    source: https://icas.org/
+    checked: 2026-12-22
+  # Only September 2030 is announced; no submission dates listed at https://icas.org/
+  - year: 2030
+    date: TBD
+    place: Krakow, Poland
+    link: https://www.icas2030.com/
+    source: https://icas.org/
+    checked: 2026-12-22

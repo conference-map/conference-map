@@ -5,6 +5,19 @@ society: American Meteorological Society
 sub: ATM
 tier: 1
 link: https://www.ametsoc.org/ams/meetings-events/upcoming-meetings/annual-meeting/
+past:
+  source: https://www.ametsoc.org/AMS/index.cfm/meetings-events/past-meetings/
+  places:
+    2025: New Orleans, Louisiana, USA
+    2024: Baltimore, Maryland, USA
+    2023: Denver, Colorado, USA
+    2022: Houston, Texas, USA
+    2021: Online
+    2020: Boston, Massachusetts, USA
+    2019: Phoenix, Arizona, USA
+    2018: Austin, Texas, USA
+    2017: Seattle, Washington, USA
+    2016: New Orleans, Louisiana, USA
 confs:
   - year: 2026
     date: January 25-29, 2026

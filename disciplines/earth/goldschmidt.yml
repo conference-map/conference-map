@@ -5,6 +5,19 @@ society: Geochemical Society; European Association of Geochemistry
 sub: GEO
 tier: 1
 link: https://goldschmidt.info/
+past:
+  source: https://www.eag.org/events/goldschmidt/
+  places:
+    2025: Prague, Czech Republic
+    2024: Chicago, Illinois, USA
+    2023: Lyon, France
+    2022: Honolulu, Hawaii, USA
+    2021: Online
+    2020: Online
+    2019: Barcelona, Spain
+    2018: Boston, Massachusetts, USA
+    2017: Paris, France
+    2016: Yokohama, Japan
 confs:
   - year: 2026
     date: July 12-17, 2026

@@ -1,0 +1,31 @@
+title: INQUA Congress
+title_zh: 国际第四纪研究联合会大会
+description: International Union for Quaternary Research Congress
+society: International Union for Quaternary Research
+sub: GEO
+tier: 2
+link: https://www.inqua.org/our-organisation/inqua-congress
+past:
+  source: https://www.inqua.org/our-organisation/inqua-congress
+  places:
+    2023: Rome, Italy
+    2019: Dublin, Ireland
+    2011: Bern, Switzerland
+    2007: Cairns, Australia
+    2003: Reno, Nevada, USA
+    1999: Durban, South Africa
+    1995: Berlin, Germany
+    1991: Beijing, China
+    1987: Ottawa, Ontario, Canada
+confs:
+  - year: 2027
+    date: January 28-February 3, 2027
+    place: Indira Gandhi Pratishthan, Lucknow, India
+    link: https://www.inquaindia2027.in/
+    source: https://www.inquaindia2027.in/schedule
+    checked: 2026-12-22
+    timezone: unstated
+    timeline:
+      - abstract_deadline: '2026-04-08'
+        comment: Oral and poster abstracts
+        source: https://www.inqua.org/recent-developments/abstract-submission-open-xxii-inqua-2027-congress

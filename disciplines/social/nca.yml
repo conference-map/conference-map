@@ -1,0 +1,55 @@
+title: NCA Annual Convention
+title_zh: 美国传播学会年会
+description: National Communication Association Annual Convention
+society: National Communication Association
+sub: COMM
+tier: 2
+link: https://www.natcom.org/past-future-conventions/
+past:
+  source: https://www.natcom.org/past-future-conventions/
+  places:
+    2025: Denver, Colorado, USA
+    2024: New Orleans, Louisiana, USA
+    2023: National Harbor, Maryland, USA
+    2022: New Orleans, Louisiana, USA
+    2021: Seattle, Washington, USA
+    2020: Online
+    2019: Baltimore, Maryland, USA
+    2018: Salt Lake City, Utah, USA
+    2017: Dallas, Texas, USA
+    2016: Philadelphia, Pennsylvania, USA
+confs:
+  - year: 2026
+    date: November 19-22, 2026
+    place: New Orleans, Louisiana, USA
+    link: https://www.natcom.org/past-future-conventions/
+    source: https://www.natcom.org/past-future-conventions/
+    timezone: America/Los_Angeles
+    timeline:
+      - deadline: '2026-03-25 23:59:00'
+        comment: Individual papers
+        source: https://www.natcom.org/convention-resources/
+      - abstract_deadline: '2026-03-25 23:59:00'
+        comment: Panel and paper session proposals
+        source: https://www.natcom.org/convention-resources/
+  - year: 2027
+    date: November 19-22, 2027
+    place: Orlando, Florida, USA
+    link: https://www.natcom.org/past-future-conventions/
+    source: https://www.natcom.org/past-future-conventions/
+    checked: 2026-12-22
+    timezone: America/Los_Angeles
+    timeline:
+      - deadline: '2027-03-31 23:59:00'
+        comment: Individual papers
+        source: https://www.natcom.org/wp-content/uploads/2026/12/2027-Planner-Guide-2-1.pdf
+      - abstract_deadline: '2027-03-31 23:59:00'
+        comment: Panel and paper session proposals
+        source: https://www.natcom.org/wp-content/uploads/2026/12/2027-Planner-Guide-2-1.pdf
+  # No submission deadline is listed on the Past & Future Conventions page.
+  - year: 2028
+    date: November 16-19, 2028
+    place: Indianapolis, Indiana, USA
+    link: https://www.natcom.org/past-future-conventions/
+    source: https://www.natcom.org/past-future-conventions/
+    checked: 2026-12-22

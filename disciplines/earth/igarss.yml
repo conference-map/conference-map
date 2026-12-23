@@ -5,6 +5,19 @@ society: IEEE Geoscience and Remote Sensing Society
 sub: RS
 tier: 1
 link: https://www.grss-ieee.org/conferences/future-igarss/
+past:
+  source: https://www.grss-ieee.org/about/history/history-of-igarss-and-geoscience-electronics-group-symposia/
+  places:
+    2025: {place: "Brisbane, Australia", source: https://www.grss-ieee.org/event/2025-ieee-international-geoscience-and-remote-sensing-symposium-igarss-2025/}
+    2024: {place: "Athens, Greece", source: https://www.grss-ieee.org/event/2024-ieee-international-geoscience-and-remote-sensing-symposium-igarss-2024/}
+    2023: Pasadena, California, USA
+    2022: Kuala Lumpur, Malaysia
+    2021: {place: "Online", source: https://www.grss-ieee.org/wp-content/uploads/2023/12/IGARSS_Manual_v2023-1.pdf#page=25}
+    2020: Online
+    2019: Yokohama, Japan
+    2018: Valencia, Spain
+    2017: Fort Worth, Texas, USA
+    2016: Beijing, China
 confs:
   - year: 2026
     date: August 9-14, 2026

@@ -1,0 +1,44 @@
+title: APEC
+title_zh: 应用电力电子会议暨展览会
+description: IEEE Applied Power Electronics Conference and Exposition
+society: IEEE Power Electronics Society, IEEE Industry Applications Society, and Power Sources Manufacturers Association
+sub: EE
+tier: 1
+link: https://apec-conf.org/
+past:
+  source: https://apec-conf.org/about/history/
+  places:
+    2025: Atlanta, Georgia, USA
+    2024: Long Beach, California, USA
+    2023: Orlando, Florida, USA
+    2022: Houston, Texas, USA
+    2021: Online
+    2020: Online
+    2019: Anaheim, California, USA
+    2018: San Antonio, Texas, USA
+    2017: Tampa, Florida, USA
+    2016: Long Beach, California, USA
+confs:
+  - year: 2026
+    date: March 22-26, 2026
+    place: Henry B. González Convention Center, San Antonio, Texas, USA
+    link: https://apec-conf.org/
+    source: https://apec-conf.org/wp-content/uploads/2026/03/APEC-2026-Program-Book-20260223.pdf
+  - year: 2027
+    date: March 7-11, 2027
+    place: Ernest N. Morial Convention Center, New Orleans, Louisiana, USA
+    link: https://apec-conf.org/
+    source: https://apec-conf.org/about/future-locations-dates/
+    checked: 2026-12-22
+    timezone: unstated
+    timeline:
+      - abstract_deadline: '2026-08-21'
+        comment: Technical session digests, industry presentation proposals
+        source: https://apec-conf.org/speakers/ts-author-info/
+  # APEC's Future Locations & Dates lists no 2028 submission deadlines.
+  - year: 2028
+    date: March 5-9, 2028
+    place: Phoenix Convention Center, Phoenix, Arizona, USA
+    link: https://apec-conf.org/
+    source: https://apec-conf.org/about/future-locations-dates/
+    checked: 2026-12-22

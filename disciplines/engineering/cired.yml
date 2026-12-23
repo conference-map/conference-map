@@ -1,0 +1,28 @@
+title: CIRED
+title_zh: 国际配电会议暨展览会
+description: International Conference & Exhibition on Electricity Distribution
+society: CIRED
+sub: EE
+tier: 2
+link: https://www.cired.net/
+past:
+  source: https://www.cired.net/publications/proceedings-special-reports/
+  places:
+    2025: Geneva, Switzerland
+    2023: Rome, Italy
+    2021: Online
+    2019: Madrid, Spain
+    2017: Glasgow, United Kingdom
+confs:
+  - year: 2027
+    date: June 14-17, 2027
+    place: Stockholm, Sweden
+    link: https://2027.cired.net/
+    source: https://2027.cired.net/key-dates/
+    checked: 2026-12-22
+    timezone: unstated
+    timeline:
+      - abstract_deadline: '2026-09-14'
+        comment: Abstract submission
+      - deadline: '2027-01-22'
+        comment: Full papers

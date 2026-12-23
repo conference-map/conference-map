@@ -1,0 +1,59 @@
+title: IPAC
+title_zh: 国际粒子加速器会议
+description: International Particle Accelerator Conference
+society: International Particle Accelerator Conferences Coordination Committee
+sub: HEP
+tier: 2
+link: https://www.eps-ag.org/accelerator-conferences/
+past:
+  source: https://www.eps-ag.org/accelerator-conferences/
+  places:
+    2025: Taipei, Taiwan
+    2024: Nashville, Tennessee, USA
+    2023: Venice, Italy
+    2022: Bangkok, Thailand
+    2021: Online
+    2019: Melbourne, Australia
+    2018: Vancouver, British Columbia, Canada
+    2017: Copenhagen, Denmark
+    2016: Busan, South Korea
+confs:
+  - year: 2026
+    date: May 17-22, 2026
+    place: Deauville, France
+    link: https://www.ipac26.org/
+    source: https://www.ipac26.org/
+    timezone: Europe/Paris
+    timeline:
+      - abstract_deadline: '2025-12-03'
+        comment: Abstract submission
+        source: https://www.ipac26.org/dates-and-deadlines/
+        timezone: unstated
+      - deadline: '2026-04-01 23:59:00'
+        comment: Light peer review papers
+        source: https://www.ipac26.org/paper-preparation/
+      - deadline: '2026-05-13 23:59:00'
+        comment: Proceedings papers
+        source: https://www.ipac26.org/paper-preparation/
+  - year: 2027
+    date: May 23-28, 2027
+    place: Huntington Place, Detroit, Michigan, USA
+    link: https://ipac27.org/
+    source: https://ipac27.org/
+    checked: 2026-12-22
+    timezone: America/Detroit
+    timeline:
+      - abstract_deadline: '2026-12-02 17:00:00'
+        comment: Abstract submission; the call text gives the earlier cutoff
+        source: https://indico.jacow.org/event/109/abstracts/
+      - deadline: '2027-05-20'
+        comment: Proceedings papers
+        source: https://ipac27.org/authors/paper-preparation/
+        timezone: unstated
+  # The JACoW upcoming conferences list gives no submission deadlines.
+  - year: 2028
+    date: June 4-9, 2028
+    place: Tokyo, Japan
+    link: https://jacow.org/About/UpcomingConferences
+    source: https://jacow.org/About/UpcomingConferences
+    checked: 2026-12-22

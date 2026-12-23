@@ -1,0 +1,44 @@
+title: EPSC
+title_zh: 欧洲行星科学大会
+description: Europlanet Science Congress
+society: Europlanet
+sub: PLANET
+tier: 2
+link: https://www.europlanet.org/epsc/
+past:
+  source: https://www.europlanet.org/european-planetary-science-congress/
+  places:
+    2025: Helsinki, Finland
+    2024: Berlin, Germany
+    2023: San Antonio, Texas, USA
+    2022: Granada, Spain
+    2021: Online
+    2020: Online
+    2019: Geneva, Switzerland
+    2018: Berlin, Germany
+    2017: Riga, Latvia
+    2016: Pasadena, California, USA
+confs:
+  - year: 2026
+    date: September 6-11, 2026
+    place: The Hague, Netherlands
+    link: https://www.epsc2026.eu/
+    source: https://www.epsc2026.eu/guidelines/timeline.html
+    timezone: Europe/Amsterdam
+    timeline:
+      - abstract_deadline: '2026-05-13 13:00:00'
+        comment: Abstract submission
+  # No abstract deadline is listed on https://www.europlanet.org/european-planetary-science-congress/
+  - year: 2027
+    date: September 19-24, 2027
+    place: Pierre Baudis Congress Centre, Toulouse, France
+    link: https://www.europlanet.org/european-planetary-science-congress/
+    source: https://www.europlanet.org/european-planetary-science-congress/
+    checked: 2026-12-22
+  # No abstract deadline is listed on https://www.europlanet.org/european-planetary-science-congress/
+  - year: 2028
+    date: September 24-29, 2028
+    place: Padova Congress, Padova, Italy
+    link: https://www.europlanet.org/european-planetary-science-congress/
+    source: https://www.europlanet.org/european-planetary-science-congress/
+    checked: 2026-12-22

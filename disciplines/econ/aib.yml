@@ -5,6 +5,19 @@ society: Academy of International Business
 sub: MGT
 tier: 2
 link: https://www.aib.world/events/future-annual-meetings/
+past:
+  source: https://www.aib.world/about/history/past-conferences/past-annual-meetings/
+  places:
+    2026: Manchester, United Kingdom
+    2025: Louisville, Kentucky, USA
+    2024: Seoul, South Korea
+    2023: Warsaw, Poland
+    2022: Miami, Florida, USA
+    2021: Online
+    2020: Online
+    2019: Copenhagen, Denmark
+    2018: Minneapolis, Minnesota, USA
+    2017: Dubai, United Arab Emirates
 confs:
   - year: 2027
     date: June 26-30, 2027

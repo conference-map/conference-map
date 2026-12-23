@@ -1,0 +1,49 @@
+title: Law and Society Association Annual Meeting
+title_zh: 法律与社会学会年会
+description: Law and Society Association Annual Meeting
+society: Law and Society Association
+sub: LAW
+tier: 1
+link: https://www.lawandsociety.org/annual-meetings/
+past:
+  source: https://www.lawandsociety.org/annual-meetings/
+  places:
+    2025: Chicago, Illinois, USA
+    2024: Denver, Colorado, USA
+    2023: San Juan, Puerto Rico
+    2022: Lisbon, Portugal
+    2021: Online
+    2020: Online
+    2019: Washington, D.C., USA
+    2018: Toronto, Ontario, Canada
+    2017: Mexico City, Mexico
+    2016: New Orleans, Louisiana, USA
+confs:
+  - year: 2026
+    date: May 28-31, 2026
+    place: San Francisco, California, USA
+    link: https://www.lawandsociety.org/sanfrancisco-2026-homepage/
+    source: https://www.lawandsociety.org/timeline-registration/
+    timezone: America/New_York
+    timeline:
+      - abstract_deadline: '2025-10-29 17:00:00'
+        comment: Individual abstracts, session proposals
+  # June 22-25 is in person. June 26 is online.
+  - year: 2027
+    date: June 22-26, 2027
+    place: University of Hong Kong, Hong Kong, China
+    link: https://www.lawandsociety.org/2026/09/10/call-for-papers-2027-global-meeting-on-law-and-society/
+    source: https://www.lawandsociety.org/2026/09/10/call-for-papers-2027-global-meeting-on-law-and-society/
+    checked: 2026-12-22
+    timezone: America/New_York
+    timeline:
+      - abstract_deadline: '2026-11-03 17:00:00'
+        comment: Individual abstracts, session proposals; extended from October 27
+        source: https://www.lawandsociety.org/timeline-registration-hong-kong-2027/
+  # No submission deadline listed on https://www.lawandsociety.org/annual-meetings/
+  - year: 2028
+    date: June 1-4, 2028
+    place: Portland, Oregon, USA
+    link: https://www.lawandsociety.org/annual-meetings/
+    source: https://www.lawandsociety.org/annual-meetings/
+    checked: 2026-12-22

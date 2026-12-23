@@ -1,0 +1,35 @@
+title: ISPSD
+title_zh: 国际功率半导体器件与集成电路研讨会
+description: IEEE International Symposium on Power Semiconductor Devices and ICs
+society: IEEE
+sub: IC
+tier: 2
+link: https://ispsd2027.com/
+past:
+  source: https://www.iee.jp/event/international_conf/
+  places:
+    2025: Kumamoto, Japan
+    2024: Bremen, Germany
+    2022: Vancouver, British Columbia, Canada
+    2020: Online
+    2019: Shanghai, China
+    2018: Chicago, Illinois, USA
+    2017: Sapporo, Japan
+    2016: Prague, Czech Republic
+confs:
+  - year: 2026
+    date: May 24-28, 2026
+    place: Las Vegas, Nevada, USA
+    link: https://ieeeevents.swoogo.com/ISPSD2026
+    source: https://ieeeevents.swoogo.com/ISPSD2026
+  - year: 2027
+    date: June 13-17, 2027
+    place: Taipei International Convention Center, Taipei, Taiwan
+    link: https://ispsd2027.com/
+    source: https://ispsd2027.com/wp-content/uploads/2026/11/ISPSD-2027_Sponsorship-Prospectus_Oct-2026.pdf
+    checked: 2026-12-22
+    timezone: Etc/GMT+6
+    timeline:
+      - deadline: '2026-12-23 23:59:00'
+        comment: Four-page papers; extended from December 16
+        source: https://ispsd2027.com/paper-submission/

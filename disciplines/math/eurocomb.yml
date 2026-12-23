@@ -1,0 +1,31 @@
+title: EUROCOMB
+title_zh: 欧洲组合学、图论与应用会议
+description: European Conference on Combinatorics, Graph Theory and Applications
+society: Leipzig University, Max Planck Institute for Mathematics in the Sciences and TU Bergakademie Freiberg
+sub: PURE
+tier: 2
+link: https://www.mis.mpg.de/events/series/european-conference-on-combinatorics-graph-theory-and-applications-eurocomb27
+past:
+  source: https://kam.mff.cuni.cz/~honza/EUROCOMB%2725_analytics.pdf#page=8
+  places:
+    2025: Budapest, Hungary
+    2023: Prague, Czech Republic
+    2021: {place: Online, source: https://real.mtak.hu/130866/1/2021_Book_ExtendedAbstractsEuroComb2021.pdf}
+    2019: Bratislava, Slovakia
+    2017: Vienna, Austria
+    2015: Bergen, Norway
+    2013: Pisa, Italy
+    2011: Budapest, Hungary
+    2009: Bordeaux, France
+    2007: Seville, Spain
+confs:
+  - year: 2027
+    date: August 23-27, 2027
+    place: Leipzig, Germany
+    link: https://www.mis.mpg.de/events/series/european-conference-on-combinatorics-graph-theory-and-applications-eurocomb27
+    source: https://www.mis.mpg.de/events/series/european-conference-on-combinatorics-graph-theory-and-applications-eurocomb27
+    checked: 2026-12-22
+    timezone: unstated
+    timeline:
+      - abstract_deadline: '2027-03-22'
+        comment: Extended abstracts

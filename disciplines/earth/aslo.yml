@@ -7,6 +7,19 @@ society: Association for the Sciences of Limnology and Oceanography
 sub: OCEAN
 tier: 2
 link: https://www.aslo.org/meetings/
+past:
+  source: https://www.aslo.org/meetings/
+  places:
+    2025: Charlotte, North Carolina, USA
+    2023: Palma de Mallorca, Spain
+    2021: Online
+    2019: San Juan, Puerto Rico, USA
+    2017: Honolulu, Hawaii, USA
+    2015: Granada, Spain
+    2013: New Orleans, Louisiana, USA
+    2011: San Juan, Puerto Rico, USA
+    2009: Nice, France
+    2007: Santa Fe, New Mexico, USA
 confs:
   - year: 2027
     date: February 28-March 5, 2027

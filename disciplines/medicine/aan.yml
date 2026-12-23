@@ -1,0 +1,41 @@
+title: AAN Annual Meeting
+title_zh: 美国神经病学学会年会
+description: American Academy of Neurology Annual Meeting
+society: American Academy of Neurology
+sub: NEURO
+tier: 1
+link: https://www.aan.com/events/annual-meeting
+past:
+  source: https://www.aan.com/events/on-demand-and-past-events
+  places:
+    2025: San Diego, California, USA
+    2024: Denver, Colorado, USA
+    2023: Boston, Massachusetts, USA
+confs:
+  - year: 2026
+    date: April 18-22, 2026
+    place: Chicago, Illinois, USA
+    link: https://www.aan.com/events/annual-meeting
+    source: https://www.aan.com/PressRoom/home/PressRelease/5299
+    timezone: America/Chicago
+    timeline:
+      - abstract_deadline: '2025-10-14 23:59:00'
+        comment: Regular abstracts
+        source: https://submissions.mirasmart.com/AAN2026/PDF/2026%20Abstract%20Guidelines.pdf
+      - abstract_deadline: '2026-01-28 23:59:00'
+        comment: Late-breaking abstracts
+        source: https://submissions.mirasmart.com/AAN2026/PDF/2026%20Late%20Breaking%20Science%20Abstract%20Guidelines.pdf
+  - year: 2027
+    date: May 1-5, 2027
+    place: Washington, D.C., USA
+    link: https://www.aan.com/events/annual-meeting
+    source: https://www.aan.com/PressRoom/Home/PressRelease/5382
+    checked: 2026-12-22
+    timezone: America/Chicago
+    timeline:
+      - abstract_deadline: '2026-10-13 23:59:00'
+        comment: Regular abstracts
+        source: https://www.aan.com/events/annual-meeting/abstracts
+      - abstract_deadline: '2027-02-10 23:59:00'
+        comment: Late-breaking abstracts
+        source: https://www.aan.com/events/annual-meeting/abstracts

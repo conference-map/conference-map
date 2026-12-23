@@ -1,0 +1,40 @@
+title: AILA World Congress
+title_zh: 世界应用语言学大会
+description: AILA World Congress of Applied Linguistics
+society: International Association of Applied Linguistics
+sub: LING
+tier: 1
+link: https://aila.info/events/aila-world-congresses/
+past:
+  source: https://aila.info/events/past-aila-world-congresses/
+  places:
+    2024: {place: "Kuala Lumpur, Malaysia", source: https://aila.info/aila-world-congresses-aila/}
+    2023: Lyon, France
+    2021: {place: Online, source: https://aila.info/19th-aila-world-congress/}
+    2017: Rio de Janeiro, Brazil
+    2014: Brisbane, Australia
+    2011: Beijing, China
+    2008: Essen, Germany
+    2005: Madison, Wisconsin, USA
+    2002: Singapore
+    1999: Tokyo, Japan
+confs:
+  # The association and congress header give August 9-13. The venue introduction says August 8-13.
+  - year: 2027
+    date: August 9-13, 2027
+    place: Vancouver, British Columbia, Canada
+    link: https://www.aila2027.com/AILA-2027-World-Congress
+    source: https://aila.info/aila-world-congresses-aila/
+    checked: 2026-12-22
+    timezone: America/Vancouver
+    timeline:
+      - abstract_deadline: '2026-07-07 23:59:00'
+        comment: Paper proposals, poster proposals, symposium proposals
+        source: https://www.aila2027.com/aila-2027-world-congress/papers
+  # No submission deadline found on https://aila.info/aila-newsletter-october-2024/
+  - year: 2030
+    date: TBD
+    place: Perth, Australia
+    link: https://aila.info/events/aila-world-congresses/
+    source: https://aila.info/aila-newsletter-october-2024/
+    checked: 2026-12-22

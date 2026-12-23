@@ -1,0 +1,45 @@
+title: IMECE
+title_zh: 国际机械工程大会暨博览会
+description: International Mechanical Engineering Congress & Exposition
+society: American Society of Mechanical Engineers
+sub: MECH
+tier: 1
+link: https://event.asme.org/IMECE
+past:
+  source: https://www.asme.org/get-involved/groups-sections-and-technical-divisions/technical-divisions/technical-divisions-community-pages/manufacturing-engineering-division/past-events
+  places:
+    2024: Portland, Oregon, USA
+    2023: New Orleans, Louisiana, USA
+    2022: Columbus, Ohio, USA
+confs:
+  - year: 2026
+    date: November 8-12, 2026
+    place: Vancouver Convention Centre, Vancouver, British Columbia, Canada
+    link: https://event.asme.org/IMECE-2026
+    source: https://event.asme.org/IMECE-2026
+    timezone: unstated
+    timeline:
+      - abstract_deadline: '2026-03-10'
+        comment: Publication abstracts
+        source: https://imechanica.egr.uh.edu/sites/default/files/CALL%20FOR%20PAPERS%20-%20IMECE%202026%20%28FINAL%29.pdf
+      - deadline: '2026-05-05'
+        comment: Full papers
+      - abstract_deadline: '2026-07-07'
+        comment: Presentation and poster abstracts
+  - year: 2027
+    date: October 31-November 4, 2027
+    place: Orange County Convention Center, Orlando, Florida, USA
+    link: https://event.asme.org/IMECE
+    source: https://event.asme.org/IMECE
+    checked: 2026-12-22
+    timezone: America/New_York
+    timeline:
+      - abstract_deadline: '2027-03-02 23:59:00'
+        comment: Publication abstracts
+        source: https://imece.secure-platform.com/a/
+      - deadline: '2027-04-27 23:59:00'
+        comment: Full papers
+        source: https://imece.secure-platform.com/a/
+      - abstract_deadline: '2027-06-29'
+        comment: Presentation and poster abstracts
+        timezone: unstated

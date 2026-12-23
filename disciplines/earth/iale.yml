@@ -1,0 +1,31 @@
+title: IALE World Congress
+title_zh: 国际景观生态学会世界大会
+description: International Association for Landscape Ecology World Congress
+society: International Association for Landscape Ecology
+sub: ECO
+tier: 2
+link: https://landscape-ecology.org/World-Congress
+past:
+  source: https://landscape-ecology.org/World-Congress
+  places:
+    2023: Nairobi, Kenya
+    2019: Milan, Italy
+    2015: Portland, Oregon, USA
+    2011: Beijing, China
+    2007: Wageningen, Netherlands
+    2003: Darwin, Australia
+    1995: Toulouse, France
+    1991: Ottawa, Ontario, Canada
+    1987: Münster, Germany
+confs:
+  - year: 2027
+    date: November 8-12, 2027
+    place: Valparaíso, Chile; Viña del Mar, Chile
+    link: https://iale2027.com/
+    source: https://iale2027.com/
+    checked: 2026-12-22
+    timezone: unstated
+    timeline:
+      - abstract_deadline: '2027-02-15'
+        comment: Conference abstracts
+        source: https://iale2027.com/about/

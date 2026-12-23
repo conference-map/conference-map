@@ -5,6 +5,19 @@ society: European Economic Association and the Econometric Society
 sub: ECON
 tier: 1
 link: https://eeassoc.org/congress
+past:
+  source: https://eeassoc.org/past-congresses
+  places:
+    2026: {place: "Dublin, Ireland", source: https://eea-esem-congresses.org/welcome}
+    2025: Bordeaux, France
+    2024: Rotterdam, Netherlands
+    2023: Barcelona, Spain
+    2022: Milan, Italy
+    2021: Online
+    2020: Online
+    2019: Manchester, United Kingdom
+    2018: Cologne, Germany
+    2017: Lisbon, Portugal
 confs:
   - year: 2027
     date: August 23-27, 2027

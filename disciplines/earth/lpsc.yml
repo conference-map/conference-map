@@ -1,0 +1,24 @@
+title: LPSC
+title_zh: 月球与行星科学会议
+description: Lunar and Planetary Science Conference
+society: Lunar and Planetary Institute and NASA Johnson Space Center
+sub: PLANET
+tier: 1
+link: https://www.hou.usra.edu/meetings/lpsc2027/
+confs:
+  - year: 2026
+    date: March 16-20, 2026
+    place: The Woodlands, Texas, USA
+    link: https://www.hou.usra.edu/meetings/lpsc2026/
+    source: https://www.hou.usra.edu/meetings/lpsc2026/
+  - year: 2027
+    date: March 15-19, 2027
+    place: The Woodlands, Texas, USA
+    link: https://www.hou.usra.edu/meetings/lpsc2027/
+    source: https://www.hou.usra.edu/meetings/lpsc2027/index.shtml
+    checked: 2026-12-22
+    timezone: America/Chicago
+    timeline:
+      - abstract_deadline: '2027-01-05 23:59:00'
+        comment: Abstract submission
+        source: https://www.hou.usra.edu/meetings/lpsc2027/abstract-submission/

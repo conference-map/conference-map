@@ -1,0 +1,43 @@
+title: ESCAPE
+title_zh: 欧洲计算机辅助过程工程研讨会
+description: European Symposium on Computer Aided Process Engineering
+society: European Federation of Chemical Engineering, CAPE Working Party
+sub: CHEM
+tier: 2
+link: https://cape-wp.com/events/escape_series/
+past:
+  source: https://cape-wp.com/events/escape_series/
+  places:
+    2025: Ghent, Belgium
+    2024: Florence, Italy
+    2023: Athens, Greece
+    2022: Toulouse, France
+    2021: Istanbul, Turkey
+    2020: Milan, Italy
+    2019: Eindhoven, Netherlands
+    2018: Graz, Austria
+    2017: Barcelona, Spain
+    2016: Portorož, Slovenia
+confs:
+  - year: 2026
+    date: June 21-24, 2026
+    place: University of Sheffield, Sheffield, United Kingdom
+    link: https://www.escape36.co.uk/home
+    source: https://www.escape36.co.uk/home
+  # The edition homepage includes the June 10 EFCE forum in its dates; ESCAPE sessions run June 7-9.
+  - year: 2027
+    date: June 7-10, 2027
+    place: Trondheim, Norway
+    link: https://www.escape37.com/
+    source: https://www.escape37.com/
+    checked: 2026-12-22
+    timezone: unstated
+    timeline:
+      - abstract_deadline: '2026-10-16'
+        comment: Initial abstracts
+      - abstract_deadline: '2027-01-17'
+        comment: Extended abstracts
+        source: https://www.escape37.com/presentations-posters
+      - deadline: '2027-01-17'
+        comment: Full papers
+        source: https://www.escape37.com/presentations-posters

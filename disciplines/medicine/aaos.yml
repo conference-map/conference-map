@@ -1,0 +1,35 @@
+title: AAOS Annual Meeting
+title_zh: 美国骨科医师学会年会
+description: American Academy of Orthopaedic Surgeons Annual Meeting
+society: American Academy of Orthopaedic Surgeons
+sub: SURG
+tier: 1
+link: https://www.aaos.org/annual/
+confs:
+  - year: 2026
+    date: March 2-6, 2026
+    place: New Orleans, Louisiana, USA
+    link: https://communications.aaos.org/aaos-2026-annual-meeting-march-2-6-new-orleans-la
+    source: https://communications.aaos.org/aaos-2026-annual-meeting-march-2-6-new-orleans-la
+  - year: 2027
+    date: March 3-6, 2027
+    place: Venetian Convention & Expo Center, Las Vegas, Nevada, USA
+    link: https://www.aaos.org/annual/
+    source: https://www.aaos.org/annual/attend/future-meetings
+    checked: 2026-12-22
+    timezone: America/Chicago
+    timeline:
+      - abstract_deadline: '2026-06-01 17:00:00'
+        comment: Paper, poster and ePoster abstracts
+        source: https://www.aaos.org/globalassets/aaos-annual-meeting/explore-the-program/browse-education/abstracts/guidelines-and-instructions-paper-poster-eposter.pdf
+      - abstract_deadline: '2026-10-30'
+        timezone: unstated
+        comment: Late-breaking abstracts
+        source: https://www.aaos.org/annual/explore-the-program/abstracts-applications
+  # No submission deadlines listed on https://www.aaos.org/annual/attend/future-meetings
+  - year: 2028
+    date: March 15-18, 2028
+    place: San Diego Convention Center, San Diego, California, USA
+    link: https://www.aaos.org/annual/
+    source: https://www.aaos.org/annual/attend/future-meetings
+    checked: 2026-12-22

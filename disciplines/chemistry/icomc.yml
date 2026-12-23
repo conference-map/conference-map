@@ -1,0 +1,28 @@
+title: ICOMC
+title_zh: 国际金属有机化学会议
+description: International Conference on Organometallic Chemistry
+society: Brazilian Society of Catalysis
+sub: CAT
+tier: 2
+link: https://icomc2026.org/index.php/pt/
+checked: 2026-12-22
+past:
+  source: https://icomc2026.org/index.php/pt/
+  places:
+    2024: Agra, India
+    2022: Prague, Czech Republic
+    2018: Florence, Italy
+confs:
+  - year: 2026
+    date: August 2-7, 2026
+    place: Búzios, Brazil
+    link: https://icomc2026.org/index.php/pt/
+    source: https://icomc2026.org/index.php/pt/
+    timezone: unstated
+    timeline:
+      - abstract_deadline: '2026-03-30'
+        comment: Oral abstracts
+        source: https://icomc2026.org/index.php/pt/icomc-brazil/important-dates
+      - abstract_deadline: '2026-07-02'
+        comment: Poster abstracts
+        source: https://icomc2026.org/index.php/pt/icomc-brazil/important-dates

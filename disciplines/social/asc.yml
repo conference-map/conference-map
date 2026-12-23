@@ -1,0 +1,53 @@
+title: ASC Annual Meeting
+title_zh: 美国犯罪学学会年会
+description: American Society of Criminology Annual Meeting
+society: American Society of Criminology
+sub: SOC
+tier: 2
+link: https://asc41.org/events/
+past:
+  source: https://asc41.org/events/
+  places:
+    2025: Washington, D.C., USA
+    2024: San Francisco, California, USA
+    2023: Philadelphia, Pennsylvania, USA
+    2022: Atlanta, Georgia, USA
+    2021: Chicago, Illinois, USA
+    2020: {place: Cancelled, source: https://asc41.org/wp-content/uploads/ASC-Criminologist-2020-09.pdf}
+    2019: San Francisco, California, USA
+    2018: Atlanta, Georgia, USA
+    2017: Philadelphia, Pennsylvania, USA
+    2016: New Orleans, Louisiana, USA
+confs:
+  - year: 2026
+    date: November 18-21, 2026
+    place: Palmer House Hilton, Chicago, Illinois, USA
+    link: https://asc41.org/wp-content/uploads/2026_Call_for_Papers.pdf
+    source: https://asc41.org/wp-content/uploads/2026_Call_for_Papers.pdf
+    timezone: unstated
+    timeline:
+      - abstract_deadline: '2026-03-20'
+        comment: Papers and panels
+      - abstract_deadline: '2026-05-15'
+        comment: Posters, roundtables and lightning talks
+  - year: 2027
+    date: November 17-20, 2027
+    place: Dallas Anatole Hilton, Dallas, Texas, USA
+    link: https://asc41.org/asc-annual-meeting/
+    source: https://asc41.org/asc-annual-meeting/
+    checked: 2026-12-22
+    timezone: unstated
+    timeline:
+      - abstract_deadline: '2027-03-19'
+        comment: Papers and panels
+        source: https://asc41.org/wp-content/uploads/2026_Criminologist_Nov_Dec_Final.pdf#page=40
+      - abstract_deadline: '2027-05-14'
+        comment: Posters, roundtables and lightning talks
+        source: https://asc41.org/wp-content/uploads/2026_Criminologist_Nov_Dec_Final.pdf#page=40
+  # No submission deadline is listed at https://asc41.org/events/
+  - year: 2028
+    date: November 15-18, 2028
+    place: New Orleans Riverside Hilton, New Orleans, Louisiana, USA
+    link: https://asc41.org/events/
+    source: https://asc41.org/events/
+    checked: 2026-12-22

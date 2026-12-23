@@ -1,0 +1,15 @@
+title: IBRO World Congress
+title_zh: 国际脑研究组织世界神经科学大会
+description: IBRO World Congress of Neuroscience
+society: International Brain Research Organization
+sub: NEURO
+tier: 2
+link: https://ibro.org/ibro-world-congress/
+confs:
+  # No abstract deadline listed on https://ibro.org/wp-content/uploads/2026/06/IBRO-Annual-Report-2025.pdf
+  - year: 2027
+    date: September 13-16, 2027
+    place: Cape Town, South Africa
+    link: https://ibroworldcongress.org/
+    source: https://ibro.org/wp-content/uploads/2026/06/IBRO-Annual-Report-2025.pdf
+    checked: 2026-12-22

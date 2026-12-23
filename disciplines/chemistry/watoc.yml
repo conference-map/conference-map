@@ -1,0 +1,35 @@
+title: WATOC
+title_zh: 世界理论与计算化学家协会大会
+description: Triennial Congress of the World Association of Theoretical and Computational Chemists
+society: World Association of Theoretical and Computational Chemists
+sub: PHYS
+tier: 2
+link: https://watoc.net/watoc.congress.html
+past:
+  source: https://watoc.net/watoc.congress.html
+  places:
+    2025: Oslo, Norway
+    2022: Vancouver, British Columbia, Canada
+    2017: Munich, Germany
+    2014: Santiago, Chile
+    2011: Santiago de Compostela, Spain
+    2008: Sydney, Australia
+    2005: Cape Town, South Africa
+    2002: Lugano, Switzerland
+    1999: London, United Kingdom
+    1996: Jerusalem, Israel
+confs:
+  # No closing date was found on https://watoc2028.org/abstract-submission.
+  - year: 2028
+    date: January 9-14, 2028
+    place: Mérida, Mexico
+    link: https://watoc2028.org/
+    source: https://watoc.net/watoc.congress.html
+    checked: 2026-12-22
+  # The WATOC Congress page names Brisbane without meeting dates or an abstract deadline.
+  - year: 2031
+    date: TBD
+    place: Brisbane, Australia
+    link: https://watoc.net/watoc.congress.html
+    source: https://watoc.net/watoc.congress.html
+    checked: 2026-12-22

@@ -1,0 +1,45 @@
+title: HSS Annual Meeting
+title_zh: 科学史学会年会
+description: History of Science Society Annual Meeting
+society: History of Science Society
+sub: HUM
+tier: 2
+link: https://hssonline.org/page/futurepastmeetings
+past:
+  source: https://hssonline.org/page/futurepastmeetings
+  places:
+    2025: New Orleans, Louisiana, USA
+    2024: Mérida, Mexico
+    2023: Portland, Oregon, USA
+    2022: Chicago, Illinois, USA
+    2021: Online
+    2020: Online
+    2019: Utrecht, Netherlands
+    2018: Seattle, Washington, USA
+    2017: Toronto, Ontario, Canada
+    2016: Atlanta, Georgia, USA
+confs:
+  - year: 2026
+    date: July 13-16, 2026
+    place: Edinburgh, United Kingdom
+    link: https://hssonline.org/page/Edinburgh26
+    source: https://hssonline.org/page/futurepastmeetings
+    timezone: America/Los_Angeles
+    timeline:
+      - abstract_deadline: '2025-12-01 23:59:00'
+        comment: Meeting proposals
+        source: https://hssonline.org/page/2026cfp
+  # No submission deadline listed on https://hssonline.org/page/HSS27
+  - year: 2027
+    date: November 18-21, 2027
+    place: Washington, D.C., USA
+    link: https://hssonline.org/page/HSS27
+    source: https://hssonline.org/page/HSS27
+    checked: 2026-12-22
+  # No submission deadline listed on https://hssonline.org/page/futurepastmeetings
+  - year: 2028
+    date: October 12-15, 2028
+    place: Calgary, Alberta, Canada
+    link: https://hssonline.org/page/futurepastmeetings
+    source: https://hssonline.org/page/futurepastmeetings
+    checked: 2026-12-22

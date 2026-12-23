@@ -20,6 +20,9 @@ confs:
     timeline:
       - abstract_deadline: '2026-11-04 17:00:00'
         comment: Scientific abstracts and case reports
+      - abstract_deadline: '2027-01-27'
+        comment: Late-breaking abstracts
+        timezone: unstated
   - year: 2028
     date: May 19-24, 2028
     place: San Francisco, California, USA

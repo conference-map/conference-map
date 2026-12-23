@@ -1,0 +1,58 @@
+title: INTERMAG
+title_zh: IEEE 国际磁学会议
+description: IEEE International Magnetics Conference
+society: IEEE Magnetics Society
+sub: CMP
+tier: 2
+link: https://intermag2026.org/
+past:
+  source: https://magnetism.org/2026/past-conferences
+  places:
+    2025: New Orleans, Louisiana, USA
+    2024: Rio de Janeiro, Brazil
+    2023: Sendai, Japan
+    2022: New Orleans, Louisiana, USA
+    2021: Online
+    2020: Cancelled
+    2019: Washington, D.C., USA
+    2018: Singapore
+    2017: Dublin, Ireland
+    2016: San Diego, California, USA
+confs:
+  - year: 2026
+    date: April 13-17, 2026
+    place: Manchester, United Kingdom
+    link: https://intermag2026.org/
+    source: https://intermag2026.org/
+    timezone: unstated
+    timeline:
+      - abstract_deadline: '2025-12-05'
+        comment: Early decision digests
+        source: https://intermag2026.org/key-dates/
+      - abstract_deadline: '2026-01-12'
+        comment: Regular digests
+        source: https://intermag2026.org/key-dates/
+      - deadline: '2026-03-09'
+        comment: Manuscripts
+        source: https://intermag2026.org/key-dates/
+  - year: 2027
+    date: May 10-14, 2027
+    place: International Convention Center Jeju, Jeju, South Korea
+    link: https://intermag2027.org/
+    source: https://intermag2027.org/
+    checked: 2026-12-22
+    timezone: unstated
+    timeline:
+      - abstract_deadline: '2026-12-31'
+        comment: Digests; the site says "no more extension"
+      - deadline: '2027-03-26'
+        comment: Conference short papers
+      - deadline: '2027-04-05'
+        comment: Manuscripts
+  # No verified submission deadline on https://magnetism.org/2026/future-conference
+  - year: 2028
+    date: January 10-14, 2028
+    place: Vancouver, British Columbia, Canada
+    link: https://magnetism.org/2026/future-conference
+    source: https://magnetism.org/2026/future-conference
+    checked: 2026-12-22

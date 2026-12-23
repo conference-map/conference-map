@@ -1,0 +1,43 @@
+title: ISC
+title_zh: 国际卒中大会
+description: International Stroke Conference
+society: American Stroke Association
+sub: NEURO
+tier: 2
+link: https://professional.heart.org/en/meetings/international-stroke-conference
+past:
+  source: https://professional.heart.org/en/meetings/international-stroke-conference/archive
+  places:
+    2025: Los Angeles, California, USA
+    2024: Phoenix, Arizona, USA
+    2023: Dallas, Texas, USA
+    2022: New Orleans, Louisiana, USA
+    2021: Online
+    2019: Honolulu, Hawaii, USA
+confs:
+  - year: 2026
+    date: February 4-6, 2026
+    place: New Orleans, Louisiana, USA
+    link: https://professional.heart.org/en/meetings/international-stroke-conference/programming/new-at-isc
+    source: https://professional.heart.org/en/meetings/international-stroke-conference/programming/new-at-isc
+  - year: 2027
+    date: February 10-12, 2027
+    place: Houston, Texas, USA
+    link: https://professional.heart.org/en/meetings/international-stroke-conference
+    source: https://professional.heart.org/en/meetings/international-stroke-conference
+    checked: 2026-12-22
+    timezone: America/Chicago
+    timeline:
+      - abstract_deadline: '2026-08-18 23:59:00'
+        comment: Regular abstracts
+        source: https://professional.heart.org/en/meetings/international-stroke-conference/awards-and-lectures
+      - abstract_deadline: '2026-10-28 23:59:00'
+        comment: Late-breaking science and ongoing clinical trials
+        source: https://professional.heart.org/en/meetings/international-stroke-conference/submit-science
+  # No submission deadline listed on https://exhibitatsessions.org/international-stroke/future-meetings/
+  - year: 2028
+    date: February 16-18, 2028
+    place: Los Angeles, California, USA
+    link: https://exhibitatsessions.org/international-stroke/future-meetings/
+    source: https://exhibitatsessions.org/international-stroke/future-meetings/
+    checked: 2026-12-22

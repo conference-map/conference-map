@@ -5,6 +5,19 @@ society: Production and Operations Management Society
 sub: OM
 tier: 2
 link: https://www.poms.org/conferences
+past:
+  source: https://www.poms.org/conferences
+  places:
+    2026: Reno, Nevada, USA
+    2025: Atlanta, Georgia, USA
+    2024: Minneapolis, Minnesota, USA
+    2023: Orlando, Florida, USA
+    2022: Online
+    2021: Online
+    2020: {place: "Cancelled", source: "https://www.poms.org/sites/default/files/chronicles/POMS-Chronicle-Vol-27-No-1.pdf#page=3"}
+    2019: Washington, DC, USA
+    2018: Houston, Texas, USA
+    2017: Seattle, Washington, USA
 confs:
   - year: 2027
     date: April 22-26, 2027

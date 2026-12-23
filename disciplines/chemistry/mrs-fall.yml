@@ -1,0 +1,47 @@
+title: MRS Fall Meeting
+title_zh: 美国材料研究学会秋季会议
+description: Materials Research Society Fall Meeting & Exhibit
+society: Materials Research Society
+sub: MAT
+tier: 1
+link: https://www.mrs.org/meetings-events/annual-meetings
+past:
+  source: https://www.mrs.org/meetings-events/annual-meetings/archive/1
+  places:
+    2025: Boston, Massachusetts, USA
+    2024: Boston, Massachusetts, USA
+    2023: Boston, Massachusetts, USA
+    2022: Boston, Massachusetts, USA
+    2021: Boston, Massachusetts, USA
+    2020: Online
+    2019: Boston, Massachusetts, USA
+    2018: Boston, Massachusetts, USA
+    2017: Boston, Massachusetts, USA
+    2016: Boston, Massachusetts, USA
+confs:
+  - year: 2026
+    date: November 29-December 4, 2026
+    place: Boston, Massachusetts, USA
+    link: https://www.mrs.org/meetings-events/annual-meetings/2026-mrs-fall-meeting
+    source: https://www.mrs.org/docs/default-source/meetings-events/fall-meetings/2026/f26-mrs-call-for-abstracts.pdf
+    timezone: America/New_York
+    timeline:
+      - abstract_deadline: '2026-06-17 23:59:00'
+        comment: Regular abstracts
+      - abstract_deadline: '2026-09-16 23:59:00'
+        comment: Breaking News abstracts
+        source: https://www.mrs.org/meetings-events/annual-meetings/2026-mrs-fall-meeting/call-for-abstracts
+  # The 2027 MRS Fall Meeting & Exhibit page lists no abstract deadline.
+  - year: 2027
+    date: November 28-December 3, 2027
+    place: Boston, Massachusetts, USA
+    link: https://www.mrs.org/meetings-events/annual-meetings/2027-mrs-fall-meeting-exhibit
+    source: https://www.mrs.org/meetings-events/annual-meetings/2027-mrs-fall-meeting-exhibit
+    checked: 2026-12-22
+  # The MRS Annual Meetings page lists the meeting without an abstract deadline.
+  - year: 2028
+    date: November 26-December 1, 2028
+    place: Boston, Massachusetts, USA
+    link: https://www.mrs.org/meetings-events/annual-meetings
+    source: https://www.mrs.org/meetings-events/annual-meetings
+    checked: 2026-12-22

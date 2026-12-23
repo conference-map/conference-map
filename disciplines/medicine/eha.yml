@@ -1,0 +1,42 @@
+title: EHA Congress
+title_zh: 欧洲血液学协会年会
+description: European Hematology Association Congress
+society: European Hematology Association
+sub: HEM
+tier: 1
+link: https://ehaweb.org/congress/eha2027
+confs:
+  - year: 2026
+    date: June 11-14, 2026
+    place: Stockholm, Sweden
+    link: https://ehaweb.org/app/uploads/2025/07/EHA2025_Congress_Report_malignant_final.pdf#page=31
+    source: https://ehaweb.org/app/uploads/2026/05/EHA2026-PLATFORM-USER-GUIDE-3.pdf#page=3
+    timezone: unstated
+    timeline:
+      - abstract_deadline: '2026-03-01'
+        comment: Regular abstracts
+        source: https://ehaweb.org/app/uploads/2025/07/EHA2025_Congress_Report_malignant_final.pdf#page=31
+      - abstract_deadline: '2026-05-07'
+        comment: Late-breaking abstracts
+        source: https://ehaweb.org/app/uploads/2026/03/EHA2026-Late-Breaking-Abstract-Submission-TC-202603.pdf#page=3
+  - year: 2027
+    date: June 10-13, 2027
+    place: Barcelona, Spain
+    link: https://ehaweb.org/congress/eha2027
+    source: https://ehaweb.org/congress/eha2027
+    checked: 2026-12-22
+    timezone: Europe/Madrid
+    timeline:
+      - abstract_deadline: '2027-03-01 23:59:00'
+        comment: Regular abstracts
+        source: https://ehaweb.org/app/uploads/2026/10/EHA2027-Abstract-submission-terms-and-conditions.pdf#page=2
+      - abstract_deadline: '2027-05-06 09:00:00'
+        comment: Late-breaking abstracts
+        source: https://ehaweb.org/connect-network/eha2027-congress/eha2027-details-and-deadlines
+  # No 2028 abstract deadlines are listed at https://ehaweb.org/connect-network/future-congresses
+  - year: 2028
+    date: June 8-11, 2028
+    place: TBD
+    link: https://ehaweb.org/connect-network/future-congresses
+    source: https://ehaweb.org/connect-network/future-congresses
+    checked: 2026-12-22

@@ -1,0 +1,40 @@
+title: AAD Annual Meeting
+title_zh: 美国皮肤病学会年会
+description: American Academy of Dermatology Annual Meeting
+society: American Academy of Dermatology
+sub: EYE
+tier: 1
+link: https://meetings.aad.org/
+past:
+  source: https://meetings.aad.org/
+  places:
+    2025: Orlando, Florida, USA
+    2024: San Diego, California, USA
+    2023: New Orleans, Louisiana, USA
+confs:
+  - year: 2026
+    date: March 27-31, 2026
+    place: Denver, Colorado, USA
+    link: https://meetings.aad.org/AM2026
+    source: https://meetings.aad.org/
+  - year: 2027
+    date: March 19-23, 2027
+    place: San Francisco, California, USA
+    link: https://meetings.aad.org/AM2027
+    source: https://www.aad.org/member/meetings/events/locations
+    checked: 2026-12-22
+    timezone: America/Chicago
+    timeline:
+      - abstract_deadline: '2026-09-02 11:59:00'
+        comment: Gross & Microscopic Symposium, Residents & Fellows Symposium, poster exhibits
+        source: https://www.aad.org/member/meetings-education/am27/faculty/abstracts
+      - abstract_deadline: '2027-01-20 11:59:00'
+        comment: Late-breaking research
+        source: https://www.aad.org/member/meetings-education/am27/faculty/abstracts
+  # No abstract deadline listed on https://www.aad.org/member/meetings/events/locations
+  - year: 2028
+    date: March 17-21, 2028
+    place: Washington, D.C., USA
+    link: https://meetings.aad.org/
+    source: https://www.aad.org/member/meetings/events/locations
+    checked: 2026-12-22

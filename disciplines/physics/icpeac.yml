@@ -1,0 +1,26 @@
+title: ICPEAC
+title_zh: 国际光子、电子与原子碰撞大会
+description: International Conference on Photonic, Electronic and Atomic Collisions
+society: IUPAP Commission C15 (Atomic, Molecular, and Optical Physics)
+sub: AMO
+tier: 2
+link: https://www.ucd.ie/icpeac/icpeac.html
+past:
+  source: https://www.icpeac2025.jp/previous_icpeacs.html
+  places:
+    2025: Sapporo, Japan
+    2023: Ottawa, Ontario, Canada
+    2021: Online
+    2019: Deauville, France
+    2017: Cairns, Australia
+    2015: Toledo, Spain
+    2013: Lanzhou, China
+    2011: Belfast, UK
+confs:
+  # DESY's event calendar lists the meeting; the abstract deadline could not be verified at https://indico.desy.de/event/54590/.
+  - year: 2027
+    date: August 1-6, 2027
+    place: University of Hamburg, Hamburg, Germany
+    link: https://indico.desy.de/event/54590/
+    source: https://particle-physics.desy.de/events__news/events/gross_veranstaltungen/v03.2_ger.html
+    checked: 2026-12-22

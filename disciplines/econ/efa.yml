@@ -5,6 +5,19 @@ society: European Finance Association
 sub: FIN
 tier: 2
 link: https://www.efa-finance.org/efa-annual-meeting/
+past:
+  source: https://www.efa-finance.org/efa-annual-meeting/
+  places:
+    2026: Ghent, Belgium
+    2025: Paris, France
+    2024: Bratislava, Slovakia
+    2023: Amsterdam, Netherlands
+    2022: Barcelona, Spain
+    2021: Online
+    2020: Online
+    2019: Carcavelos, Portugal
+    2018: Warsaw, Poland
+    2017: Mannheim, Germany
 confs:
   - year: 2027
     date: August 18-21, 2027

@@ -1,0 +1,31 @@
+title: CMD
+title_zh: 欧洲物理学会凝聚态物理大会
+description: General Conference of the Condensed Matter Division of the European Physical Society
+society: European Physical Society, Condensed Matter Division
+sub: CMP
+tier: 2
+link: https://members.eps.org/members/group_content_view.asp?group=85187&id=157551
+checked: 2026-12-22
+past:
+  source: https://members.eps.org/members/group_content_view.asp?group=85187&id=157551
+  places:
+    2024: Braga, Portugal
+    2023: Milan, Italy
+    2022: Manchester, UK
+    2020: Online
+    2018: Berlin, Germany
+    2016: Groningen, Netherlands
+    2014: Paris, France
+    2012: Edinburgh, UK
+    2010: Warsaw, Poland
+    2008: Rome, Italy
+confs:
+  - year: 2026
+    date: September 20-25, 2026
+    place: University of Graz, Graz, Austria
+    link: https://oepg-cmd-jointmeeting2026.uni-graz.at/en/
+    source: https://oepg-cmd-jointmeeting2026.uni-graz.at/en/
+    timezone: unstated
+    timeline:
+      - abstract_deadline: '2026-05-03'
+        comment: Contributed abstracts; extended deadline

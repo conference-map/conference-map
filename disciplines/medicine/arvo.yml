@@ -1,0 +1,53 @@
+title: ARVO Annual Meeting
+title_zh: 视觉与眼科学研究协会年会
+description: Association for Research in Vision and Ophthalmology Annual Meeting
+society: Association for Research in Vision and Ophthalmology
+sub: EYE
+tier: 1
+link: https://www.arvo.org/annual-meeting
+past:
+  source: https://www.arvo.org/uploads/files/general/Annual-Meeting/Exhibitor/ARVO2027-Exhibitor-Prospectus-San-Diego.pdf#page=5
+  places:
+    2025: Salt Lake City, Utah, USA
+    2024: Seattle, Washington, USA
+    2023: New Orleans, Louisiana, USA
+    2022: Denver, Colorado, USA
+    2021: Online
+    2020: Online
+    2019: Vancouver, British Columbia, Canada
+    2017: Baltimore, Maryland, USA
+confs:
+  - year: 2026
+    date: May 3-7, 2026
+    place: Denver, Colorado, USA
+    link: https://arvoconnect.arvo.org/events/event-description?CalendarEventKey=fc4a35a4-5e59-4577-adfd-019c913e7076
+    source: https://arvoconnect.arvo.org/events/event-description?CalendarEventKey=fc4a35a4-5e59-4577-adfd-019c913e7076
+    timezone: America/New_York
+    timeline:
+      - abstract_deadline: '2025-12-05 17:00:00'
+        comment: Start abstract draft
+        source: https://www.arvo.org/uploads/files/general/Annual-Meeting/Abstracts/2026/2026-Abstract-Submission-FAQs.pdf
+      - abstract_deadline: '2025-12-07 23:59:00'
+        comment: Submit completed abstract
+        source: https://www.arvo.org/uploads/files/general/Annual-Meeting/Abstracts/2026/2026-Abstract-Submission-FAQs.pdf
+  - year: 2027
+    date: May 2-6, 2027
+    place: San Diego, California, USA
+    link: https://www.arvo.org/annual-meeting
+    source: https://www.arvo.org/annual-meeting/about/future-meetings
+    checked: 2026-12-22
+    timezone: America/New_York
+    timeline:
+      - abstract_deadline: '2026-12-04 17:00:00'
+        comment: Start abstract draft
+        source: https://www.arvo.org/annual-meeting/abstracts
+      - abstract_deadline: '2026-12-06 23:59:00'
+        comment: Submit completed abstract
+        source: https://www.arvo.org/annual-meeting/abstracts
+  # No abstract deadline listed on https://www.arvo.org/annual-meeting/abstracts
+  - year: 2028
+    date: April 30-May 4, 2028
+    place: Toronto, Ontario, Canada
+    link: https://www.arvo.org/annual-meeting
+    source: https://www.arvo.org/annual-meeting/about/future-meetings
+    checked: 2026-12-22

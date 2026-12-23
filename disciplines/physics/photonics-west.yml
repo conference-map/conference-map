@@ -1,0 +1,25 @@
+title: SPIE Photonics West
+title_zh: SPIE 西部光电展及学术会议
+description: SPIE Photonics West
+society: SPIE
+sub: AMO
+tier: 2
+link: https://spie.org/conferences-and-exhibitions/photonics-west
+confs:
+  - year: 2026
+    date: January 17-22, 2026
+    place: Moscone Center, San Francisco, California, USA
+    link: https://spie.org/conferences-and-exhibitions/photonics-west
+    source: https://spie.org/documents/ConferencesExhibitions/Programs/2025/PW25-Ex-Guide.pdf#page=143
+  - year: 2027
+    date: January 30-February 4, 2027
+    place: San Francisco, California, USA
+    link: https://spie.org/conferences-and-exhibitions/photonics-west
+    source: https://spie.org/conferences-and-exhibitions/photonics-west/presenters/abstract-submission
+    checked: 2026-12-22
+    timezone: unstated
+    timeline:
+      - abstract_deadline: '2026-07-22'
+        comment: Regular abstracts
+      - abstract_deadline: '2026-12-07'
+        comment: Post-deadline abstracts, only for conferences with space left

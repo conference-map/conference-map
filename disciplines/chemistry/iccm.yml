@@ -1,0 +1,35 @@
+title: ICCM
+title_zh: 国际复合材料大会
+description: International Conference on Composite Materials
+society: International Committee on Composite Materials
+sub: MAT
+tier: 2
+link: https://iccm-central.org/conferences/
+past:
+  source: https://iccm-central.org/conferences/conference-archive/
+  places:
+    2025: Baltimore, Maryland, USA
+    2023: Belfast, United Kingdom
+    2019: Melbourne, Australia
+    2017: Xi'an, China
+    2015: Copenhagen, Denmark
+    2013: Montreal, Quebec, Canada
+    2011: Jeju Island, South Korea
+    2009: Edinburgh, United Kingdom
+    2007: Kyoto, Japan
+    2005: Durban, South Africa
+confs:
+  - year: 2027
+    date: August 2-6, 2027
+    place: Suntec Singapore Convention & Exhibition Centre, Singapore
+    link: https://iccm2027.com/
+    source: https://iccm2027.com/
+    checked: 2026-12-22
+    timezone: unstated
+    timeline:
+      - abstract_deadline: '2027-01-15'
+        comment: Presentation abstracts
+        source: https://iccm2027.com/abstract-submission-guideline/
+      - deadline: '2027-07-23'
+        comment: Optional proceedings papers
+        source: https://iccm2027.com/abstract-submission-guideline/

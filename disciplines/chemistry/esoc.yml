@@ -1,0 +1,31 @@
+title: ESOC
+title_zh: 欧洲有机化学研讨会
+description: European Symposium on Organic Chemistry
+society: Department of Chemistry, University of Bologna
+sub: ORG
+tier: 2
+link: https://www.esoc2027.eu/
+past:
+  source: https://esoc2023.ldorganisation.com/history
+  places:
+    2025: {place: "Copenhagen, Denmark", source: https://esoc2025.com/images/ESOC_2025_Invitation_15nov.pdf}
+    2023: Ghent, Belgium
+    2019: Vienna, Austria
+    2017: Cologne, Germany
+    2015: Lisbon, Portugal
+    2013: Marseille, France
+    2009: Prague, Czech Republic
+    2007: Dublin, Ireland
+    2005: Helsinki, Finland
+    2003: Dubrovnik, Croatia
+confs:
+  - year: 2027
+    date: June 27-July 1, 2027
+    place: Bologna, Italy
+    link: https://www.esoc2027.eu/
+    source: https://www.esoc2027.eu/
+    checked: 2026-12-22
+    timezone: unstated
+    timeline:
+      - abstract_deadline: '2027-04-05'
+        comment: Oral and poster abstracts

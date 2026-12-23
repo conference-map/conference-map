@@ -1,0 +1,48 @@
+title: IMSC
+title_zh: 国际质谱大会
+description: International Mass Spectrometry Conference
+society: International Mass Spectrometry Foundation
+sub: ANAL
+tier: 2
+link: https://www.imss.nl/activities/imsc-past-conferences/
+past:
+  source: https://www.imss.nl/activities/imsc-past-conferences/
+  places:
+    2024: Melbourne, Australia
+    2022: Maastricht, Netherlands
+    2020: Cancelled
+    2018: Florence, Italy
+    2016: Toronto, Ontario, Canada
+    2014: Geneva, Switzerland
+    2012: Kyoto, Japan
+    2009: Bremen, Germany
+    2006: Prague, Czech Republic
+    2003: Edinburgh, United Kingdom
+confs:
+  - year: 2026
+    date: August 22-28, 2026
+    place: Lyon, France
+    link: https://imsc26.com/
+    source: https://imsc26.com/
+    timezone: Europe/Paris
+    timeline:
+      - abstract_deadline: '2026-02-16 23:59:00'
+        comment: Regular abstracts; extended from February 13
+      - abstract_deadline: '2026-05-22'
+        comment: Late abstracts
+        timezone: unstated
+  # No abstract deadline found on https://dgms.eu/de/26th-international-mass-spectrometry-conference/.
+  # DGMS gives September 2028 without exact days.
+  - year: 2028
+    date: TBD
+    place: Hangzhou, China
+    link: https://imsc2028.scimeeting.cn/
+    source: https://dgms.eu/de/26th-international-mass-spectrometry-conference/
+    checked: 2026-12-22
+  # No abstract deadline found on https://dgms.eu/de/26th-international-mass-spectrometry-conference/.
+  - year: 2030
+    date: August 17-23, 2030
+    place: Liverpool, United Kingdom
+    link: https://dgms.eu/de/26th-international-mass-spectrometry-conference/
+    source: https://dgms.eu/de/26th-international-mass-spectrometry-conference/
+    checked: 2026-12-22

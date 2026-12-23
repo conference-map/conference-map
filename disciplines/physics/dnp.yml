@@ -1,0 +1,24 @@
+title: APS DNP Annual Meeting
+title_zh: 美国物理学会核物理分会年会
+description: Fall Meeting of the Division of Nuclear Physics of the American Physical Society
+society: American Physical Society, Division of Nuclear Physics
+sub: HEP
+tier: 2
+link: https://engage.aps.org/dnp/meetings/archives
+confs:
+  - year: 2026
+    date: October 11-14, 2026
+    place: Philadelphia Marriott Downtown, Philadelphia, Pennsylvania, USA
+    link: https://indico.bnl.gov/event/30850/overview
+    source: https://indico.bnl.gov/event/30850/overview
+    timezone: unstated
+    timeline:
+      - abstract_deadline: '2026-07-21 00:00:00'
+        comment: Contributed abstracts; earlier interpretation of midnight
+  # The APS event page gives no abstract deadline. DNP Newsletter 229 lists October 30-November 5.
+  - year: 2027
+    date: October 31-November 4, 2027
+    place: Seattle, Washington, USA
+    link: https://www.aps.org/events/2027/7th-joint-meeting-dnp-japan
+    source: https://www.aps.org/events/2027/7th-joint-meeting-dnp-japan
+    checked: 2026-12-22

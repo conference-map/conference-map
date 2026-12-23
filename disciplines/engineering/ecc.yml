@@ -1,0 +1,58 @@
+title: ECC
+title_zh: 欧洲控制会议
+description: European Control Conference
+society: European Control Association
+sub: CTRL
+tier: 2
+link: https://euca-ecc.org/ecc/
+past:
+  source: https://euca-ecc.org/ecc/
+  places:
+    2025: Thessaloniki, Greece
+    2024: Stockholm, Sweden
+    2023: Bucharest, Romania
+    2022: London, United Kingdom
+    2021: {place: Online, source: https://ecc21.euca-ecc.org/}
+    2020: {place: Online, source: https://ecc20.euca-ecc.org/}
+    2019: Naples, Italy
+    2018: Limassol, Cyprus
+    2016: Aalborg, Denmark
+    2015: Linz, Austria
+confs:
+  - year: 2026
+    date: July 7-10, 2026
+    place: Reykjavík, Iceland
+    link: https://ecc26.euca-ecc.org/
+    source: https://ecc26.euca-ecc.org/about-the-ecc/
+    timezone: unstated
+    timeline:
+      - deadline: '2025-11-14'
+        comment: Contributed and invited papers
+        source: https://ecc26.euca-ecc.org/call-for-papers/
+      - abstract_deadline: '2026-02-15'
+        comment: Industry abstracts
+        source: https://ecc26.euca-ecc.org/call-for-papers/
+      - deadline: '2026-04-10'
+        comment: Late-breaking results
+        source: https://ecc26.euca-ecc.org/call-for-papers/
+  - year: 2027
+    date: July 13-16, 2027
+    place: Brussels, Belgium
+    link: https://ecc27.euca-ecc.org/
+    source: https://euca-ecc.org/ecc/
+    checked: 2026-12-22
+    timezone: unstated
+    timeline:
+      - deadline: '2026-11-09'
+        comment: Contributed and invited papers
+        source: https://ecc27.euca-ecc.org/call-for-papers/
+      - abstract_deadline: '2027-01-31'
+        comment: Industry abstracts
+        source: https://ecc27.euca-ecc.org/call-for-papers/
+  # EUCA's European Control Conferences list gives no 2028 submission deadlines.
+  - year: 2028
+    date: June 20-23, 2028
+    place: Rimini, Italy
+    link: https://euca-ecc.org/ecc/
+    source: https://euca-ecc.org/ecc/
+    checked: 2026-12-22

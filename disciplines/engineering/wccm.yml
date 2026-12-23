@@ -1,0 +1,38 @@
+title: WCCM
+title_zh: 世界计算力学大会
+description: World Congress on Computational Mechanics
+society: International Association for Computational Mechanics
+sub: MECH
+tier: 2
+link: https://iacm.info/scientific-events/wccm/
+past:
+  source: https://iacm.info/scientific-events/wccm/
+  places:
+    2024: Vancouver, British Columbia, Canada
+    2022: Online
+    2021: Online
+    2018: New York, New York, USA
+    2016: Seoul, South Korea
+    2014: Barcelona, Spain
+    2012: São Paulo, Brazil
+    2010: Sydney, Australia
+    2008: Venice, Italy
+    2006: Century City, California, USA
+confs:
+  - year: 2026
+    date: July 19-24, 2026
+    place: Munich, Germany
+    link: https://wccm-eccomas2026.org/
+    source: https://iacm.info/scientific-events/wccm/
+    timezone: unstated
+    timeline:
+      - abstract_deadline: '2026-02-09'
+        comment: Abstract submission; extended from January 12
+        source: https://wccm-eccomas2026.org/
+  # No submission deadlines listed on https://iacm.info/scientific-events/wccm/.
+  - year: 2028
+    date: July 16-21, 2028
+    place: Busan, South Korea
+    link: https://iacm.info/scientific-events/wccm/
+    source: https://iacm.info/scientific-events/wccm/
+    checked: 2026-12-22

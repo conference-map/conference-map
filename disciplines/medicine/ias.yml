@@ -1,0 +1,49 @@
+title: AIDS / IAS Conference
+title_zh: 世界艾滋病大会 / 国际艾滋病学会艾滋病病毒科学大会
+description: International AIDS Conference / IAS Conference on HIV Science
+society: International AIDS Society
+sub: INF
+tier: 2
+link: https://www.iasociety.org/conferences
+past:
+  source: https://www.iasociety.org/past-conferences
+  places:
+    2025: Kigali, Rwanda
+    2024: Munich, Germany
+    2023: Brisbane, Australia
+    2022: Montreal, Quebec, Canada
+    2021: Berlin, Germany
+    2020: Online
+    2019: Mexico City, Mexico
+    2018: Amsterdam, Netherlands
+    2017: Paris, France
+    2016: Durban, South Africa
+confs:
+  - year: 2026
+    date: July 26-31, 2026
+    place: Rio de Janeiro, Brazil
+    link: https://iasociety.org/conferences/aids2026/about/overview
+    source: https://iasociety.org/conferences/aids2026/about/overview
+    timezone: Europe/Zurich
+    timeline:
+      - abstract_deadline: '2026-01-27 23:59:00'
+        comment: Regular abstracts
+        source: https://www.iasociety.org/conferences/aids2026/take-part/abstract-submission
+      - abstract_deadline: '2026-05-06'
+        comment: Late-breaking abstracts
+        source: https://www.iasociety.org/conferences/aids2026/take-part/abstract-submission
+        timezone: unstated
+  - year: 2027
+    date: July 12-15, 2027
+    place: Geneva, Switzerland
+    link: https://iasociety.org/conferences/hivscience2027/ias2027
+    source: https://iasociety.org/conferences/hivscience2027/ias2027
+    checked: 2026-12-22
+    timezone: Europe/Zurich
+    timeline:
+      - abstract_deadline: '2027-01-20 23:59:00'
+        comment: Regular abstracts
+        source: https://iasociety.org/conferences/hivscience2027/take-part/abstract-submission
+      - abstract_deadline: '2027-04-21 23:59:00'
+        comment: Late-breaking abstracts
+        source: https://iasociety.org/conferences/hivscience2027/take-part/abstract-submission

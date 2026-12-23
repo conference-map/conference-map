@@ -1,0 +1,50 @@
+title: DH
+title_zh: 数字人文大会
+description: Digital Humanities
+society: Alliance of Digital Humanities Organizations
+sub: HUM
+tier: 2
+link: https://adho.org/conference/
+past:
+  source: https://adho.org/conference/past-conferences/
+  places:
+    2025: Lisbon, Portugal
+    2024: Washington, D.C., USA
+    2023: Graz, Austria
+    2022: Tokyo, Japan
+    2020: Online
+    2019: Utrecht, Netherlands
+    2018: Mexico City, Mexico
+    2017: Montreal, Quebec, Canada
+    2016: Kraków, Poland
+confs:
+  - year: 2026
+    date: July 27-31, 2026
+    place: Daejeon, South Korea
+    link: https://dh2026.adho.org/
+    source: https://dh2026.adho.org/deadline-extension-dh2026-call-for-proposals/
+    timezone: Asia/Seoul
+    timeline:
+      - abstract_deadline: '2025-12-15'
+        comment: Long paper proposals, short paper proposals, poster proposals, panel proposals
+  - year: 2027
+    date: June 28-July 3, 2027
+    place: Galway, Ireland
+    link: https://dh2027.adho.org/
+    source: https://adho.org/2025/07/21/upcoming-digital-humanities-conferences/
+    checked: 2026-12-22
+    timezone: AoE
+    timeline:
+      - deadline: '2026-11-30 23:59:00'
+        comment: Long papers; extended from November 20
+        source: https://lists.digitalhumanities.org/archives/list/eadh-topics@lists.digitalhumanities.org/message/KSBG6USG6SDYNQ3CKHACXOBEGU4QWVYN/
+      - abstract_deadline: '2026-11-30 23:59:00'
+        comment: Short papers, posters; extended from November 20
+        source: https://lists.digitalhumanities.org/archives/list/eadh-topics@lists.digitalhumanities.org/message/KSBG6USG6SDYNQ3CKHACXOBEGU4QWVYN/
+  # No submission deadline listed on https://adho.org/2025/07/21/upcoming-digital-humanities-conferences/
+  - year: 2028
+    date: July 4-7, 2028
+    place: Cape Town, South Africa
+    link: https://adho.org/2025/07/21/upcoming-digital-humanities-conferences/
+    source: https://adho.org/2025/07/21/upcoming-digital-humanities-conferences/
+    checked: 2026-12-22

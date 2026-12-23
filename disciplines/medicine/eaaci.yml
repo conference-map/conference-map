@@ -1,0 +1,49 @@
+title: EAACI Congress
+title_zh: 欧洲过敏与临床免疫学会年会
+description: European Academy of Allergy and Clinical Immunology Annual Congress
+society: European Academy of Allergy and Clinical Immunology
+sub: RHEUM
+tier: 2
+link: https://eaaci.org/events/annual-congress/
+past:
+  source: https://eaaci.org/events/annual-congress/
+  places:
+    2025: Glasgow, United Kingdom
+    2024: Valencia, Spain
+    2023: Hamburg, Germany
+    2022: Prague, Czechia
+    2021: Kraków, Poland
+    2019: Lisbon, Portugal
+    2018: Munich, Germany
+    2016: Vienna, Austria
+    2015: Barcelona, Spain
+    2014: Copenhagen, Denmark
+confs:
+  - year: 2026
+    date: June 12-15, 2026
+    place: Istanbul, Türkiye
+    link: https://eaaci.org/events_congress/eaaci-congress-2026/
+    source: https://eaaci.org/events_congress/eaaci-congress-2026/
+    timezone: Europe/Zurich
+    timeline:
+      - abstract_deadline: '2026-01-12 23:59:00'
+        comment: Regular abstracts
+        source: https://eaaci.org/events_congress/eaaci-congress-2026/abstracts-amp-scholarships/abstract-submission/
+      - abstract_deadline: '2026-03-02 23:59:00'
+        comment: Late abstracts
+        source: https://eaaci.org/events_congress/eaaci-congress-2026/abstracts-amp-scholarships/late-abstract-submission/
+  - year: 2027
+    date: June 11-14, 2027
+    place: Helsinki, Finland
+    link: https://eaaci.org/events_congress/eaaci-congress-2027/
+    source: https://eaaci.org/events_congress/eaaci-congress-2027/
+    checked: 2026-12-22
+    timezone: Europe/Zurich
+    timeline:
+      - abstract_deadline: '2027-01-11 23:59:00'
+        comment: Regular abstracts
+        source: https://eaaci.org/wp-content/uploads/2026/11/EAACI-Congress-2027-Abstract-Submission-Guidelines.pdf
+      - abstract_deadline: '2027-03-01'
+        comment: Late abstracts
+        source: https://eaaci.org/events_congress/eaaci-congress-2027/abstracts-scholarships/late-abstract-submission/
+        timezone: unstated

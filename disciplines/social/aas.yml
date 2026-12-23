@@ -1,0 +1,48 @@
+title: AAS Annual Conference
+title_zh: 亚洲研究协会年会
+description: Association for Asian Studies Annual Conference
+society: Association for Asian Studies
+sub: AREA
+tier: 1
+link: https://www.asianstudies.org/conference/
+past:
+  source: https://www.asianstudies.org/conference/past-annual-conferences/
+  places:
+    2025: Columbus, Ohio, USA
+    2024: Seattle, Washington, USA
+    2023: Boston, Massachusetts, USA
+    2022: Honolulu, Hawaii, USA
+    2021: Online
+    2020: Cancelled
+    2019: Denver, Colorado, USA
+    2018: Washington, D.C., USA
+    2017: Toronto, Ontario, Canada
+    2016: Seattle, Washington, USA
+confs:
+  - year: 2026
+    date: March 12-15, 2026
+    place: Vancouver, British Columbia, Canada
+    link: https://www.asianstudies.org/conference/past-annual-conferences/
+    source: https://www.asianstudies.org/conference/past-annual-conferences/
+    timezone: America/New_York
+    timeline:
+      - abstract_deadline: '2025-08-06 17:00:00'
+        comment: Paper proposals, poster proposals, session proposals
+        source: https://www.asianstudies.org/aas-2026-call-for-proposals-is-now-open/
+  - year: 2027
+    date: March 18-21, 2027
+    place: Boston, Massachusetts, USA
+    link: https://www.asianstudies.org/conference/conference-homepage2/
+    source: https://asianstudies.secure-platform.com/a/
+    checked: 2026-12-22
+    timezone: America/New_York
+    timeline:
+      - abstract_deadline: '2026-08-05 17:00:00'
+        comment: Paper proposals, poster proposals, session proposals
+  # No submission deadline found on the AAS Future Conference Locations page below.
+  - year: 2028
+    date: March 23-26, 2028
+    place: Hilton San Francisco, San Francisco, California, USA
+    link: https://www.asianstudies.org/conference/future-conferences-2/
+    source: https://www.asianstudies.org/conference/future-conferences-2/
+    checked: 2026-12-22

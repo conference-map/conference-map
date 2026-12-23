@@ -1,0 +1,15 @@
+title: IAVCEI Scientific Assembly
+title_zh: 国际火山学与地球内部化学协会科学大会
+description: IAVCEI Scientific Assembly
+society: International Association of Volcanology and Chemistry of the Earth's Interior
+sub: GEO
+tier: 2
+link: https://www.iavceivolcano.org/events/
+confs:
+  # No abstract deadline is listed on https://www.iavceivolcano.org/event/iavcei-scientific-assembly-2029/
+  - year: 2029
+    date: July 1-6, 2029
+    place: San José, Costa Rica
+    link: https://www.iavceivolcano.org/event/iavcei-scientific-assembly-2029/
+    source: https://www.iavceivolcano.org/event/iavcei-scientific-assembly-2029/
+    checked: 2026-12-22

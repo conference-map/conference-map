@@ -1,0 +1,44 @@
+title: PAS Meeting
+title_zh: 儿科学术学会年会
+description: Pediatric Academic Societies Meeting
+society: American Academy of Pediatrics, Academic Pediatric Association, American Pediatric Society and Society for Pediatric Research
+sub: OBPED
+tier: 1
+link: https://www.pas-meeting.org/
+past:
+  source: https://www.pas-meeting.org/about/
+  places:
+    2025: Honolulu, Hawaii, USA
+    2024: Toronto, Ontario, Canada
+    2023: Washington, D.C., USA
+    2022: Denver, Colorado, USA
+    2021: Online
+    2020: Cancelled
+    2019: Baltimore, Maryland, USA
+    2018: Toronto, Ontario, Canada
+    2017: San Francisco, California, USA
+    2016: Baltimore, Maryland, USA
+confs:
+  - year: 2026
+    date: April 24-27, 2026
+    place: Boston, Massachusetts, USA
+    link: https://www.pas-meeting.org/
+    source: https://www.pas-meeting.org/about/
+  - year: 2027
+    date: April 30-May 3, 2027
+    place: Minneapolis, Minnesota, USA
+    link: https://www.pas-meeting.org/
+    source: https://www.pas-meeting.org/about/
+    checked: 2026-12-22
+    timezone: America/Chicago
+    timeline:
+      - abstract_deadline: '2026-11-02 23:59:00'
+        comment: Regular abstracts, Trainee Ongoing Projects posters
+        source: https://www.pas-meeting.org/2027-program-committee/
+  # No submission deadlines listed on https://www.pas-meeting.org/about/
+  - year: 2028
+    date: April 21-24, 2028
+    place: Vancouver, British Columbia, Canada
+    link: https://www.pas-meeting.org/
+    source: https://www.pas-meeting.org/about/
+    checked: 2026-12-22

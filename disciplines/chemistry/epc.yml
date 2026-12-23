@@ -1,0 +1,32 @@
+title: European Polymer Congress
+title_zh: 欧洲高分子大会
+description: European Polymer Congress
+society: European Polymer Federation
+sub: POLY
+tier: 2
+link: https://www.epfwebsite.org/
+past:
+  source: https://www.epf2022.org/Amca-Epf2021/media/content/Partners/EPF_2022_Industry_prospectus.pdf#page=5
+  places:
+    2025: {place: "Groningen, Netherlands", source: https://www.epf2025.org/}
+    2022: Prague, Czech Republic
+    2019: Heraklion, Greece
+    2017: Lyon, France
+    2015: Dresden, Germany
+    2013: Pisa, Italy
+    2011: Granada, Spain
+    2009: Graz, Austria
+    2007: Portorož, Slovenia
+    2005: Moscow, Russia
+confs:
+  - year: 2027
+    date: July 5-9, 2027
+    place: ATTA Centre, Riga, Latvia
+    link: https://epf2027.org/
+    source: https://epf2027.org/
+    checked: 2026-12-22
+    timezone: unstated
+    timeline:
+      - abstract_deadline: '2027-01-31'
+        comment: Oral and poster abstracts
+        source: https://epf2027.org/abstracts/

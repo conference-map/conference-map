@@ -1,0 +1,31 @@
+title: SER World Conference
+title_zh: 国际生态恢复学会世界生态恢复大会
+description: SER World Conference on Ecological Restoration
+society: Society for Ecological Restoration
+sub: ECO
+tier: 2
+link: https://www.ser.org/page/WorldConference
+past:
+  source: https://www.ser.org/page/WorldConference
+  places:
+    2025: Denver, Colorado, USA
+    2023: Darwin, Australia
+    2021: Online
+    2019: Cape Town, South Africa
+    2017: Iguaçu Falls, Brazil
+    2015: Manchester, UK
+    2013: Madison, Wisconsin, USA
+    2011: Mérida, Mexico
+    2009: Perth, Australia
+    2007: San Jose, California, USA
+confs:
+  - year: 2027
+    date: August 30-September 3, 2027
+    place: Lisbon, Portugal
+    link: https://ser2027.org/
+    source: https://ser2027.org/abstracts-and-workshops/
+    checked: 2026-12-22
+    timezone: unstated
+    timeline:
+      - abstract_deadline: '2027-02-10'
+        comment: Open abstracts

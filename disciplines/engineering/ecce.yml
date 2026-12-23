@@ -1,0 +1,35 @@
+title: IEEE ECCE
+title_zh: IEEE 能量转换大会暨展览会
+description: IEEE Energy Conversion Congress and Exposition
+society: IEEE Power Electronics Society and IEEE Industry Applications Society
+sub: EE
+tier: 2
+link: https://www.ieee-ecce.org/
+confs:
+  - year: 2026
+    date: October 4-8, 2026
+    place: Vancouver, British Columbia, Canada
+    link: https://www.ieee-ecce.org/2026/
+    source: https://www.ieee-ecce.org/2026/
+    timezone: unstated
+    timeline:
+      - abstract_deadline: '2026-03-13'
+        comment: Paper digests
+        source: https://www.ieee-ecce.org/2026/call-for-papers/
+  - year: 2027
+    date: September 12-16, 2027
+    place: Providence, Rhode Island, USA
+    link: https://www.ieee-ecce.org/2027/
+    source: https://www.ieee-ecce.org/2027/call-for-papers/
+    checked: 2026-12-22
+    timezone: unstated
+    timeline:
+      - abstract_deadline: '2027-02-19'
+        comment: Paper digests
+  # The IEEE PELS Conference Schedule lists no 2028 submission deadlines.
+  - year: 2028
+    date: October 21-27, 2028
+    place: Las Vegas, Nevada, USA
+    link: https://www.ieee-ecce.org/
+    source: https://pels.org/conferences/conference-schedule/
+    checked: 2026-12-22

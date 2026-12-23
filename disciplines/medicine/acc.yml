@@ -1,0 +1,33 @@
+title: ACC Annual Scientific Session
+title_zh: 美国心脏病学会年度科学会议
+description: American College of Cardiology Annual Scientific Session & Expo
+society: American College of Cardiology
+sub: CARD
+tier: 1
+link: https://accscientificsession.acc.org/
+confs:
+  - year: 2026
+    date: March 28-30, 2026
+    place: New Orleans, Louisiana, USA
+    link: https://www.expo.acc.org/ACC26/Public/Enter.aspx
+    source: https://www.expo.acc.org/ACC26/Public/Enter.aspx
+  - year: 2027
+    date: April 10-12, 2027
+    place: Houston, Texas, USA
+    link: https://accscientificsession.acc.org/
+    source: https://www.acc.org/membership/sections-and-councils/sports-and-exercise-cardiology-section/section-updates/2026/09/07/21/31/abstract-case-submissions
+    checked: 2026-12-22
+    timezone: America/New_York
+    timeline:
+      - abstract_deadline: '2026-10-06 13:00:00'
+        comment: Abstracts and complex clinical cases
+      - abstract_deadline: '2026-12-01 13:00:00'
+        comment: Late-breaking clinical trials
+        source: https://www.acc.org/-/media/Non-Clinical/Files-PDFs-Excel-MS-Word-etc/ACC27/ACC27-WCC-LBCT-Policies-and-Procedures.pdf#page=1
+  # No 2028 abstract deadlines are listed at https://accscientificsession.acc.org/en/Information-Pages/Future-Meetings
+  - year: 2028
+    date: April 1-3, 2028
+    place: Chicago, Illinois, USA
+    link: https://accscientificsession.acc.org/
+    source: https://accscientificsession.acc.org/en/Information-Pages/Future-Meetings
+    checked: 2026-12-22

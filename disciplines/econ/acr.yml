@@ -5,6 +5,19 @@ society: Association for Consumer Research
 sub: MKT
 tier: 2
 link: https://acrwebsite.org/events/future/
+past:
+  source: https://acr.memberclicks.net/acr-conferences
+  places:
+    2026: {place: "Chicago, Illinois, USA", source: https://acrwebsite.org/events/acr26/accommodation-acr2026/}
+    2025: {place: "Washington, DC, USA", source: https://acrwebsite.org/events/acr25/destination-acr2025/}
+    2024: Paris, France
+    2023: Seattle, Washington, USA
+    2022: Denver, Colorado, USA
+    2021: Online
+    2020: Online
+    2019: Atlanta, Georgia, USA
+    2018: Dallas, Texas, USA
+    2017: San Diego, California, USA
 confs:
   # The accommodation page gives October 28-30:
   # https://acrwebsite.org/events/anaheim-acr-2027/accommodation-acr2027/

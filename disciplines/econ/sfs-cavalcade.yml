@@ -5,6 +5,16 @@ society: Society for Financial Studies
 sub: FIN
 tier: 2
 link: https://sfs.org/financecavalcades/sfs-cavalcade-north-america/
+past:
+  source: https://sfs.org/financecavalcades/sfs-cavalcade-north-america/
+  places:
+    2026: {place: "Charlottesville, Virginia, USA", source: "https://sfs.org/sfs-cavalcade-north-america-2026/"}
+    2025: {place: "Hoboken, New Jersey, USA", source: "https://sfs.org/annual-meeting-11/"}
+    2024: {place: "Atlanta, Georgia, USA", source: https://sfs.org/sfs-cavalcade-north-america-2024/}
+    2023: Austin, Texas, USA
+    2022: Chapel Hill, North Carolina, USA
+    2021: Online
+    2020: Online
 confs:
   - year: 2027
     date: May 18-21, 2027

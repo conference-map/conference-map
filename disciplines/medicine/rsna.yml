@@ -1,0 +1,40 @@
+title: RSNA Annual Meeting
+title_zh: 北美放射学会年会
+description: RSNA Scientific Assembly and Annual Meeting
+society: Radiological Society of North America
+sub: RAD
+tier: 1
+link: https://www.rsna.org/annual-meeting
+past:
+  source: https://www.rsna.org/annual-meeting/future-and-past-meetings
+  places:
+    2024: Chicago, Illinois, USA
+confs:
+  - year: 2026
+    date: November 29-December 3, 2026
+    place: McCormick Place, Chicago, Illinois, USA
+    link: https://www.rsna.org/annual-meeting
+    source: https://www.rsna.org/annual-meeting/future-and-past-meetings
+    timezone: America/Chicago
+    timeline:
+      - abstract_deadline: '2026-05-06 12:00:00'
+        comment: Scientific presentations and education exhibits
+        source: https://www.rsna.org/media/press/2026/2652
+  - year: 2027
+    date: November 14-18, 2027
+    place: McCormick Place, Chicago, Illinois, USA
+    link: https://www.rsna.org/annual-meeting
+    source: https://www.rsna.org/annual-meeting/future-and-past-meetings
+    checked: 2026-12-22
+    timezone: America/Chicago
+    timeline:
+      - abstract_deadline: '2027-05-05 12:00:00'
+        comment: Scientific and education abstracts
+        source: https://www.rsna.org/annual-meeting/abstract-submission
+  # No submission deadlines listed on https://www.rsna.org/annual-meeting/future-and-past-meetings.
+  - year: 2028
+    date: November 26-30, 2028
+    place: McCormick Place, Chicago, Illinois, USA
+    link: https://www.rsna.org/annual-meeting
+    source: https://www.rsna.org/annual-meeting/future-and-past-meetings
+    checked: 2026-12-22

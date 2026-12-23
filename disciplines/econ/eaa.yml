@@ -5,6 +5,19 @@ society: European Accounting Association
 sub: ACC
 tier: 2
 link: https://eaa-online.org/eaa-annual-congress/
+past:
+  source: https://eaa-online.org/app/uploads/sites/78/2025/06/congress_book_2025.pdf#page=13
+  places:
+    2026: {place: "Prague, Czech Republic", source: https://eaa-online.org/congress-2026/prague/}
+    2025: Rome, Italy
+    2024: Bucharest, Romania
+    2023: Espoo, Finland
+    2022: Bergen, Norway
+    2021: Online
+    2020: Cancelled
+    2019: Paphos, Cyprus
+    2018: Milan, Italy
+    2017: Valencia, Spain
 confs:
   - year: 2027
     date: May 26-28, 2027

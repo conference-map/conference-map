@@ -1,0 +1,40 @@
+title: MPSA Annual Conference
+title_zh: 美国中西部政治学会年会
+description: Midwest Political Science Association Annual Conference
+society: Midwest Political Science Association
+sub: POL
+tier: 2
+link: https://www.mpsanet.org/conference/
+confs:
+  - year: 2026
+    date: April 23-26, 2026
+    place: Chicago, Illinois, USA
+    link: https://www.mpsanet.org/conference/
+    source: https://www.mpsanet.org/wp-content/uploads/2024/04/2024-MPSA-Annual-Conference-Program_for-Website.pdf
+    timezone: unstated
+    timeline:
+      - abstract_deadline: '2025-10-07'
+        comment: Papers, panels, roundtables and working groups
+        source: https://www.mpsanet.org/wp-content/uploads/2025/07/2026-Conference-Account-Creation-and-Proposal-Submission-Process.pdf
+      - abstract_deadline: '2025-12-02'
+        comment: Subfield and undergraduate proposals
+        source: https://www.mpsanet.org/wp-content/uploads/2025/07/2026-Conference-Account-Creation-and-Proposal-Submission-Process.pdf
+  - year: 2027
+    date: April 1-4, 2027
+    place: Palmer House Hilton, Chicago, Illinois, USA
+    link: https://www.mpsanet.org/conference/
+    source: https://www.mpsanet.org/conference/important-dates-and-deadlines/
+    checked: 2026-12-22
+    timezone: unstated
+    timeline:
+      - abstract_deadline: '2026-10-27'
+        comment: Papers, panels, roundtables and working groups
+      - abstract_deadline: '2026-12-01'
+        comment: Subfield and undergraduate proposals
+  # No submission deadline is listed on the MPSA Important Dates and Deadlines page.
+  - year: 2028
+    date: March 30-April 2, 2028
+    place: Chicago, Illinois, USA
+    link: https://www.mpsanet.org/conference/
+    source: https://www.mpsanet.org/wp-content/uploads/2024/04/2024-MPSA-Annual-Conference-Program_for-Website.pdf
+    checked: 2026-12-22

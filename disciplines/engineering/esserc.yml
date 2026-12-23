@@ -1,0 +1,43 @@
+title: ESSERC
+title_zh: 欧洲固态电子研究会议
+description: IEEE European Solid-State Electronics Research Conference
+society: ESSERC Steering Committee
+sub: IC
+tier: 2
+link: https://www.esserc.org/
+past:
+  source: https://www.esserc.org/
+  places:
+    2025: Munich, Germany
+    2024: Bruges, Belgium
+    2023: Lisbon, Portugal
+    2022: Milan, Italy
+    2019: Krakow, Poland
+confs:
+  - year: 2026
+    date: September 7-10, 2026
+    place: Palma de Mallorca, Spain
+    link: https://www.esserc2026.org/
+    source: https://www.esserc2026.org/
+    timezone: Etc/GMT+5
+    timeline:
+      - deadline: '2026-04-10 23:59:00'
+        comment: Research papers
+        source: https://www.esserc2026.org/papers
+  - year: 2027
+    date: September 6-9, 2027
+    place: Scandic Marina Congress Center, Helsinki, Finland
+    link: https://www.esserc2027.org/
+    source: https://ieee-cas.org/event/conference/2027-ieee-european-solid-state-electronics-research-conference
+    checked: 2026-12-22
+    timezone: unstated
+    timeline:
+      - deadline: '2027-04-02'
+        comment: Research papers
+  # No submission deadline is listed on https://www.esserc.org/
+  - year: 2028
+    date: September 11-14, 2028
+    place: Bordeaux, France
+    link: https://www.esserc.org/
+    source: https://www.esserc.org/
+    checked: 2026-12-22

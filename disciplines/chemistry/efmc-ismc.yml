@@ -1,0 +1,51 @@
+title: EFMC-ISMC
+title_zh: 国际药物化学研讨会
+description: International Symposium on Medicinal Chemistry
+society: European Federation for Medicinal Chemistry and Chemical Biology
+sub: ORG
+tier: 2
+link: https://www.efmc-ismc.org/
+past:
+  source: https://www.efmc.info/cust_events.php?cle_menus=1187970265&langue=french
+  places:
+    2024: Rome, Italy
+    2022: Nice, France
+    2021: Online
+    2018: Ljubljana, Slovenia
+    2016: Manchester, United Kingdom
+    2014: Lisbon, Portugal
+    2012: Berlin, Germany
+    2010: Brussels, Belgium
+    2008: Vienna, Austria
+    2006: Istanbul, Turkey
+confs:
+  - year: 2026
+    date: September 6-10, 2026
+    place: Basel, Switzerland
+    link: https://www.efmc-ismc.org/
+    source: https://www.efmc-ismc.org/?cle_menus=1238916242
+    timezone: CET
+    timeline:
+      - abstract_deadline: '2026-03-27 00:00:00'
+        comment: Oral and free poster abstracts
+        source: https://www.efmc-ismc.org/abstract-guidelines
+      - abstract_deadline: '2026-05-28 00:00:00'
+        comment: Paid flash poster abstracts
+        source: https://www.efmc-ismc.org/abstract-guidelines
+      - abstract_deadline: '2026-06-25'
+        comment: Paid poster abstracts
+        source: https://www.efmc-ismc.org/abstract-guidelines
+  # No submission deadline is listed at https://www.ldorganisation.com/future-events
+  - year: 2028
+    date: August 27-31, 2028
+    place: Madrid, Spain
+    link: https://www.efmc.info/cust_events.php?cle_menus=1187970220&langue=english
+    source: https://www.ldorganisation.com/future-events
+    checked: 2026-12-22
+  # No submission deadline is listed at https://www.efmc.info/cust_events.php?cle_menus=1187970220&langue=english
+  - year: 2030
+    date: September 1-5, 2030
+    place: Copenhagen, Denmark
+    link: https://www.efmc.info/cust_events.php?cle_menus=1187970220&langue=english
+    source: https://www.efmc.info/cust_events.php?cle_menus=1187970220&langue=english
+    checked: 2026-12-22

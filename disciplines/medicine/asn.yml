@@ -1,0 +1,44 @@
+title: ASN Kidney Week
+title_zh: 美国肾脏病学会肾脏周
+description: American Society of Nephrology Kidney Week
+society: American Society of Nephrology
+sub: NEPH
+tier: 1
+link: https://www.asn-online.org/kidneyweek
+past:
+  source: https://www.asn-online.org/abstracts
+  places:
+    2025: Houston, Texas, USA
+    2024: San Diego, California, USA
+    2023: Philadelphia, Pennsylvania, USA
+    2022: Orlando, Florida, USA
+    2021: Online
+    2020: Online
+    2019: Washington, D.C., USA
+    2018: San Diego, California, USA
+    2017: New Orleans, Louisiana, USA
+    2016: Chicago, Illinois, USA
+confs:
+  - year: 2026
+    date: October 21-25, 2026
+    place: Colorado Convention Center, Denver, Colorado, USA
+    link: https://www.asn-online.org/kidneyweek
+    source: https://www.asn-online.org/abstracts
+    timezone: America/New_York
+    timeline:
+      - abstract_deadline: '2026-05-13 14:00:00'
+        comment: Research abstracts and clinical case reports
+        source: https://www.asn-online.org/education/kidneyweek/2026/cfa.aspx
+      - abstract_deadline: '2026-07-01 14:00:00'
+        comment: Informational posters
+        source: https://www.asn-online.org/education/kidneyweek/2026/abstract-faq.aspx
+      - abstract_deadline: '2026-09-02 14:00:00'
+        comment: Late-breaking abstracts
+        source: https://www.asn-online.org/education/kidneyweek/2026/abstract-faq.aspx
+  # No submission deadlines listed on https://www.asn-online.org/education/kidneyweek/archives/future.aspx.
+  - year: 2027
+    date: October 27-31, 2027
+    place: San Diego Convention Center, San Diego, California, USA
+    link: https://www.asn-online.org/kidneyweek
+    source: https://www.asn-online.org/education/kidneyweek/archives/future.aspx
+    checked: 2026-12-22

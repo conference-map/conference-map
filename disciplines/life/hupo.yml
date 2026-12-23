@@ -1,0 +1,44 @@
+title: HUPO World Congress
+title_zh: 人类蛋白质组组织世界大会
+description: Human Proteome Organization World Congress
+society: Human Proteome Organization
+sub: CELL
+tier: 2
+link: https://hupo.org/history/
+past:
+  source: https://hupo.org/history/
+  places:
+    2025: Toronto, Ontario, Canada
+    2024: Dresden, Germany
+    2023: Busan, South Korea
+    2022: Cancun, Mexico
+    2021: Online
+    2020: Online
+    2019: Adelaide, Australia
+    2018: Orlando, Florida, USA
+    2017: Dublin, Ireland
+    2016: Taipei, Taiwan
+confs:
+  - year: 2026
+    date: September 27-October 1, 2026
+    place: Singapore
+    link: https://2026.hupo.org/
+    source: https://2026.hupo.org/program-at-a-glance/
+    timezone: America/Los_Angeles
+    timeline:
+      - abstract_deadline: '2026-04-24'
+        comment: Regular abstracts; 11:59 PST without AM or PM
+        source: https://2026.hupo.org/important-dates/
+      - abstract_deadline: '2026-07-08 23:59:00'
+        comment: Late-breaking posters
+        source: https://2026.hupo.org/call-for-abstracts/
+  - year: 2027
+    date: October 11-15, 2027
+    place: Milan, Italy
+    link: https://2027.hupo.org/
+    source: https://2027.hupo.org/important-dates/
+    checked: 2026-12-22
+    timezone: unstated
+    timeline:
+      - abstract_deadline: '2027-05-28'
+        comment: Regular abstracts

@@ -1,0 +1,49 @@
+title: EAA Annual Meeting
+title_zh: 欧洲考古学家协会年会
+description: European Association of Archaeologists Annual Meeting
+society: European Association of Archaeologists
+sub: ANTH
+tier: 2
+link: https://www.e-a-a.org/EAA/EAA_New/Events/Future_AMs.aspx
+past:
+  source: https://www.e-a-a.org/EAA/Events/Past_AMs.aspx
+  places:
+    2025: Online
+    2024: Rome, Italy
+    2023: Belfast, United Kingdom
+    2022: Budapest, Hungary
+    2021: Online
+    2020: Online
+    2019: Bern, Switzerland
+    2018: Barcelona, Spain
+    2017: Maastricht, Netherlands
+    2016: Vilnius, Lithuania
+confs:
+  - year: 2026
+    date: August 26-29, 2026
+    place: Athens, Greece
+    link: https://www.e-a-a.org/EAA2026
+    source: https://www.e-a-a.org/EAA/Events/Past_AMs.aspx
+    timezone: CET
+    timeline:
+      - abstract_deadline: '2026-02-09 23:59:00'
+        comment: Paper proposals, poster proposals
+        source: https://www.e-a-a.org/EAA/EAA/News___Publications/Conference_News_Items/EAA_2026_Call_for_Contributions_Extended.aspx
+  - year: 2027
+    date: August 25-28, 2027
+    place: Leiden, Netherlands
+    link: https://www.e-a-a.org/EAA2027
+    source: https://www.e-a-a.org/EAA2027
+    checked: 2026-12-22
+    timezone: unstated
+    timeline:
+      - abstract_deadline: '2027-02-01'
+        comment: Paper proposals, poster proposals; EAA announcement lists February 2, edition deadlines page lists February 1
+        source: https://www.e-a-a.org/EAA2027/deadlines
+  # No submission deadline found on https://www.e-a-a.org/EAA/EAA_New/Events/Future_AMs.aspx
+  - year: 2028
+    date: August 23-26, 2028
+    place: Vienna, Austria
+    link: https://www.e-a-a.org/EAA/EAA_New/Events/Future_AMs.aspx
+    source: https://www.e-a-a.org/EAA/EAA_New/Events/Future_AMs.aspx
+    checked: 2026-12-22

@@ -5,6 +5,19 @@ society: American Economic Association
 sub: ECON
 tier: 1
 link: https://www.aeaweb.org/conference/
+past:
+  source: https://www.aeaweb.org/conference/past-annual-meetings
+  places:
+    2026: Philadelphia, Pennsylvania, USA
+    2025: San Francisco, California, USA
+    2024: San Antonio, Texas, USA
+    2023: New Orleans, Louisiana, USA
+    2022: Online
+    2021: Online
+    2020: San Diego, California, USA
+    2019: Atlanta, Georgia, USA
+    2018: Philadelphia, Pennsylvania, USA
+    2017: Chicago, Illinois, USA
 confs:
   - year: 2027
     date: January 3-5, 2027

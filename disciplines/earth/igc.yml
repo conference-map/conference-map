@@ -6,6 +6,19 @@ society: International Union of Geological Sciences
 sub: GEO
 tier: 1
 link: https://www.iugs.org/about-igc/
+past:
+  source: https://www.iugs.org/about-igc/history-of-igc/
+  places:
+    2024: Busan, South Korea
+    2022: {place: "Online", source: https://www.igc2024korea.org/}
+    2016: Cape Town, South Africa
+    2012: Brisbane, Australia
+    2008: Oslo, Norway
+    2004: Florence, Italy
+    2000: Rio de Janeiro, Brazil
+    1996: Beijing, China
+    1992: Kyoto, Japan
+    1989: Washington, DC, USA
 confs:
   - year: 2028
     date: August 12-20, 2028

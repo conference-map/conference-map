@@ -1,0 +1,56 @@
+title: ISSCR Annual Meeting
+title_zh: 国际干细胞研究学会年会
+description: International Society for Stem Cell Research Annual Meeting
+society: International Society for Stem Cell Research
+sub: CELL
+tier: 2
+link: https://www.isscr.org/upcoming-events?category=Annual+Meeting
+past:
+  source: https://www.isscr.org/the-archives/
+  places:
+    2025: Hong Kong, China
+    2024: Hamburg, Germany
+    2023: Boston, Massachusetts, USA
+    2022: San Francisco, California, USA
+    2021: Online
+    2020: Online
+    2019: Los Angeles, California, USA
+    2018: Melbourne, Australia
+    2017: Boston, Massachusetts, USA
+    2016: San Francisco, California, USA
+confs:
+  - year: 2026
+    date: July 8-11, 2026
+    place: Montreal, Quebec, Canada
+    link: https://www.isscr2026.org/
+    source: https://www.isscr.org/isscr-news/the-isscr-announces-montral-as-location-for-its-2026-annual-meeting-8-11-july-2026
+    timezone: unstated
+    timeline:
+      - abstract_deadline: '2026-03-04'
+        comment: Oral and poster abstracts
+        source: https://www.isscr2026.org/abstracts
+      - abstract_deadline: '2026-04-22'
+        comment: Late-breaking posters
+        source: https://www.isscr2026.org/abstracts
+  - year: 2027
+    date: June 15-18, 2027
+    place: Moscone West Convention Center, San Francisco, California, USA
+    link: https://www.isscr2027.org/
+    source: https://www.isscr.org/upcoming-events?category=Annual+Meeting
+    checked: 2026-12-22
+    timezone: America/New_York
+    timeline:
+      - abstract_deadline: '2027-01-27 23:59:00'
+        comment: Oral and poster abstracts
+        source: https://isscr-am27.secure-platform.com/am27/
+      - abstract_deadline: '2027-03-31'
+        comment: Late-breaking posters
+        source: https://www.isscr2027.org/abstracts
+        timezone: unstated
+  # No abstract deadline listed on https://www.isscr.org/upcoming-events/isscr-2028
+  - year: 2028
+    date: June 27-30, 2028
+    place: Bella Center Copenhagen, Copenhagen, Denmark
+    link: https://www.isscr.org/upcoming-events/isscr-2028
+    source: https://www.isscr.org/upcoming-events/isscr-2028
+    checked: 2026-12-22

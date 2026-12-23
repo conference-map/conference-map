@@ -1,0 +1,45 @@
+title: Psychonomic Society Annual Meeting
+title_zh: 心理科学实验学会年会
+description: Psychonomic Society Annual Meeting
+society: Psychonomic Society
+sub: PSY
+tier: 2
+link: https://www.psychonomic.org/general/custom.asp?page=futuremeetings
+past:
+  source: https://www.psychonomic.org/page/pastmeetings
+  places:
+    2025: Denver, Colorado, USA
+    2024: New York City, New York, USA
+    2023: San Francisco, California, USA
+    2022: Boston, Massachusetts, USA
+    2021: Online
+    2020: Online
+    2019: Montreal, Quebec, Canada
+    2018: New Orleans, Louisiana, USA
+    2017: Vancouver, British Columbia, Canada
+    2016: Boston, Massachusetts, USA
+confs:
+  - year: 2026
+    date: November 19-22, 2026
+    place: Marriott Marquis San Diego Marina, San Diego, California, USA
+    link: https://www.psychonomic.org/page/2026annualmeeting
+    source: https://www.psychonomic.org/page/timeline
+    timezone: America/New_York
+    timeline:
+      - abstract_deadline: '2026-06-01 23:59:00'
+        comment: Talk and poster abstracts
+        source: https://www.psychonomic.org/page/2026callforabstracts
+  # No submission deadline is listed at https://www.psychonomic.org/page/timeline
+  - year: 2027
+    date: November 18-21, 2027
+    place: Sheraton New Orleans, New Orleans, Louisiana, USA
+    link: https://www.psychonomic.org/general/custom.asp?page=futuremeetings
+    source: https://www.psychonomic.org/general/custom.asp?page=futuremeetings
+    checked: 2026-12-22
+  # No submission deadline is listed at https://www.psychonomic.org/page/timeline
+  - year: 2028
+    date: November 2-5, 2028
+    place: Palais des congrès de Montréal, Montreal, Quebec, Canada
+    link: https://www.psychonomic.org/general/custom.asp?page=futuremeetings
+    source: https://www.psychonomic.org/general/custom.asp?page=futuremeetings
+    checked: 2026-12-22

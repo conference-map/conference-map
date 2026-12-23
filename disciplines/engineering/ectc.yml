@@ -1,0 +1,38 @@
+title: ECTC
+title_zh: 电子元器件与技术会议
+description: IEEE Electronic Components and Technology Conference
+society: IEEE Electronics Packaging Society
+sub: IC
+tier: 2
+link: https://ectc.net/
+confs:
+  - year: 2026
+    date: May 26-29, 2026
+    place: Orlando, Florida, USA
+    link: https://ectc.net/
+    source: https://ectc.net/wp-content/uploads/2025/08/76thCallforPapers-Web.pdf
+    timezone: unstated
+    timeline:
+      - abstract_deadline: '2025-10-06'
+        comment: Technical abstracts
+  - year: 2027
+    date: June 1-4, 2027
+    place: Denver, Colorado, USA
+    link: https://ectc.net/
+    source: https://ectc.net/
+    checked: 2026-12-22
+    timezone: unstated
+    timeline:
+      - abstract_deadline: '2026-10-12'
+        comment: Technical abstracts; extended from October 5
+        source: https://ectc.net/calendar/
+  - year: 2028
+    date: May 30-June 2, 2028
+    place: TBD
+    link: https://ectc.net/
+    source: https://eps.ieee.org/conferences/
+    checked: 2026-12-22
+    timezone: unstated
+    timeline:
+      - abstract_deadline: '2027-10-10'
+        comment: Abstract submission

@@ -1,0 +1,49 @@
+title: AAAL Annual Conference
+title_zh: 美国应用语言学会年会
+description: American Association for Applied Linguistics Annual Conference
+society: American Association for Applied Linguistics
+sub: LING
+tier: 2
+link: https://www.aaal.org/history-and-future-dates
+past:
+  source: https://www.aaal.org/history-and-future-dates
+  places:
+    2025: Denver, Colorado, USA
+    2024: Houston, Texas, USA
+    2023: Portland, Oregon, USA
+    2022: Pittsburgh, Pennsylvania, USA
+    2021: Online
+    2020: Cancelled
+    2019: Atlanta, Georgia, USA
+    2018: Chicago, Illinois, USA
+    2017: Portland, Oregon, USA
+    2016: Orlando, Florida, USA
+confs:
+  # The separate virtual conference takes place on April 24, 2026.
+  - year: 2026
+    date: March 21-24, 2026
+    place: Sheraton Grand Chicago Riverwalk, Chicago, Illinois, USA
+    link: https://www.aaal.org/2026-call-for-proposals
+    source: https://www.aaal.org/2026-call-for-proposals
+    timezone: America/New_York
+    timeline:
+      - abstract_deadline: '2025-07-15 16:00:00'
+        comment: Paper, poster, roundtable and colloquium proposals
+  # The separate virtual conference takes place on April 16, 2027.
+  - year: 2027
+    date: March 13-16, 2027
+    place: Renaissance Atlanta Waverly Hotel, Atlanta, Georgia, USA
+    link: https://www.aaal.org/2027-call-for-proposals
+    source: https://www.aaal.org/2027-call-for-proposals
+    checked: 2026-12-22
+    timezone: America/New_York
+    timeline:
+      - abstract_deadline: '2026-07-15 16:00:00'
+        comment: Paper, poster, roundtable and colloquium proposals and impromptu group presentations
+  # No submission deadline is listed on the AAAL History & Future Dates page.
+  - year: 2028
+    date: March 17-21, 2028
+    place: San Francisco Marriott Marquis, San Francisco, California, USA
+    link: https://www.aaal.org/history-and-future-dates
+    source: https://www.aaal.org/history-and-future-dates
+    checked: 2026-12-22

@@ -1,0 +1,33 @@
+title: CNS Annual Meeting
+title_zh: 认知神经科学学会年会
+description: Cognitive Neuroscience Society Annual Meeting
+society: Cognitive Neuroscience Society
+sub: NEURO
+tier: 2
+link: https://www.cogneurosociety.org/annual-meeting/
+past:
+  source: https://www.cogneurosociety.org/previous-meetings/
+  places:
+    2022: Online
+    2021: Online
+    2020: Online
+confs:
+  - year: 2026
+    date: March 7-10, 2026
+    place: Vancouver, British Columbia, Canada
+    link: https://www.cogneurosociety.org/annual-meeting/
+    source: https://www.cogneurosociety.org/annual-meeting/
+  - year: 2027
+    date: March 20-23, 2027
+    place: Boston, Massachusetts, USA
+    link: https://www.cogneurosociety.org/annual-meeting/
+    source: https://www.cogneurosociety.org/annual-meeting/
+    checked: 2026-12-22
+    timezone: AoE
+    timeline:
+      - abstract_deadline: '2026-11-04 00:00:00'
+        comment: Poster abstracts; midnight at the end of November 3
+        source: https://www.cogneurosociety.org/submit-a-poster/
+      - abstract_deadline: '2027-01-20 00:00:00'
+        comment: Late-breaking posters; midnight at the end of January 19
+        source: https://www.cogneurosociety.org/submit-a-poster/

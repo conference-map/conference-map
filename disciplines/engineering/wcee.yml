@@ -1,0 +1,28 @@
+title: WCEE
+title_zh: 世界地震工程大会
+description: World Conference on Earthquake Engineering
+society: International Association for Earthquake Engineering
+sub: CIVIL
+tier: 1
+link: https://www.19wcee2028.com/
+past:
+  source: https://www.wcee2024.it/about-wcee2024/
+  places:
+    2024: Milan, Italy
+    2021: Sendai, Japan
+    2017: Santiago, Chile
+    2012: Lisbon, Portugal
+    2008: Beijing, China
+    2004: Vancouver, British Columbia, Canada
+    2000: Auckland, New Zealand
+    1996: Acapulco, Mexico
+    1992: Madrid, Spain
+    1988: Tokyo, Japan; Kyoto, Japan
+confs:
+  # No submission dates listed on https://www.19wcee2028.com/
+  - year: 2028
+    date: October 1-6, 2028
+    place: Montréal, Quebec, Canada
+    link: https://www.19wcee2028.com/
+    source: https://www.19wcee2028.com/
+    checked: 2026-12-22

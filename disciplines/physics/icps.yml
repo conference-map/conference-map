@@ -1,0 +1,38 @@
+title: ICPS
+title_zh: 国际半导体物理会议
+description: International Conference on the Physics of Semiconductors
+society: IUPAP Commission C8
+sub: CMP
+tier: 2
+link: https://icps2026.jp/
+past:
+  source: https://iupap.org/who-we-are/internal-organization/commissions/c8-semiconductors/c8-conferences-and-meetings/
+  places:
+    2024: {place: "Ottawa, Ontario, Canada", source: https://indico.global/event/7254/contributions/67543/attachments/32587/60891/C8%20report%202024.pdf}
+    2022: {place: "Sydney, Australia", source: https://indico.global/event/7254/contributions/67543/attachments/32587/60891/C8%20report%202024.pdf}
+    2016: Beijing, China
+    2014: Austin, Texas, USA
+    2012: Zurich, Switzerland
+    2010: Seoul, South Korea
+    2008: Rio de Janeiro, Brazil
+    2006: Vienna, Austria
+    2004: Flagstaff, Arizona, USA
+    2002: Edinburgh, United Kingdom
+confs:
+  - year: 2026
+    date: August 16-21, 2026
+    place: Keio Plaza Hotel, Tokyo, Japan
+    link: https://icps2026.jp/
+    source: https://icps2026.jp/
+    timezone: America/Los_Angeles
+    timeline:
+      - abstract_deadline: '2026-03-29 23:59:00'
+        comment: Regular abstracts
+        source: https://icps2026.jp/abstract-submission/
+  # No verified submission deadline on https://indico.global/event/15318/contributions/131513/attachments/63419/122415/C8-Report%202025%20.pdf
+  - year: 2028
+    date: TBD
+    place: Madrid, Spain
+    link: https://icps2026.jp/
+    source: https://indico.global/event/15318/contributions/131513/attachments/63419/122415/C8-Report%202025%20.pdf
+    checked: 2026-12-22

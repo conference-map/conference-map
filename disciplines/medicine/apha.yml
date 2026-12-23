@@ -1,0 +1,33 @@
+title: APHA Annual Meeting & Expo
+title_zh: 美国公共卫生协会年会暨博览会
+description: American Public Health Association Annual Meeting & Expo
+society: American Public Health Association
+sub: PUB
+tier: 1
+link: https://www.apha.org/events-and-meetings/annual/about
+past:
+  source: https://www.apha.org/getContentAsset/66cf6afb-8cff-48a2-ad91-672038e8edda/7ca0dc9d-611d-46e2-9fd3-26a4c03ddcbb/Past_Annual_Meeting_Locations_Dates.pdf?language=en
+  places:
+    2025: Washington, D.C., USA
+    2024: Minneapolis, Minnesota, USA
+    2023: Atlanta, Georgia, USA
+    2022: Boston, Massachusetts, USA
+    2021: Denver, Colorado, USA
+    2020: Online
+    2019: Philadelphia, Pennsylvania, USA
+    2018: San Diego, California, USA
+    2017: Atlanta, Georgia, USA
+    2016: Denver, Colorado, USA
+confs:
+  - year: 2026
+    date: November 1-4, 2026
+    place: San Antonio, Texas, USA
+    link: https://www.apha.org/events-and-meetings/apha-calendar/2026-apha-annual-meeting-and-expo
+    source: https://www.apha.org/events-and-meetings/annual/about/past-and-future-annual-meetings
+  # No abstract deadline listed on https://www.apha.org/events-and-meetings/annual/about
+  - year: 2027
+    date: November 7-10, 2027
+    place: Philadelphia, Pennsylvania, USA
+    link: https://www.apha.org/events-and-meetings/annual/about
+    source: https://www.apha.org/events-and-meetings/annual/about/past-and-future-annual-meetings
+    checked: 2026-12-22

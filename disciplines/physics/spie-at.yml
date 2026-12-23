@@ -1,0 +1,23 @@
+title: SPIE Astronomical Telescopes + Instrumentation
+title_zh: SPIE 天文望远镜与仪器大会
+description: SPIE Astronomical Telescopes + Instrumentation
+society: SPIE
+sub: ASTRO
+tier: 2
+link: https://spie.org/conferences-and-exhibitions/astronomical-telescopes-and-instrumentation
+confs:
+  - year: 2026
+    date: July 5-10, 2026
+    place: Copenhagen, Denmark
+    link: https://spie.org/conferences-and-exhibitions/astronomical-telescopes-and-instrumentation
+    source: https://www.linkedin.com/posts/spie_spieastro-activity-7381440710652252160-9-cT
+    timezone: unstated
+    timeline:
+      - abstract_deadline: '2025-12-03'
+        comment: Regular abstracts
+  - year: 2028
+    date: July 9-14, 2028
+    place: Montréal, Quebec, Canada
+    link: https://spie.org/conferences-and-exhibitions/astronomical-telescopes-and-instrumentation
+    source: https://spie.org/conferences-and-exhibitions/astronomical-telescopes-and-instrumentation
+    checked: 2026-12-22

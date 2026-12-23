@@ -5,6 +5,12 @@ society: Society of Environmental Toxicology and Chemistry
 sub: ECO
 tier: 2
 link: https://www.setac.org/discover-events/global-meetings.html
+past:
+  source: https://www.setac.org/discover-events/global-meetings/past-meetings.html
+  places:
+    2025: Portland, Oregon, USA
+    2024: Fort Worth, Texas, USA
+    2023: {place: "Louisville, Kentucky, USA", source: https://www.setac.org/resource/setac-louisville-abstract-book-pdf.html}
 confs:
   - year: 2026
     date: November 2-5, 2026

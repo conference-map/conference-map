@@ -1,0 +1,47 @@
+title: DPS Annual Meeting
+title_zh: 美国天文学会行星科学分会年会
+description: Annual Meeting of the Division for Planetary Sciences
+society: American Astronomical Society Division for Planetary Sciences
+sub: PLANET
+tier: 2
+link: https://dps.aas.org/meetings/future
+past:
+  source: https://dps.aas.org/meetings/past
+  places:
+    2025: Helsinki, Finland
+    2024: Boise, Idaho, USA
+    2023: San Antonio, Texas, USA
+    2022: London, Ontario, Canada
+    2021: Online
+    2020: Online
+    2019: Geneva, Switzerland
+    2018: Knoxville, Tennessee, USA
+    2017: Provo, Utah, USA
+    2016: Pasadena, California, USA
+confs:
+  - year: 2026
+    date: October 25-30, 2026
+    place: Spokane Convention Center, Spokane, Washington, USA
+    link: https://aas.org/meetings/dps58
+    source: https://dps.aas.org/newsletters/dps-newsletter-26-06/
+    timezone: America/New_York
+    timeline:
+      - abstract_deadline: '2026-06-11 21:00:00'
+        comment: Regular abstracts
+      - abstract_deadline: '2026-07-30 12:00:00'
+        comment: Late abstracts
+        source: https://dps.aas.org/newsletters/dps-newsletter-26-10/
+  # No abstract deadline is listed on https://dps.aas.org/meetings/future
+  - year: 2027
+    date: September 19-24, 2027
+    place: Rhode Island Convention Center, Providence, Rhode Island, USA
+    link: https://dps.aas.org/meetings/future
+    source: https://dps.aas.org/meetings/future
+    checked: 2026-12-22
+  # No abstract deadline is listed on https://dps.aas.org/meetings/future
+  - year: 2028
+    date: September 10-15, 2028
+    place: Pasadena Convention Center, Pasadena, California, USA
+    link: https://dps.aas.org/meetings/future
+    source: https://dps.aas.org/meetings/future
+    checked: 2026-12-22

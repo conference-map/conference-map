@@ -1,0 +1,37 @@
+title: APA Annual Meeting
+title_zh: 美国精神医学学会年会
+description: American Psychiatric Association Annual Meeting
+society: American Psychiatric Association
+sub: NEURO
+tier: 1
+link: https://www.psychiatry.org/psychiatrists/meetings/annual-meeting
+confs:
+  - year: 2026
+    date: May 16-20, 2026
+    place: San Francisco, California, USA
+    link: https://www.psychiatry.org/psychiatrists/meetings/annual-meeting
+    source: https://www.psychiatry.org/getmedia/b9c48a4c-9426-4c2b-906f-8ac3dd390e53/2025-APA-AM-Program-Guide.pdf#page=23
+  - year: 2027
+    date: May 1-5, 2027
+    place: New York City, New York, USA
+    link: https://www.psychiatry.org/psychiatrists/meetings/annual-meeting
+    source: https://www.psychiatry.org/getmedia/b9c48a4c-9426-4c2b-906f-8ac3dd390e53/2025-APA-AM-Program-Guide.pdf#page=23
+    checked: 2026-12-22
+    timezone: America/New_York
+    timeline:
+      - abstract_deadline: '2026-09-10 17:00:00'
+        comment: General sessions, courses and posters
+        source: https://www.psychiatry.org/psychiatrists/education/meeting-submission-and-guidelines/annual-meeting-submission-guidelines/frequently-asked-questions
+      - abstract_deadline: '2027-01-08 14:00:00'
+        comment: Clinical trials plenary
+        source: https://www.psychiatry.org/psychiatrists/education/meeting-submission-and-guidelines/annual-meeting-submission-guidelines
+      - abstract_deadline: '2027-01-08 17:00:00'
+        comment: New Research posters
+        source: https://www.psychiatry.org/psychiatrists/education/meeting-submission-and-guidelines/annual-meeting-submission-guidelines
+  # No 2028 submission deadline listed at https://www.psychiatry.org/psychiatrists/meetings
+  - year: 2028
+    date: May 6-10, 2028
+    place: Chicago, Illinois, USA
+    link: https://www.psychiatry.org/psychiatrists/meetings/annual-meeting
+    source: https://www.psychiatry.org/getmedia/b9c48a4c-9426-4c2b-906f-8ac3dd390e53/2025-APA-AM-Program-Guide.pdf#page=23
+    checked: 2026-12-22

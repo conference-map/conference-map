@@ -1,0 +1,19 @@
+title: SRCD Biennial Meeting
+title_zh: 儿童发展研究学会双年会
+description: Society for Research in Child Development Biennial Meeting
+society: Society for Research in Child Development
+sub: PSY
+tier: 2
+link: https://www.srcd.org/event/srcd-2027-biennial-meeting
+confs:
+  - year: 2027
+    date: April 8-10, 2027
+    place: Atlanta, Georgia, USA
+    link: https://www.srcd.org/event/srcd-2027-biennial-meeting
+    source: https://www.srcd.org/event/srcd-2027-biennial-meeting
+    checked: 2026-12-22
+    timezone: America/New_York
+    timeline:
+      - abstract_deadline: '2026-09-10 23:59:00'
+        comment: Posters, papers and symposia
+        source: https://www.srcd.org/sites/default/files/2026-08/SRCD27%20Call%20for%20Submissions_Final_v2.pdf

@@ -1,0 +1,38 @@
+title: EAS Annual Meeting
+title_zh: 欧洲天文学会年会
+description: European Astronomical Society Annual Meeting
+society: European Astronomical Society
+sub: ASTRO
+tier: 2
+link: https://eas.unige.ch/ewass.jsp
+past:
+  source: https://eas.unige.ch/ewass.jsp
+  places:
+    2025: Cork, Ireland
+    2024: Padova, Italy
+    2023: Kraków, Poland
+    2022: Valencia, Spain
+    2021: Online
+    2020: Online
+    2019: Lyon, France
+    2018: Liverpool, UK
+    2017: Prague, Czech Republic
+    2016: Athens, Greece
+confs:
+  - year: 2026
+    date: June 29-July 3, 2026
+    place: Lausanne, Switzerland
+    link: https://eas.unige.ch/EAS2026/
+    source: https://eas.unige.ch/ewass.jsp
+    timezone: unstated
+    timeline:
+      - abstract_deadline: '2026-03-03'
+        comment: Abstract submission
+        source: https://eas.unige.ch/EAS2026/abstract_submission.jsp
+  # No individual abstract deadline verified on https://eas.unige.ch/EAS_meeting/index.jsp
+  - year: 2027
+    date: June 21-25, 2027
+    place: Vienna, Austria
+    link: https://eas.unige.ch/EAS_meeting/index.jsp
+    source: https://eas.unige.ch/ewass.jsp
+    checked: 2026-12-22

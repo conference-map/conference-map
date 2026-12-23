@@ -1,0 +1,32 @@
+title: FIGO World Congress
+title_zh: 国际妇产科联盟世界妇产科大会
+description: FIGO World Congress of Gynecology and Obstetrics
+society: International Federation of Gynecology and Obstetrics
+sub: OBPED
+tier: 1
+link: https://congress.figo.org/
+past:
+  source: https://figo2025.org/wp-content/uploads/2024/10/FIGO-Cape-Town-2025-Sponsorship-and-Exhibition-Prospectus.pdf
+  places:
+    2025: Cape Town, South Africa
+    2023: Paris, France
+    2021: Online
+    2018: Rio de Janeiro, Brazil
+    2009: Cape Town, South Africa
+confs:
+  # October 31 is the pre-Congress workshop day.
+  - year: 2027
+    date: October 31-November 5, 2027
+    place: Montréal Convention Centre, Montréal, Quebec, Canada
+    link: https://congress.figo.org/
+    source: https://congress.figo.org/
+    checked: 2026-12-22
+    timezone: America/New_York
+    timeline:
+      - abstract_deadline: '2026-10-29 23:59:00'
+        comment: Regular abstracts
+        source: https://congress.figo.org/submissions-form/
+      - abstract_deadline: '2027-04-19'
+        comment: Late-breaking abstracts
+        source: https://congress.figo.org/important-dates/
+        timezone: unstated

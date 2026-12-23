@@ -6,6 +6,19 @@ society: International Union of Geodesy and Geophysics
 sub: GEN
 tier: 1
 link: https://iugg.org/meetings/iugg-general-assemblies/
+past:
+  source: https://iugg.org/meetings/iugg-general-assemblies/
+  places:
+    2023: Berlin, Germany
+    2019: Montreal, Quebec, Canada
+    2015: Prague, Czech Republic
+    2011: Melbourne, Australia
+    2007: Perugia, Italy
+    2003: Sapporo, Japan
+    1999: Birmingham, United Kingdom
+    1995: Boulder, Colorado, USA
+    1991: Vienna, Austria
+    1987: Vancouver, British Columbia, Canada
 confs:
   - year: 2027
     date: July 16-22, 2027
@@ -16,3 +29,4 @@ confs:
     timeline:
       - abstract_deadline: '2027-02-16 23:59:00'
         comment: Abstract submission
+        source: https://iugg2027korea.org/fairContents.do?FAIRMENU_IDX=25347&hl=ENG

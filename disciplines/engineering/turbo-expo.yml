@@ -1,0 +1,50 @@
+title: ASME Turbo Expo
+title_zh: ASME 涡轮机械技术大会暨博览会
+description: Turbomachinery Technical Conference & Exposition
+society: American Society of Mechanical Engineers
+sub: MECH
+tier: 1
+link: https://event.asme.org/Turbo-Expo
+past:
+  source: https://event.asme.org/Turbo-Expo-2026/About/History
+  places:
+    2025: Memphis, Tennessee, USA
+    2024: London, UK
+    2023: Boston, Massachusetts, USA
+    2022: Rotterdam, Netherlands
+    2021: Online
+    2020: Online
+    2019: Phoenix, Arizona, USA
+    2018: Oslo, Norway
+    2017: Charlotte, North Carolina, USA
+    2016: Seoul, South Korea
+confs:
+  - year: 2026
+    date: June 15-19, 2026
+    place: Milan, Italy
+    link: https://event.asme.org/Turbo-Expo-2026
+    source: https://event.asme.org/Turbo-Expo-2026
+    timezone: unstated
+    timeline:
+      - abstract_deadline: '2025-11-17'
+        comment: Tutorial abstracts
+      - deadline: '2025-12-08'
+        comment: Full papers
+      - abstract_deadline: '2026-01-23'
+        comment: Poster abstracts
+  - year: 2027
+    date: June 21-25, 2027
+    place: BMO Centre, Calgary, Alberta, Canada
+    link: https://event.asme.org/Turbo-Expo
+    source: https://event.asme.org/Turbo-Expo
+    checked: 2026-12-22
+    timezone: unstated
+    timeline:
+      - abstract_deadline: '2026-10-15'
+        comment: Paper, panel and tutorial abstracts
+      - deadline: '2026-12-21 23:59:00'
+        comment: Full papers
+        source: https://asme-turboexpo.secure-platform.com/a
+        timezone: America/New_York
+      - abstract_deadline: '2027-01-07'
+        comment: Poster abstracts

@@ -5,6 +5,16 @@ society: Institute for Operations Research and the Management Sciences
 sub: OM
 tier: 1
 link: https://www.informs.org/Meetings-Conferences/INFORMS-Conference-Calendar
+past:
+  source: https://www.informs.org/Meetings-Conferences/Past-Conferences
+  places:
+    2026: {place: "San Francisco, California, USA", source: "https://www.informs.org/Meetings-Conferences/INFORMS-Conference-Calendar/2026-INFORMS-Annual-Meeting"}
+    2025: {place: "Atlanta, Georgia, USA", source: "https://connect.informs.org/events/event-description?CalendarEventKey=1fbf120d-f5c9-4e03-ab6a-0194f1fae2a1&Home=%2Fhome"}
+    2024: Seattle, Washington, USA
+    2023: Phoenix, Arizona, USA
+    2022: Indianapolis, Indiana, USA
+    2021: Anaheim, California, USA
+    2020: Online
 confs:
   # The INFORMS calendar entry for the 2027 Annual Meeting lists the dates and venues but no submission deadline.
   - year: 2027

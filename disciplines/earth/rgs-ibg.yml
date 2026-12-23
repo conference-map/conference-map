@@ -1,0 +1,44 @@
+title: RGS-IBG Annual International Conference
+title_zh: 英国皇家地理学会年度国际会议
+description: Royal Geographical Society (with the Institute of British Geographers) Annual International Conference
+society: Royal Geographical Society (with the Institute of British Geographers)
+sub: RS
+tier: 2
+link: https://www.rgs.org/research/annual-international-conference
+past:
+  source: https://www.rgs.org/research/annual-international-conference/history
+  places:
+    2025: Birmingham, UK
+    2022: Newcastle, UK
+    2018: Cardiff, UK
+    2015: Exeter, UK
+    2012: Edinburgh, UK
+    2009: Manchester, UK
+confs:
+  - year: 2026
+    date: September 1-4, 2026
+    place: Royal Geographical Society, London, UK
+    link: https://www.rgs.org/research/annual-international-conference
+    source: https://www.rgs.org/research/annual-international-conference/call-for-sessions-papers-and-posters/calls-for-research-group-sponsorship/climate-change-research-group
+    timezone: Europe/London
+    timeline:
+      - abstract_deadline: '2026-03-06 23:59:00'
+        comment: Paper and poster proposals
+        source: https://www.rgs.org/media/wbdklnsi/guidance-for-submitting-to-open-call-2026.pdf
+  - year: 2027
+    date: August 31-September 3, 2027
+    place: University of Bristol, Bristol, UK
+    link: https://www.rgs.org/research/annual-international-conference
+    source: https://www.rgs.org/research/annual-international-conference
+    checked: 2026-12-22
+    timezone: unstated
+    timeline:
+      - abstract_deadline: '2027-02-19'
+        comment: Paper and poster proposals
+  # The future conferences page schedules the key dates announcement for November 2027: https://www.rgs.org/research/annual-international-conference/history
+  - year: 2028
+    date: August 29-September 1, 2028
+    place: London, UK
+    link: https://www.rgs.org/research/annual-international-conference/history
+    source: https://www.rgs.org/research/annual-international-conference/history
+    checked: 2026-12-22

@@ -1,0 +1,41 @@
+title: LASA Congress
+title_zh: 拉丁美洲研究协会国际大会
+description: International Congress of the Latin American Studies Association
+society: Latin American Studies Association
+sub: AREA
+tier: 2
+link: https://lasaweb.org/en/congress/
+past:
+  source: https://lasaweb.org/en/congress/
+  places:
+    2025: San Francisco, California, USA
+    2024: Bogotá, Colombia
+    2023: Vancouver, British Columbia, Canada
+    2022: Online
+    2021: Online
+    2020: {place: Online, source: https://lasaweb.org/en/lasa2025/past-congresses/}
+    2019: Boston, Massachusetts, USA
+    2018: Barcelona, Spain
+    2017: Lima, Peru
+    2016: New York, New York, USA
+confs:
+  - year: 2026
+    date: May 26-30, 2026
+    place: Paris, France
+    link: https://lasaweb.org/en/lasa2026/faqs_generalinfo/
+    source: https://lasaweb.org/en/lasa2026/faqs_generalinfo/
+    timezone: America/New_York
+    timeline:
+      - abstract_deadline: '2025-09-09 17:00:00'
+        comment: Paper proposals, session proposals
+        source: https://lasaweb.org/en/lasa2026/important-dates/
+  - year: 2027
+    date: June 16-20, 2027
+    place: Mexico City, Mexico
+    link: https://lasaweb.org/en/lasa2027/important-dates/
+    source: https://lasaweb.org/en/lasa2027/important-dates/
+    checked: 2026-12-22
+    timezone: America/New_York
+    timeline:
+      - abstract_deadline: '2026-09-09 17:00:00'
+        comment: Paper proposals, session proposals

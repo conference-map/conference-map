@@ -1,0 +1,55 @@
+title: AEJMC Annual Conference
+title_zh: 新闻与大众传播教育协会年会
+description: Association for Education in Journalism and Mass Communication Annual Conference
+society: Association for Education in Journalism and Mass Communication
+sub: COMM
+tier: 2
+link: https://www.aejmc.org/aejmc-events/future-conferences
+past:
+  source: https://www.aejmc.org/aejmc-events/past-conference-info
+  places:
+    2025: San Francisco, California, USA
+    2024: Philadelphia, Pennsylvania, USA
+    2023: Washington, D.C., USA
+    2022: Detroit, Michigan, USA
+    2021: Online
+    2020: Online
+    2019: Toronto, Ontario, Canada
+    2018: Washington, D.C., USA
+    2017: Chicago, Illinois, USA
+    2016: Minneapolis, Minnesota, USA
+confs:
+  - year: 2026
+    date: August 5-8, 2026
+    place: New Orleans Marriott, New Orleans, Louisiana, USA
+    link: https://www.aejmc.org/aejmc-events/conference/paper-competition
+    source: https://www.aejmc.org/aejmc-events/past-conference-info
+    timezone: America/Chicago
+    timeline:
+      - deadline: '2026-04-01 23:59:00'
+        comment: Research papers
+        source: https://www.aejmc.org/aejmc-events/conference/paper-competition
+      - abstract_deadline: '2026-04-01 23:59:00'
+        comment: Research in progress
+        source: https://www.aejmc.org/aejmc-events/conference/paper-competition
+  - year: 2027
+    date: August 9-12, 2027
+    place: Sheraton Grand Chicago Riverwalk, Chicago, Illinois, USA
+    link: https://www.aejmc.org/aejmc-events/future-conferences
+    source: https://www.aejmc.org/aejmc-events/future-conferences
+    checked: 2026-12-22
+    timezone: America/Chicago
+    timeline:
+      - deadline: '2027-04-01 23:59:00'
+        comment: Full research papers
+        source: https://community.aejmc.org/mcsd/conference/national
+      - abstract_deadline: '2027-04-01 23:59:00'
+        comment: Research in progress
+        source: https://community.aejmc.org/communities/community-home/librarydocuments/viewdocument?DocumentKey=693c1092-fd69-43ec-8a26-01a17921ec25
+  # No submission deadline is listed on the AEJMC Future Conferences page.
+  - year: 2028
+    date: August 7-10, 2028
+    place: Marriott Marquis, Washington, D.C., USA
+    link: https://www.aejmc.org/aejmc-events/future-conferences
+    source: https://www.aejmc.org/aejmc-events/future-conferences
+    checked: 2026-12-22

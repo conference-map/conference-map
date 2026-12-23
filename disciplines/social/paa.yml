@@ -1,0 +1,49 @@
+title: PAA Annual Meeting
+title_zh: 美国人口学会年会
+description: Population Association of America Annual Meeting
+society: Population Association of America
+sub: SOC
+tier: 1
+link: https://www.populationassociation.org/events-publications/future-past-meetings
+past:
+  source: https://www.populationassociation.org/events-publications/future-past-meetings
+  places:
+    2025: Washington, D.C., USA
+    2024: Columbus, Ohio, USA
+    2023: New Orleans, Louisiana, USA
+    2022: Atlanta, Georgia, USA
+    2021: Online
+    2020: Cancelled
+    2019: Austin, Texas, USA
+    2018: Denver, Colorado, USA
+    2017: Chicago, Illinois, USA
+    2016: Washington, D.C., USA
+confs:
+  - year: 2026
+    date: May 6-9, 2026
+    place: St. Louis, Missouri, USA
+    link: https://www.populationassociation.org/paa2026
+    source: https://www.populationassociation.org/events-publications/future-past-meetings
+    timezone: America/Los_Angeles
+    timeline:
+      - abstract_deadline: '2025-10-05 23:59:00'
+        comment: Oral and poster submissions
+        source: https://www.populationassociation.org/paa2026/call-for-papers
+  - year: 2027
+    date: March 31-April 3, 2027
+    place: Seattle, Washington, USA
+    link: https://www.populationassociation.org/paa2027
+    source: https://www.populationassociation.org/events-publications/future-past-meetings
+    checked: 2026-12-22
+    timezone: America/Los_Angeles
+    timeline:
+      - abstract_deadline: '2026-09-20 23:59:00'
+        comment: Oral and poster submissions
+        source: https://www.populationassociation.org/paa2027/call-for-papers
+  # No submission deadline is listed at https://www.populationassociation.org/events-publications/future-past-meetings
+  - year: 2028
+    date: April 20-22, 2028
+    place: Chicago, Illinois, USA
+    link: https://www.populationassociation.org/events-publications/future-past-meetings
+    source: https://www.populationassociation.org/events-publications/future-past-meetings
+    checked: 2026-12-22

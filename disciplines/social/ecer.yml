@@ -1,0 +1,47 @@
+title: ECER
+title_zh: 欧洲教育研究大会
+description: European Conference on Educational Research
+society: European Educational Research Association
+sub: EDU
+tier: 2
+link: https://eera-ecer.de/previous-ecers
+past:
+  source: https://eera-ecer.de/previous-ecers
+  places:
+    2025: Belgrade, Serbia
+    2024: Nicosia, Cyprus
+    2023: Glasgow, UK
+    2022: Yerevan, Armenia
+    2021: Online
+    2019: Hamburg, Germany
+    2018: Bolzano, Italy
+    2017: Copenhagen, Denmark
+    2016: Dublin, Ireland
+confs:
+  - year: 2026
+    date: August 18-21, 2026
+    place: Tampere, Finland
+    link: https://eera-ecer.de/conferences/ecer-2026-tampere
+    source: https://eera-ecer.de/conferences/ecer-2026-tampere
+    timezone: unstated
+    timeline:
+      - abstract_deadline: '2026-01-31'
+        comment: Conference proposals
+  - year: 2027
+    date: August 31-September 3, 2027
+    place: Debrecen, Hungary
+    link: https://eera-ecer.de/conferences/ecer-2027-debrecen
+    source: https://eera-ecer.de/conferences/ecer-2027-debrecen
+    checked: 2026-12-22
+    timezone: CET
+    timeline:
+      - abstract_deadline: '2027-01-31 23:59:00'
+        comment: Conference proposals
+        source: https://eera-ecer.de/conferences/ecer-2027-debrecen/submission
+  # No submission deadline is listed on the EERA Network 22 presentation announcing Salamanca.
+  - year: 2028
+    date: TBD
+    place: Salamanca, Spain
+    link: https://eera-ecer.de/previous-ecers
+    source: https://eera-ecer.de/fileadmin/user_upload/Documents/Networks/NW22/Network22presentationECER2026.pdf
+    checked: 2026-12-22

@@ -1,0 +1,30 @@
+title: AUA Annual Meeting
+title_zh: 美国泌尿外科学会年会
+description: American Urological Association Annual Meeting
+society: American Urological Association
+sub: NEPH
+tier: 1
+link: https://www.auanet.org/
+confs:
+  - year: 2026
+    date: May 15-18, 2026
+    place: Walter E. Washington Convention Center, Washington, D.C., USA
+    link: https://annualmeeting.auanet.org/
+    source: https://annualmeeting.auanet.org/
+  - year: 2027
+    date: May 21-24, 2027
+    place: San Diego, California, USA
+    link: https://www.auanet.org/AUA2027
+    source: https://aua2027.mapyourshow.com/8_0/index.cfm
+    checked: 2026-12-22
+    timezone: America/New_York
+    timeline:
+      - abstract_deadline: '2026-11-02 23:59:00'
+        comment: Regular abstracts
+        source: https://helpdesk.auanet.org/hc/en-us/articles/44713263832599-AUA2027-Call-for-Abstracts
+      - abstract_deadline: '2027-01-22 23:59:00'
+        comment: Clinical trials in progress
+        source: https://helpdesk.auanet.org/hc/en-us/articles/44713263832599-AUA2027-Call-for-Abstracts
+      - abstract_deadline: '2027-02-15 23:59:00'
+        comment: P2s
+        source: https://helpdesk.auanet.org/hc/en-us/articles/44713263832599-AUA2027-Call-for-Abstracts

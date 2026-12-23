@@ -1,0 +1,32 @@
+title: EUCASS
+title_zh: 欧洲航空航天科学大会
+description: European Conference for AeroSpace Sciences
+society: EUCASS
+sub: AERO
+tier: 2
+link: https://www.eucass.eu/
+past:
+  source: https://www.eucass.eu/conferences-and-publications/archives
+  places:
+    2025: Rome, Italy
+    2023: Lausanne, Switzerland
+    2022: Lille, France
+    2019: Madrid, Spain
+    2017: Milan, Italy
+    2015: Krakow, Poland
+    2013: Munich, Germany
+    2011: Saint Petersburg, Russia
+    2009: Versailles, France
+    2007: Brussels, Belgium
+confs:
+  # The EUCASS 2027 call for abstracts gives no full-paper deadline.
+  - year: 2027
+    date: June 28-July 2, 2027
+    place: Glasgow, United Kingdom
+    link: https://www.eucass2027.eu/
+    source: https://www.eucass.eu/conferences-and-publications/upcoming-events/eucass-2027
+    checked: 2026-12-22
+    timezone: unstated
+    timeline:
+      - abstract_deadline: '2027-01-15'
+        comment: Regular abstracts

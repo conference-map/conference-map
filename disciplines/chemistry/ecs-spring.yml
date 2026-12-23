@@ -1,0 +1,53 @@
+title: ECS Spring Meeting
+title_zh: 电化学学会春季会议
+description: The Electrochemical Society Spring Meeting
+society: The Electrochemical Society
+sub: PHYS
+tier: 1
+link: https://www.electrochem.org/upcoming-meetings
+past:
+  source: https://www.electrochem.org/past-meetings
+  places:
+    2025: Montréal, Quebec, Canada
+    2024: San Francisco, California, USA
+    2023: Boston, Massachusetts, USA
+    2022: Vancouver, British Columbia, Canada
+    2021: Online
+    2020: Cancelled
+    2019: Dallas, Texas, USA
+    2018: Seattle, Washington, USA
+    2017: New Orleans, Louisiana, USA
+    2016: San Diego, California, USA
+confs:
+  - year: 2026
+    date: May 24-28, 2026
+    place: Seattle, Washington, USA
+    link: https://www.electrochem.org/249
+    source: https://www.electrochem.org/249
+    timezone: unstated
+    timeline:
+      - abstract_deadline: '2025-12-19'
+        comment: Meeting abstracts
+        source: https://www.electrochem.org/249/deadlines
+  - year: 2027
+    date: May 30-June 3, 2027
+    place: Washington, D.C., USA
+    link: https://www.electrochem.org/251
+    source: https://www.electrochem.org/upcoming-meetings
+    checked: 2026-12-22
+    timezone: unstated
+    timeline:
+      - abstract_deadline: '2026-12-18'
+        comment: Meeting abstracts; extended from December 4
+        source: https://www.electrochem.org/ecsnews/251st-ecs-meeting-abstract-deadline-extended
+  - year: 2028
+    date: May 21-25, 2028
+    place: Gothenburg, Sweden
+    link: https://www.electrochem.org/253/deadlines
+    source: https://www.electrochem.org/upcoming-meetings
+    checked: 2026-12-22
+    timezone: unstated
+    timeline:
+      - abstract_deadline: '2027-12-03'
+        comment: Meeting abstracts
+        source: https://www.electrochem.org/253/deadlines

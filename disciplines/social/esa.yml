@@ -1,0 +1,30 @@
+title: ESA Conference
+title_zh: 欧洲社会学学会大会
+description: European Sociological Association Conference
+society: European Sociological Association
+sub: SOC
+tier: 2
+link: https://www.europeansociology.org/
+past:
+  source: https://www.europeansociology.org/media/c52f7711-1e41-4345-af50-ff313599ed12
+  places:
+    2024: Porto, Portugal
+    2021: Online
+    2019: Manchester, United Kingdom
+    2017: Athens, Greece
+    2015: Prague, Czech Republic
+    2013: Turin, Italy
+    2011: Geneva, Switzerland
+    2009: Lisbon, Portugal
+    2007: Glasgow, United Kingdom
+    2005: Toruń, Poland
+confs:
+  - year: 2026
+    date: August 25-28, 2026
+    place: Warsaw, Poland
+    link: https://www.europeansociology.org/conference/2026
+    source: https://www.europeansociology.org/media/27141b71-85ad-40d5-beec-ea503a82e585
+    timezone: unstated
+    timeline:
+      - abstract_deadline: '2026-01-30'
+        comment: Conference abstracts

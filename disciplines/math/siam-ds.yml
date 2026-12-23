@@ -1,0 +1,19 @@
+title: SIAM DS
+title_zh: SIAM 动力系统应用会议
+description: SIAM Conference on Applications of Dynamical Systems
+society: Society for Industrial and Applied Mathematics
+sub: APPL
+tier: 2
+link: https://www.siam.org/conferences-events/siam-conferences/ds27/
+confs:
+  - year: 2027
+    date: May 23-27, 2027
+    place: Hilton Atlanta, Atlanta, Georgia, USA
+    link: https://www.siam.org/conferences-events/siam-conferences/ds27/
+    source: https://www.siam.org/conferences-events/siam-conferences/ds27/
+    checked: 2026-12-22
+    timezone: America/New_York
+    timeline:
+      - abstract_deadline: '2026-11-23 23:59:00'
+        comment: Contributed lectures, posters and minisymposium talks
+        source: https://www.siam.org/conferences-events/siam-conferences/ds27/submissions/

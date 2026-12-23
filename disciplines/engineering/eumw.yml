@@ -1,0 +1,47 @@
+title: EuMW
+title_zh: 欧洲微波周
+description: European Microwave Week
+society: European Microwave Association
+sub: PHOT
+tier: 2
+link: https://www.eumw.eu/
+past:
+  source: https://www.eumwa.org/en/european-microwave-week/past-eumws-and-chairs.html
+  places:
+    2025: Utrecht, Netherlands
+    2024: Paris, France
+    2023: Berlin, Germany
+    2022: Milan, Italy
+    2021: London, UK
+    2020: Utrecht, Netherlands
+    2019: Paris, France
+    2018: Madrid, Spain
+    2017: Nuremberg, Germany
+    2016: London, UK
+confs:
+  - year: 2026
+    date: October 4-9, 2026
+    place: Excel London, London, UK
+    link: https://www.eumw.eu/event/eumw-2026/
+    source: https://www.eumw.eu/wp-content/uploads/2025/10/4997_eumw2026_call_for_papers-06.pdf
+    timezone: unstated
+    timeline:
+      - deadline: '2026-03-27'
+        comment: EuMC, EuMIC and EuRAD papers
+  - year: 2027
+    date: October 3-8, 2027
+    place: Milano Convention Centre, Milan, Italy
+    link: https://www.eumw.eu/
+    source: https://www.eumw.eu/wp-content/uploads/2025/05/5466_eumw2027_call_for_papers-07_ONL.pdf
+    checked: 2026-12-22
+    timezone: Etc/GMT-1
+    timeline:
+      - deadline: '2027-03-31 23:59:00'
+        comment: EuMC, EuMIC and EuRAD papers
+  # The EuMW home page lists a September 17 start in Gothenburg but no end date or submission deadline.
+  - year: 2028
+    date: TBD
+    place: Gothenburg, Sweden
+    link: https://www.eumw.eu/event/eumw-2028/
+    source: https://www.eumw.eu/
+    checked: 2026-12-22

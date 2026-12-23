@@ -5,6 +5,19 @@ society: Academy of Management
 sub: MGT
 tier: 1
 link: https://www.aom.org/events/annual-meeting/future-and-past-annual-meetings/
+past:
+  source: https://www.aom.org/events/annual-meeting/future-and-past-annual-meetings/
+  places:
+    2026: Philadelphia, Pennsylvania, USA
+    2025: Copenhagen, Denmark
+    2024: Chicago, Illinois, USA
+    2023: Boston, Massachusetts, USA
+    2022: {place: "Seattle, Washington, USA", source: https://dei.aom.org/meeting604/meeting2022}
+    2021: Online
+    2020: Online
+    2019: Boston, Massachusetts, USA
+    2018: Chicago, Illinois, USA
+    2017: Atlanta, Georgia, USA
 confs:
   - year: 2027
     date: July 30-August 3, 2027

@@ -1,0 +1,31 @@
+title: ICTAM
+title_zh: 国际理论与应用力学大会
+description: International Congress of Theoretical and Applied Mechanics
+society: International Union of Theoretical and Applied Mechanics
+sub: MECH
+tier: 1
+link: https://ictam2028.com/
+past:
+  source: https://www.ictam2024.org/index.php?GP=int/int02
+  places:
+    2024: Daegu, South Korea
+    2021: Online
+    2016: Montreal, Quebec, Canada
+    2012: Beijing, China
+    2008: Adelaide, Australia
+    2004: Warsaw, Poland
+    2000: Chicago, Illinois, USA
+    1996: Kyoto, Japan
+    1992: Haifa, Israel
+    1988: Grenoble, France
+confs:
+  - year: 2028
+    date: August 28-September 1, 2028
+    place: Vienna, Austria
+    link: https://ictam2028.com/
+    source: https://ictam2028.com/wp-content/uploads/2026/03/ictam-2028-announcement.pdf
+    checked: 2026-12-22
+    timezone: unstated
+    timeline:
+      - abstract_deadline: '2028-01-14'
+        comment: Abstract submission

@@ -1,0 +1,42 @@
+title: ORS Annual Meeting
+title_zh: 骨科研究学会年会
+description: Orthopaedic Research Society Annual Meeting
+society: Orthopaedic Research Society
+sub: BME
+tier: 2
+link: https://www.ors.org/futureannualmeetings/
+confs:
+  - year: 2026
+    date: March 27-31, 2026
+    place: Charlotte Convention Center, Charlotte, North Carolina, USA
+    link: https://www.ors.org/2026annualmeeting/
+    source: https://www.ors.org/2026annualmeeting/
+    timezone: unstated
+    timeline:
+      - abstract_deadline: '2025-08-25'
+        comment: Regular abstracts
+        source: https://www.ors.org/2026abstracts/
+      - abstract_deadline: '2025-11-10'
+        comment: Late-breaking abstracts
+        source: https://www.ors.org/wp-content/uploads/2025/10/ORS-Connect-10132025.pdf
+  - year: 2027
+    date: February 19-23, 2027
+    place: Moscone West Convention Center, San Francisco, California, USA
+    link: https://www.ors.org/2027-annual-meeting/
+    source: https://www.ors.org/futureannualmeetings/
+    checked: 2026-12-22
+    timezone: unstated
+    timeline:
+      - abstract_deadline: '2026-08-31'
+        comment: Regular abstracts
+        source: https://www.ors.org/2027latebreakingabstracts/
+      - abstract_deadline: '2026-11-09'
+        comment: Late-breaking abstracts
+        source: https://www.ors.org/2027latebreakingabstracts/
+  # The ORS Future Annual Meetings page gives no 2028 abstract deadlines.
+  - year: 2028
+    date: February 11-15, 2028
+    place: Hyatt Regency New Orleans, New Orleans, Louisiana, USA
+    link: https://www.ors.org/futureannualmeetings/
+    source: https://www.ors.org/futureannualmeetings/
+    checked: 2026-12-22

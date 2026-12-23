@@ -5,6 +5,10 @@ society: Asia Oceania Geosciences Society
 sub: GEN
 tier: 2
 link: https://www.asiaoceania.org/
+past:
+  places:
+    2025: {place: "Singapore, Singapore", source: https://www.asiaoceania.org/aogs2025/docs/AOGS2025-Exhibitor-Manual.pdf#page=1}
+    2024: {place: "Pyeongchang, South Korea", source: "https://www.asiaoceania.org/society/public.asp?page=annual_meetings_2024.asp"}
 confs:
   - year: 2026
     date: August 2-7, 2026

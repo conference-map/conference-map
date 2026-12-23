@@ -1,0 +1,40 @@
+title: IWA World Water Congress & Exhibition
+title_zh: 国际水协会世界水大会暨展览会
+description: IWA World Water Congress & Exhibition
+society: International Water Association
+sub: CIVIL
+tier: 2
+link: https://worldwatercongress.org/
+past:
+  source: https://worldwatercongress.org/about/
+  places:
+    2024: Toronto, Ontario, Canada
+    2022: Copenhagen, Denmark
+    2021: Online
+    2018: Tokyo, Japan
+    2016: Brisbane, Australia
+    2014: Lisbon, Portugal
+    2012: Busan, South Korea
+    2010: Montréal, Quebec, Canada
+    2008: Vienna, Austria
+    2006: Beijing, China
+confs:
+  - year: 2026
+    date: October 4-8, 2026
+    place: Glasgow, UK
+    link: https://worldwatercongress.org/
+    source: https://worldwatercongress.org/
+  # No submission dates listed on https://worldwatercongress.org/about/
+  - year: 2028
+    date: TBD
+    place: Kuching, Malaysia
+    link: https://worldwatercongress.org/
+    source: https://worldwatercongress.org/about/
+    checked: 2026-12-22
+  # No submission dates listed on https://worldwatercongress.org/about/
+  - year: 2030
+    date: TBD
+    place: São Paulo, Brazil
+    link: https://worldwatercongress.org/
+    source: https://worldwatercongress.org/about/
+    checked: 2026-12-22

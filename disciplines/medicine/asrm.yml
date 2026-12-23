@@ -1,0 +1,31 @@
+title: ASRM Scientific Congress & Expo
+title_zh: 美国生殖医学学会科学大会暨博览会
+description: American Society for Reproductive Medicine Scientific Congress & Expo
+society: American Society for Reproductive Medicine
+sub: OBPED
+tier: 2
+link: https://asrmcongress.org/
+confs:
+  - year: 2026
+    date: October 24-28, 2026
+    place: Baltimore, Maryland, USA
+    link: https://prod.asrm.org/news-and-events/asrm-scientific-congress-and-expo/asrm-2026/asrm-2026-landing-page/
+    source: https://asrmcongress.org/abstract-submissions-are-now-open-for-the-asrm-2026-scientific-congress-expo/
+    timezone: America/New_York
+    timeline:
+      - abstract_deadline: '2026-04-29 16:00:00'
+        comment: Regular abstracts
+  # No abstract deadline listed on https://asrmcongress.org/
+  - year: 2027
+    date: October 23-27, 2027
+    place: Pennsylvania Convention Center, Philadelphia, Pennsylvania, USA
+    link: https://asrmcongress.org/
+    source: https://asrmcongress.org/ufaq/when-and-where-is-the-asrm-2023-scientific-congress-expo/
+    checked: 2026-12-22
+  # No abstract deadline listed on https://asrmcongress.org/ufaq/what-are-the-future-dates-of-the-asrm-scientific-congress-expo/
+  - year: 2028
+    date: October 21-25, 2028
+    place: Nashville, Tennessee, USA
+    link: https://asrmcongress.org/
+    source: https://asrmcongress.org/ufaq/what-are-the-future-dates-of-the-asrm-scientific-congress-expo/
+    checked: 2026-12-22

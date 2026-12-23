@@ -5,6 +5,19 @@ society: Association for Information Systems
 sub: IS
 tier: 1
 link: https://aisnet.org/conferences/the-international-conference-on-information-systems/
+past:
+  source: https://aisnet.org/conferences/the-international-conference-on-information-systems/
+  places:
+    2025: Nashville, Tennessee, USA
+    2024: Bangkok, Thailand
+    2023: Hyderabad, India
+    2022: Copenhagen, Denmark
+    2021: Austin, Texas, USA
+    2020: Online
+    2019: Munich, Germany
+    2018: San Francisco, California, USA
+    2017: Seoul, South Korea
+    2016: Dublin, Ireland
 confs:
   - year: 2026
     date: December 13-16, 2026

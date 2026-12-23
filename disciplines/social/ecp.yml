@@ -1,0 +1,40 @@
+title: ECP
+title_zh: 欧洲心理学大会
+description: European Congress of Psychology
+society: European Federation of Psychologists' Associations
+sub: PSY
+tier: 2
+link: https://www.efpa.eu/european-congress-of-psychology/
+past:
+  source: https://www.efpa.eu/european-congress-of-psychology/
+  places:
+    2025: Paphos, Cyprus
+    2023: Brighton, United Kingdom
+    2022: Ljubljana, Slovenia
+    2019: Moscow, Russia
+    2017: Amsterdam, Netherlands
+    2015: Milan, Italy
+    2013: Stockholm, Sweden
+    2011: Istanbul, Turkey
+    2009: Oslo, Norway
+    2007: Prague, Czech Republic
+confs:
+  - year: 2027
+    date: September 7-10, 2027
+    place: Belgrade, Serbia
+    link: https://ecp2027.eu/
+    source: https://ecp2027.eu/
+    checked: 2026-12-22
+    timezone: unstated
+    timeline:
+      - abstract_deadline: '2026-11-30'
+        comment: Early review abstracts
+      - abstract_deadline: '2027-02-01'
+        comment: Regular abstracts
+  # EFPA lists September without exact dates or a submission deadline at https://www.efpa.eu/european-congress-of-psychology/
+  - year: 2029
+    date: TBD
+    place: Tirana, Albania
+    link: https://www.efpa.eu/european-congress-of-psychology/
+    source: https://www.efpa.eu/european-congress-of-psychology/
+    checked: 2026-12-22

@@ -5,6 +5,19 @@ society: European Academy of Management
 sub: MGT
 tier: 2
 link: https://euram.academy/euram?service=euramEvents
+past:
+  source: https://euram.academy/euram?d=past_conferences&service=info
+  places:
+    2026: Kristiansand, Norway
+    2025: Florence, Italy
+    2024: Bath, UK
+    2023: Dublin, Ireland
+    2022: Winterthur, Switzerland
+    2021: Online
+    2020: Online
+    2019: Lisbon, Portugal
+    2018: Reykjavik, Iceland
+    2017: Glasgow, UK
 confs:
   - year: 2027
     date: June 22-25, 2027

@@ -1,0 +1,40 @@
+title: FPSAC
+title_zh: 形式幂级数与代数组合学国际会议
+description: International Conference on Formal Power Series and Algebraic Combinatorics
+society: FPSAC Executive Committee
+sub: PURE
+tier: 2
+link: https://fpsac.org/
+past:
+  source: https://fpsac.org/confs/
+  places:
+    2025: Sapporo, Japan
+    2024: Bochum, Germany
+    2023: Davis, California, USA
+    2022: Bangalore, India
+    2021: Ramat Gan, Israel
+    2020: Online
+    2019: Ljubljana, Slovenia
+    2018: Hanover, New Hampshire, USA
+    2017: London, United Kingdom
+    2016: Vancouver, British Columbia, Canada
+confs:
+  - year: 2026
+    date: July 13-17, 2026
+    place: University of Washington, Seattle, Washington, USA
+    link: https://sites.math.washington.edu/fpsac2026/
+    source: https://sites.math.washington.edu/fpsac2026/
+  # No verifiable deadline was displayed at https://maths.universityofgalway.ie/fpsac2027/important_dates/.
+  - year: 2027
+    date: July 5-9, 2027
+    place: University of Galway, Galway, Ireland
+    link: https://maths.universityofgalway.ie/fpsac2027/
+    source: https://maths.universityofgalway.ie/fpsac2027/
+    checked: 2026-12-22
+  # No submission deadline listed at https://fpsac.org/confs/fpsac-2028/
+  - year: 2028
+    date: July 10-14, 2028
+    place: Peking University, Beijing, China
+    link: https://fpsac.org/confs/fpsac-2028/
+    source: https://fpsac.org/confs/fpsac-2028/
+    checked: 2026-12-22

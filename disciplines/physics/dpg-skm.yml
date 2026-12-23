@@ -1,0 +1,42 @@
+title: DPG SKM
+title_zh: 德国物理学会凝聚态物理分会春季会议
+description: DPG Spring Meeting of the Condensed Matter Section
+society: Deutsche Physikalische Gesellschaft
+sub: CMP
+tier: 2
+link: https://www.dpg-physik.de/vereinigungen/fachlich/skm/fvtt/veranstaltungen/skm-spring-meetings
+past:
+  source: https://www.dpg-physik.de/vereinigungen/fachlich/skm/fvtt/veranstaltungen/skm-spring-meetings
+  places:
+    2019: Regensburg, Germany
+    2018: Berlin, Germany
+    2017: Dresden, Germany
+    2016: Regensburg, Germany
+    2015: Berlin, Germany
+    2014: Dresden, Germany
+    2013: Regensburg, Germany
+    2012: Berlin, Germany
+    2011: Dresden, Germany
+    2010: Regensburg, Germany
+confs:
+  - year: 2026
+    date: March 8-13, 2026
+    place: Dresden, Germany
+    link: https://dresden26.dpg-tagungen.de/
+    source: https://dresden26.dpg-tagungen.de/
+    timezone: Europe/Berlin
+    timeline:
+      - abstract_deadline: '2025-12-01 23:59:00'
+        comment: Contributed talks and posters
+        source: https://dresden26.dpg-tagungen.de/attend/abstract-submission
+  - year: 2027
+    date: March 14-19, 2027
+    place: Regensburg, Germany
+    link: https://regensburg27.dpg-tagungen.de/
+    source: https://regensburg27.dpg-tagungen.de/
+    checked: 2026-12-22
+    timezone: Europe/Berlin
+    timeline:
+      - abstract_deadline: '2026-12-01 23:59:00'
+        comment: Contributed talks and posters
+        source: https://regensburg27.dpg-tagungen.de/attend/abstract-submission

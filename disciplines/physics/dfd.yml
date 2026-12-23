@@ -1,0 +1,44 @@
+title: APS DFD Annual Meeting
+title_zh: 美国物理学会流体动力学分会年会
+description: Annual Meeting of the APS Division of Fluid Dynamics
+society: American Physical Society, Division of Fluid Dynamics
+sub: FLUID
+tier: 1
+link: https://dfd-meeting.aps.org/
+past:
+  source: https://gfm.aps.org/meetings
+  places:
+    2025: Houston, Texas, USA
+    2024: Salt Lake City, Utah, USA
+    2023: Washington, D.C., USA
+    2022: Indianapolis, Indiana, USA
+    2021: Phoenix, Arizona, USA
+    2019: Seattle, Washington, USA
+    2018: Atlanta, Georgia, USA
+    2017: Denver, Colorado, USA
+    2016: Portland, Oregon, USA
+confs:
+  - year: 2026
+    date: November 22-24, 2026
+    place: Orlando, Florida, USA
+    link: https://dfd-meeting.aps.org/
+    source: https://gfm.aps.org/meetings
+    timezone: America/New_York
+    timeline:
+      - abstract_deadline: '2026-07-31 17:00:00'
+        comment: Oral and poster abstracts
+        source: https://dfd-meeting.aps.org/abstracts/
+  # No verified submission deadline on https://www.aps.org/events/2027/dfd-2027
+  - year: 2027
+    date: November 21-23, 2027
+    place: Boston Convention & Exhibition Center, Boston, Massachusetts, USA
+    link: https://www.aps.org/events/2027/dfd-2027
+    source: https://www.aps.org/events/2027/dfd-2027
+    checked: 2026-12-22
+  # No verified submission deadline on https://www.aps.org/events/2028/dfd-2028
+  - year: 2028
+    date: November 19-21, 2028
+    place: McCormick Place, Chicago, Illinois, USA
+    link: https://www.aps.org/events/2028/dfd-2028
+    source: https://www.aps.org/events/2028/dfd-2028
+    checked: 2026-12-22

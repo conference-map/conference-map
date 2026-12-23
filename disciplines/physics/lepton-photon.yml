@@ -1,0 +1,27 @@
+title: Lepton Photon
+title_zh: 国际高能轻子光子相互作用研讨会
+description: International Symposium on Lepton Photon Interactions at High Energies
+society: IUPAP Commission C11 (Particles and Fields)
+sub: HEP
+tier: 2
+link: https://indico.cern.ch/event/1756235/
+past:
+  source: https://indico.cern.ch/event/1560709/contributions/6574019/attachments/3121955/5536535/InternalMeeting_2025_08_24_v2.pdf
+  places:
+    2025: Madison, Wisconsin, USA
+    2023: Melbourne, Australia
+    2019: Toronto, Ontario, Canada
+    2017: Guangzhou, China
+    2015: Ljubljana, Slovenia
+    2013: Stanford, California, USA
+    2011: Mumbai, India
+    2009: Hamburg, Germany
+    2007: Daegu, South Korea
+confs:
+  # Indico lists August 29 as the start and August 30 in the description. No deadline on https://indico.cern.ch/event/1756235/abstracts/
+  - year: 2027
+    date: August 29-September 3, 2027
+    place: Shanghai, China
+    link: https://indico.cern.ch/event/1756235/
+    source: https://indico.cern.ch/event/1756235/
+    checked: 2026-12-22

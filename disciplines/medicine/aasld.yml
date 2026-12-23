@@ -1,0 +1,29 @@
+title: The Liver Meeting
+title_zh: 美国肝病研究学会年会
+description: The Liver Meeting
+society: American Association for the Study of Liver Diseases
+sub: GI
+tier: 2
+link: https://www.aasld.org/the-liver-meeting
+confs:
+  - year: 2026
+    date: November 5-9, 2026
+    place: Colorado Convention Center, Denver, Colorado, USA
+    link: https://www.aasld.org/tlm-26/home
+    source: https://www.aasld.org/liver-meetingr-2026-draws-highest-registration-total-2019-features-new-research-mash-hepatitis-b
+    timezone: America/New_York
+    timeline:
+      - abstract_deadline: '2026-05-28 23:59:00'
+        comment: Regular abstracts
+        source: https://www.aasld.org/tlm-26/aasld-abstract-submissions
+      - abstract_deadline: '2026-09-25'
+        comment: Late-breaking abstracts
+        source: https://www.aasld.org/tlm-26/late-breaking-abstract-submissions-tlm26
+        timezone: unstated
+  # No 2027 abstract deadlines are listed at https://www.aasld.org/liver-meetingr-2026-draws-highest-registration-total-2019-features-new-research-mash-hepatitis-b
+  - year: 2027
+    date: November 12-16, 2027
+    place: Philadelphia, Pennsylvania, USA
+    link: https://www.aasld.org/the-liver-meeting
+    source: https://www.aasld.org/liver-meetingr-2026-draws-highest-registration-total-2019-features-new-research-mash-hepatitis-b
+    checked: 2026-12-22

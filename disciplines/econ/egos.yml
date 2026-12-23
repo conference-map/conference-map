@@ -5,6 +5,19 @@ society: European Group for Organizational Studies
 sub: MGT
 tier: 2
 link: https://www.egos.org/home
+past:
+  source: https://www.egos.org/archive/egos_archive
+  places:
+    2026: Online
+    2025: Athens, Greece
+    2024: Milan, Italy
+    2023: Cagliari, Italy
+    2022: Vienna, Austria
+    2021: {place: "Online", source: "https://www.egos.org/2021_amsterdam/Colloquium_Program"}
+    2020: Online
+    2019: Edinburgh, UK
+    2018: Tallinn, Estonia
+    2017: Copenhagen, Denmark
 confs:
   - year: 2027
     date: July 8-10, 2027

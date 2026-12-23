@@ -1,0 +1,48 @@
+title: ISE Annual Meeting
+title_zh: 国际电化学学会年会
+description: Annual Meeting of the International Society of Electrochemistry
+society: International Society of Electrochemistry
+sub: PHYS
+tier: 2
+link: https://www.ise-online.org/conferences/past-conferences/
+past:
+  source: https://www.ise-online.org/conferences/past-conferences/
+  places:
+    2025: Mainz, Germany
+    2024: Montréal, Quebec, Canada
+    2023: Lyon, France
+    2022: Online
+    2021: Jeju Island, South Korea
+    2020: Online
+    2019: Durban, South Africa
+    2018: Bologna, Italy
+    2017: Providence, Rhode Island, USA
+    2016: The Hague, Netherlands
+confs:
+  - year: 2026
+    date: September 6-11, 2026
+    place: International Convention Centre Sydney, Sydney, Australia
+    link: https://annual77.ise-online.org/
+    source: https://annual77.ise-online.org/
+    timezone: unstated
+    timeline:
+      - abstract_deadline: '2026-03-28'
+        comment: Oral and poster abstracts
+        source: https://annual77.ise-online.org/dates.php
+  - year: 2027
+    date: September 5-10, 2027
+    place: Scottish Event Campus, Glasgow, United Kingdom
+    link: https://www.ise-online.org/meetings/annual78/
+    source: https://www.ise-online.org/meetings/annual78/
+    checked: 2026-12-22
+    timezone: unstated
+    timeline:
+      - abstract_deadline: '2027-03-31'
+        comment: Oral and poster abstracts
+  # The 79th meeting's Important Dates section marks the abstract deadline TBD.
+  - year: 2028
+    date: September 17-22, 2028
+    place: The Westin Carlsbad Resort & Spa, Carlsbad, California, USA
+    link: https://www.ise-online.org/meetings/annual79/
+    source: https://www.ise-online.org/meetings/annual79/
+    checked: 2026-12-22

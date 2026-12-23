@@ -1,0 +1,44 @@
+title: ERA Congress
+title_zh: 欧洲肾脏协会大会
+description: European Renal Association Congress
+society: European Renal Association
+sub: NEPH
+tier: 2
+link: https://www.era-online.org/events/
+confs:
+  - year: 2026
+    date: June 3-6, 2026
+    place: Glasgow, United Kingdom
+    link: https://www.era-online.org/events/glasgow-2026/
+    source: https://www.era-online.org/events/past-events/
+    timezone: unstated
+    timeline:
+      - abstract_deadline: '2026-01-28 23:59:00'
+        timezone: CET
+        comment: Research and case report abstracts
+        source: https://www.era-online.org/events/glasgow-2026/abstracts/
+      - abstract_deadline: '2026-03-25'
+        comment: Late-breaking clinical trials
+        source: https://www.era-online.org/events/glasgow-2026/abstracts/
+  - year: 2027
+    date: June 3-6, 2027
+    place: Rotterdam, Netherlands
+    link: https://www.era-online.org/events/rotterdam-2027/
+    source: https://www.era-online.org/events/rotterdam-2027/
+    checked: 2026-12-22
+    timezone: Europe/Amsterdam
+    timeline:
+      - abstract_deadline: '2027-01-27 23:59:00'
+        comment: Research and case report abstracts
+        source: https://www.era-online.org/events/rotterdam-2027/abstracts/
+      - abstract_deadline: '2027-03-31'
+        comment: Late-breaking clinical trials
+        source: https://www.era-online.org/events/rotterdam-2027/abstracts/
+        timezone: unstated
+  # No submission deadlines listed on https://www.era-online.org/events/berlin-2028/.
+  - year: 2028
+    date: June 14-17, 2028
+    place: Berlin, Germany
+    link: https://www.era-online.org/events/berlin-2028/
+    source: https://www.era-online.org/events/berlin-2028/
+    checked: 2026-12-22

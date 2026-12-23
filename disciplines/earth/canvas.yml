@@ -1,0 +1,49 @@
+title: CANVAS
+title_zh: 美国农学会、作物科学学会和土壤科学学会国际年会
+description: ASA, CSSA, SSSA International Annual Meeting
+society: American Society of Agronomy, Crop Science Society of America, and Soil Science Society of America
+sub: ECO
+tier: 2
+link: https://www.sciencesocieties.org/canvas
+past:
+  source: https://www.sciencesocieties.org/canvas/future-past-meetings
+  places:
+    2025: Salt Lake City, Utah, USA
+    2024: San Antonio, Texas, USA
+    2023: St. Louis, Missouri, USA
+    2022: Baltimore, Maryland, USA
+    2021: Salt Lake City, Utah, USA
+    2020: Online
+    2019: San Antonio, Texas, USA
+    2017: Tampa, Florida, USA
+    2016: Phoenix, Arizona, USA
+    2015: Minneapolis, Minnesota, USA
+confs:
+  - year: 2026
+    date: November 1-4, 2026
+    place: Portland, Oregon, USA
+    link: https://www.sciencesocieties.org/canvas
+    source: https://www.sciencesocieties.org/canvas/future-past-meetings
+    timezone: America/Chicago
+    timeline:
+      - abstract_deadline: '2026-06-23 16:00:00'
+        comment: In-person abstracts
+        source: https://www.sciencesocieties.org/canvas/submit/oral
+      - abstract_deadline: '2026-09-23'
+        comment: Virtual abstracts
+        timezone: unstated
+        source: https://www.sciencesocieties.org/canvas/submit/oral
+  # No submission deadline is listed at https://www.sciencesocieties.org/canvas/dates.
+  - year: 2027
+    date: October 31-November 3, 2027
+    place: Columbus, Ohio, USA
+    link: https://www.sciencesocieties.org/canvas
+    source: https://www.sciencesocieties.org/canvas/future-past-meetings
+    checked: 2026-12-22
+  # The future meetings list gives no submission deadline: https://www.sciencesocieties.org/canvas/future-past-meetings
+  - year: 2028
+    date: November 12-15, 2028
+    place: Fort Lauderdale, Florida, USA
+    link: https://www.sciencesocieties.org/canvas
+    source: https://www.sciencesocieties.org/canvas/future-past-meetings
+    checked: 2026-12-22

@@ -1,0 +1,38 @@
+title: ICM
+title_zh: 国际磁学大会
+description: International Conference on Magnetism
+society: AIP Publishing and IEEE Magnetics Society with support from IUPAP
+sub: CMP
+tier: 2
+link: https://icm2027.org/
+past:
+  source: https://icm2027.org/about/prior-icms
+  places:
+    2024: Bologna, Italy
+    2021: Cancelled
+    2018: San Francisco, California, USA
+    2015: Barcelona, Spain
+    2012: Busan, South Korea
+    2009: Karlsruhe, Germany
+    2006: Kyoto, Japan
+    2003: Rome, Italy
+    2000: Recife, Brazil
+    1997: Cairns, Australia
+confs:
+  - year: 2027
+    date: June 13-18, 2027
+    place: Puerto Rico Convention Center, San Juan, Puerto Rico
+    link: https://icm2027.org/
+    source: https://icm2027.org/
+    checked: 2026-12-22
+    timezone: unstated
+    timeline:
+      - abstract_deadline: '2026-11-20'
+        comment: Regular abstracts
+        source: https://icm2027.org/important-dates
+      - abstract_deadline: '2027-03-26'
+        comment: Late-breaking posters
+        source: https://icm2027.org/important-dates
+      - deadline: '2027-04-30'
+        comment: Manuscripts
+        source: https://icm2027.org/important-dates

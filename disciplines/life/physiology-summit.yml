@@ -1,0 +1,34 @@
+title: American Physiology Summit
+title_zh: 美国生理学峰会
+description: American Physiology Summit
+society: American Physiological Society
+sub: PHYSIO
+tier: 1
+link: https://www.physiology.org/professional-development/meetings-events/american-physiology-summit
+confs:
+  - year: 2026
+    date: April 23-26, 2026
+    place: Minneapolis Convention Center, Minneapolis, Minnesota, USA
+    link: https://www.physiology.org/professional-development/meetings-events/american-physiology-summit
+    source: https://www.physiology.org/docs/default-source/meeting/summit-2026/aps2026-visa-letter-09-2025.pdf
+  - year: 2027
+    date: April 1-3, 2027
+    place: Denver, Colorado, USA
+    link: https://www.physiology.org/professional-development/meetings-events/american-physiology-summit
+    source: https://www.physiology.org/professional-development/meetings-events/future-aps-conferences
+    checked: 2026-12-22
+    timezone: unstated
+    timeline:
+      - abstract_deadline: '2026-12-02'
+        comment: Regular abstracts; portal lists December 2 and APS abstracts page lists December 7 at 8 a.m. EST
+        source: https://www.abstractscorecard.com/cfp/submit/login.asp?EventKey=XKBFWMBM
+      - abstract_deadline: '2027-02-01'
+        comment: Late-breaking abstracts
+        source: https://www.physiology.org/professional-development/meetings-events/american-physiology-summit/dates-and-deadlines
+  # No abstract deadline listed on https://www.physiology.org/professional-development/meetings-events/future-aps-conferences
+  - year: 2028
+    date: April 6-8, 2028
+    place: Pittsburgh, Pennsylvania, USA
+    link: https://www.physiology.org/professional-development/meetings-events/american-physiology-summit
+    source: https://www.physiology.org/professional-development/meetings-events/future-aps-conferences
+    checked: 2026-12-22

@@ -1,0 +1,33 @@
+title: FiO LS
+title_zh: 光学前沿与激光科学大会
+description: Frontiers in Optics + Laser Science
+society: Optica and American Physical Society
+sub: AMO
+tier: 2
+link: https://www.frontiersinoptics.com/home/
+past:
+  source: https://opg.optica.org/conference.cfm?congress=FiO%2FLS
+  places:
+    2025: Denver, Colorado, USA
+    2024: Denver, Colorado, USA
+    2023: Tacoma, Washington, USA
+    2022: Rochester, New York, USA
+    2021: {place: Online, source: https://www.optica.org/membership/member_resources/member_newsletters/corporate_member_newsletters/2021/member_news_-_september_2021/}
+    2020: {place: Online, source: https://www.optica.org/about/newsroom/news_releases/2020/all-virtual_fio_ls_conference_explored_innovations_in_quantum_science_and_ar_vr_technologies/}
+    2019: Washington, D.C., USA
+    2018: Washington, D.C., USA
+    2017: Washington, D.C., USA
+    2016: Rochester, New York, USA
+confs:
+  - year: 2026
+    date: September 27-October 1, 2026
+    place: Rochester, New York, USA
+    link: https://opg.optica.org/conference.cfm?congress=FiO%2FLS
+    source: https://opg.optica.org/conference.cfm?congress=FiO%2FLS
+  # No submission dates for 2027 yet on https://www.frontiersinoptics.com/home/.
+  - year: 2027
+    date: September 26-30, 2027
+    place: Seattle Convention Center the Arch, Seattle, Washington, USA
+    link: https://www.frontiersinoptics.com/home/
+    source: https://www.frontiersinoptics.com/home/
+    checked: 2026-12-22

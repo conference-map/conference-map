@@ -1,0 +1,40 @@
+title: IAMCR Conference
+title_zh: 国际媒体与传播研究学会年会
+description: International Association for Media and Communication Research Conference
+society: International Association for Media and Communication Research
+sub: COMM
+tier: 2
+link: https://iamcr.org/congress/annual-conferences
+past:
+  source: https://iamcr.org/congress/annual-conferences
+  places:
+    2025: Singapore
+    2024: Christchurch, New Zealand
+    2023: Lyon, France
+    2022: Online
+    2021: Online
+    2020: Online
+    2019: Madrid, Spain
+    2018: Eugene, Oregon, USA
+    2017: Cartagena, Colombia
+    2016: Leicester, UK
+confs:
+  - year: 2026
+    date: June 28-July 2, 2026
+    place: University of Galway, Galway, Ireland
+    link: https://iamcr.org/galway2026
+    source: https://iamcr.org/index.php/galway2026/cfp
+    timezone: UTC
+    timeline:
+      - abstract_deadline: '2026-02-03 23:59:00'
+        comment: Abstracts
+  - year: 2027
+    date: July 18-22, 2027
+    place: University of São Paulo, São Paulo, Brazil
+    link: https://www.iamcr.org/saopaulo2027
+    source: https://www.iamcr.org/saopaulo2027
+    checked: 2026-12-22
+    timezone: UTC
+    timeline:
+      - abstract_deadline: '2027-02-12 23:59:00'
+        comment: Abstracts

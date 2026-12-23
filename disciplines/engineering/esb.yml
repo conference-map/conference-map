@@ -1,0 +1,50 @@
+title: ESB Congress
+title_zh: 欧洲生物力学学会大会
+description: Congress of the European Society of Biomechanics
+society: European Society of Biomechanics
+sub: BME
+tier: 2
+link: https://esbiomech.org/esb-meetings/esb-congress/
+past:
+  source: https://esbiomech.org/esb-meetings/esb-congress/previous-esb-congresses/
+  places:
+    2025: Zurich, Switzerland
+    2024: Edinburgh, United Kingdom
+    2023: Maastricht, Netherlands
+    2022: Porto, Portugal
+    2021: Online
+    2019: Vienna, Austria
+    2018: Dublin, Ireland
+    2017: Seville, Spain
+    2016: Lyon, France
+    2015: Prague, Czech Republic
+confs:
+  # The 31st ESB Congress was held within the World Congress of Biomechanics.
+  - year: 2026
+    date: July 11-15, 2026
+    place: Vancouver, British Columbia, Canada
+    link: https://wcb2026.com/
+    source: https://esbiomech.org/esb-meetings/esb-congress/previous-esb-congresses/
+    timezone: America/Vancouver
+    timeline:
+      - abstract_deadline: '2025-12-05 23:59:00'
+        comment: WCB abstracts
+        source: https://wcb2026.com/key-dates/
+  - year: 2027
+    date: July 4-7, 2027
+    place: Berlin, Germany
+    link: https://esbiomech2027.org/
+    source: https://esbiomech.org/esb-meetings/esb-congress/
+    checked: 2026-12-22
+    timezone: Europe/Berlin
+    timeline:
+      - abstract_deadline: '2027-01-31 23:59:00'
+        comment: Podium and poster abstracts
+        source: https://esbiomech2027.org/abstract-submission/
+  # The ESB Congress page lists the Paris meeting without submission deadlines.
+  - year: 2028
+    date: July 10-13, 2028
+    place: Paris, France
+    link: https://esbiomech.org/esb-meetings/esb-congress/
+    source: https://esbiomech.org/esb-meetings/esb-congress/
+    checked: 2026-12-22

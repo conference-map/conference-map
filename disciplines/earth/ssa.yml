@@ -1,0 +1,37 @@
+title: SSA Annual Meeting
+title_zh: 美国地震学会年会
+description: Seismological Society of America Annual Meeting
+society: Seismological Society of America
+sub: GEO
+tier: 2
+link: https://www.seismosoc.org/meetings/past-and-future-ssa-annual-meetings/
+past:
+  source: https://www.seismosoc.org/meetings/past-and-future-ssa-annual-meetings/
+  places:
+    2025: Baltimore, Maryland, USA
+    2024: Anchorage, Alaska, USA
+    2023: San Juan, Puerto Rico
+    2022: Bellevue, Washington, USA
+    2021: Online
+    2020: Cancelled
+    2019: Seattle, Washington, USA
+    2018: Miami, Florida, USA
+    2017: Denver, Colorado, USA
+confs:
+  # The 2026 meeting website includes April 18. The society archive ends on April 17.
+  - year: 2026
+    date: April 14-18, 2026
+    place: Pasadena, California, USA
+    link: https://2026.meetings.seismosoc.org/
+    source: https://2026.meetings.seismosoc.org/
+  - year: 2027
+    date: April 20-24, 2027
+    place: Seattle, Washington, USA
+    link: https://meetings.seismosoc.org/
+    source: https://www.seismosoc.org/meetings/past-and-future-ssa-annual-meetings/
+    checked: 2026-12-22
+    timezone: America/Los_Angeles
+    timeline:
+      - abstract_deadline: '2027-01-13 23:59:00'
+        comment: Abstract submission
+        source: https://meetings.seismosoc.org/submit/

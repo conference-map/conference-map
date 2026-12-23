@@ -1,0 +1,40 @@
+title: IUCr Congress
+title_zh: 国际晶体学联合会大会暨全体会议
+description: Congress and General Assembly of the International Union of Crystallography
+society: International Union of Crystallography
+sub: PHYS
+tier: 1
+link: https://www.iucr.org/events/congress
+past:
+  source: https://www.iucr.org/events/congress
+  places:
+    2023: Melbourne, Australia
+    2021: Prague, Czech Republic
+    2017: Hyderabad, India
+    2014: Montréal, Quebec, Canada
+    2011: Madrid, Spain
+    2008: Osaka, Japan
+    2005: Florence, Italy
+    1999: Glasgow, United Kingdom
+    1996: Seattle, Washington, USA
+    1993: Beijing, China
+confs:
+  - year: 2026
+    date: August 11-18, 2026
+    place: Calgary, Alberta, Canada
+    link: https://www.iucr2026.org/
+    source: https://www.iucr2026.org/
+  # The Berlin congress homepage gives August 18 (the IUCr listing starts August 17) and no abstract deadline.
+  - year: 2029
+    date: August 18-25, 2029
+    place: Berlin, Germany
+    link: https://iucr2029.org/
+    source: https://iucr2029.org/
+    checked: 2026-12-22
+  # The IUCr Congress announcement names Incheon without meeting dates or an abstract deadline.
+  - year: 2032
+    date: TBD
+    place: Incheon, South Korea
+    link: https://www.iucr.org/events/congress
+    source: https://www.iucr.org/events/congress
+    checked: 2026-12-22

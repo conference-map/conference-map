@@ -1,0 +1,42 @@
+title: EASL Congress
+title_zh: 欧洲肝脏研究学会年会
+description: European Association for the Study of the Liver Congress
+society: European Association for the Study of the Liver
+sub: GI
+tier: 2
+link: https://www.easlcongress.eu/
+confs:
+  - year: 2026
+    date: May 27-30, 2026
+    place: Barcelona, Spain
+    link: https://easl.eu/event/easl-congress-2026/
+    source: https://industry.easl.eu/customappcontent/client/EASL/event/52277/downloadable_files/EASL_CONGRESS_2026_Prospectus.pdf#page=2
+    timezone: unstated
+    timeline:
+      - abstract_deadline: '2026-01-06'
+        comment: Regular abstracts
+        source: https://industry.easl.eu/customappcontent/client/EASL/event/52277/downloadable_files/EASL_CONGRESS_2026_Prospectus.pdf#page=8
+      - abstract_deadline: '2026-03-31'
+        comment: Late-breaking abstracts
+        source: https://industry.easl.eu/customappcontent/client/EASL/event/52277/downloadable_files/EASL_CONGRESS_2026_Prospectus.pdf#page=8
+  - year: 2027
+    date: June 16-19, 2027
+    place: London, United Kingdom
+    link: https://www.easlcongress.eu/
+    source: https://www.easlcongress.eu/welcome-message/
+    checked: 2026-12-22
+    timezone: unstated
+    timeline:
+      - abstract_deadline: '2027-01-19'
+        comment: Regular abstracts
+        source: https://www.easlcongress.eu/abstracts/
+      - abstract_deadline: '2027-04-20'
+        comment: Late-breaking abstracts
+        source: https://www.easlcongress.eu/abstracts/
+  # No 2028 abstract deadlines are listed at https://easl.eu/event/easl-congress-2028/
+  - year: 2028
+    date: May 3-6, 2028
+    place: TBD
+    link: https://easl.eu/event/easl-congress-2028/
+    source: https://easl.eu/event/easl-congress-2028/
+    checked: 2026-12-22

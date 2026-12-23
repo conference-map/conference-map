@@ -1,0 +1,46 @@
+title: EuCAP
+title_zh: 欧洲天线与传播会议
+description: European Conference on Antennas and Propagation
+society: European Association on Antennas and Propagation
+sub: PHOT
+tier: 2
+link: https://www.euraap.org/eucap-conferences
+past:
+  source: https://www.euraap.org/eucap-conferences
+  places:
+    2025: Stockholm, Sweden
+    2024: Glasgow, UK
+    2023: Florence, Italy
+    2022: Madrid, Spain
+    2019: Krakow, Poland
+    2018: London, UK
+    2017: Paris, France
+    2016: Davos, Switzerland
+confs:
+  - year: 2026
+    date: April 19-24, 2026
+    place: Dublin, Ireland
+    link: https://www.eucap2026.org/
+    source: https://www.euraap.org/eucap-conferences
+    timezone: unstated
+    timeline:
+      - deadline: '2025-10-17'
+        comment: Paper submission
+        source: https://www.eucap2026.org/call-papers
+  - year: 2027
+    date: April 18-23, 2027
+    place: Düsseldorf, Germany
+    link: https://www.eucap2027.org/
+    source: https://www.eucap2027.org/call-papers
+    checked: 2026-12-22
+    timezone: unstated
+    timeline:
+      - deadline: '2026-10-16'
+        comment: Paper submission
+  # No submission deadline is listed on https://www.euraap.org/eucap-conferences
+  - year: 2028
+    date: March 19-24, 2028
+    place: Porto, Portugal
+    link: https://www.euraap.org/eucap-conferences
+    source: https://www.euraap.org/eucap-conferences
+    checked: 2026-12-22

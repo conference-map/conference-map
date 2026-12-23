@@ -23,6 +23,7 @@ confs:
         source: https://www.biophysics.org/faq-center/annual-meetings-faq
       - abstract_deadline: '2027-01-05 23:59:00'
         comment: Late abstracts, posters only
+        source: https://www.biophysics.org/faq-center/annual-meetings-faq
   - year: 2028
     date: February 19-23, 2028
     place: San Diego Convention Center, San Diego, California, USA

@@ -1,0 +1,32 @@
+title: ICAP
+title_zh: 国际原子物理大会
+description: International Conference on Atomic Physics
+society: IUPAP Commission C15 (Atomic, Molecular, and Optical Physics)
+sub: AMO
+tier: 2
+link: https://icap29.com/home.html
+checked: 2026-12-22
+past:
+  source: https://icap29.com/previous-icaps.html
+  places:
+    2024: London, UK
+    2022: Toronto, Ontario, Canada
+    2018: Barcelona, Spain
+    2016: Seoul, South Korea
+    2014: Washington, D.C., USA
+    2012: Palaiseau, France
+    2010: Cairns, Australia
+    2008: Storrs, Connecticut, USA
+    2006: Innsbruck, Austria
+    2004: Rio de Janeiro, Brazil
+confs:
+  - year: 2026
+    date: June 14-19, 2026
+    place: East Lake International Conference Center, Wuhan, China
+    link: https://icap29.com/home.html
+    source: https://icap29.com/home.html
+    timezone: unstated
+    timeline:
+      - abstract_deadline: '2026-05-25'
+        comment: Poster abstracts
+        source: https://www.icap29.com/exhibitors.html

@@ -1,0 +1,37 @@
+title: EAGE Annual
+title_zh: 欧洲地球科学家与工程师协会年会暨展览会
+description: EAGE Annual Conference & Exhibition
+society: European Association of Geoscientists and Engineers
+sub: GEO
+tier: 2
+link: https://eageannual.org/
+confs:
+  - year: 2026
+    date: June 8-11, 2026
+    place: Aberdeen, United Kingdom
+    link: https://eageannual.org/
+    source: https://eageannual.org/
+    timezone: unstated
+    timeline:
+      - abstract_deadline: '2026-01-15'
+        comment: Extended abstracts
+  # The edition page ends on June 3. The society calendar lists June 4.
+  - year: 2027
+    date: May 31-June 3, 2027
+    place: Amsterdam, Netherlands
+    link: https://eageannual.org/
+    source: https://eageannual.org/amsterdam-2027/
+    checked: 2026-12-22
+    timezone: Europe/Amsterdam
+    timeline:
+      - abstract_deadline: '2027-01-15 23:59:00'
+        comment: Extended abstracts
+        source: https://eageannual.org/technical-programme/
+  # The corporate calendar marks these dates as provisional: https://eage.org/corporate-calendar/
+  # No abstract deadline is listed on https://eage.org/events/calendar-of-events/
+  - year: 2028
+    date: June 12-16, 2028
+    place: TBD
+    link: https://eage.org/events/calendar-of-events/
+    source: https://eage.org/events/calendar-of-events/
+    checked: 2026-12-22

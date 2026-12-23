@@ -1,0 +1,59 @@
+title: IAC
+title_zh: 国际宇航大会
+description: International Astronautical Congress
+society: International Astronautical Federation
+sub: AERO
+tier: 1
+link: https://www.iafastro.org/events/iac/
+past:
+  source: https://www.iafastro.org/events/iac/
+  places:
+    2025: Sydney, Australia
+    2024: Milan, Italy
+    2023: Baku, Azerbaijan
+    2022: Paris, France
+    2021: Dubai, United Arab Emirates
+    2020: Online
+    2019: Washington, D.C., USA
+    2018: Bremen, Germany
+    2017: Adelaide, Australia
+    2016: Guadalajara, Mexico
+confs:
+  - year: 2026
+    date: October 5-9, 2026
+    place: Antalya, Turkey
+    link: https://www.iafastro.org/events/iac/international-astronautical-congress-2026/
+    source: https://www.iafastro.org/assets/files/events/iac/2026/CFP-IAC-2026_2026-02-16_FEB26-Update_FINAL_online-publish_V5.pdf
+    timezone: unstated
+    timeline:
+      - abstract_deadline: '2026-02-28 23:59:00'
+        comment: Abstracts
+        source: https://www.iafastro.org/assets/files/events/iac/2026/IAC_2026_Call_for_Papers.pdf
+        timezone: CET
+      - deadline: '2026-09-14'
+        comment: Full papers
+      - abstract_deadline: '2026-09-18'
+        comment: Interactive presentations
+  - year: 2027
+    date: September 27-October 1, 2027
+    place: Poznań, Poland
+    link: https://www.iafastro.org/events/iac/international-astronautical-congress-2027/
+    source: https://www.iafastro.org/assets/files/events/iac/2027/IAC%202027%20Call%20for%20Papers_V2_Nov.pdf
+    checked: 2026-12-22
+    timezone: unstated
+    timeline:
+      - abstract_deadline: '2027-02-28 23:59:00'
+        comment: Abstracts
+        source: https://www.iafastro.org/assets/files/events/iac/2027/IAC%202027_Abstract%20Submission%20FAQ.pdf
+        timezone: CET
+      - abstract_deadline: '2027-09-06'
+        comment: Interactive presentations
+      - deadline: '2027-09-20'
+        comment: Full papers
+  # No submission dates listed on https://www.iafastro.org/events/iac/international-astronautical-congress-2028.html
+  - year: 2028
+    date: October 9-13, 2028
+    place: Samarkand, Uzbekistan
+    link: https://www.iafastro.org/events/iac/international-astronautical-congress-2028.html
+    source: https://www.iafastro.org/events/iac/international-astronautical-congress-2028.html
+    checked: 2026-12-22

@@ -1,0 +1,47 @@
+title: MESA Annual Meeting
+title_zh: 中东研究协会年会
+description: Middle East Studies Association Annual Meeting
+society: Middle East Studies Association
+sub: AREA
+tier: 2
+link: https://mesana.org/annual-meeting/current-meeting
+past:
+  source: https://mesana.org/annual-meeting/previous-meetings
+  places:
+    2025: Washington, D.C., USA
+    2024: Online
+    2023: Montreal, Quebec, Canada
+    2022: Denver, Colorado, USA
+    2021: Online
+    2020: Online
+    2019: New Orleans, Louisiana, USA
+    2018: San Antonio, Texas, USA
+    2017: Washington, D.C., USA
+    2016: Boston, Massachusetts, USA
+confs:
+  - year: 2026
+    date: November 21-24, 2026
+    place: Boston, Massachusetts, USA
+    link: https://mesana.org/annual-meeting/current-meeting
+    source: https://mesana.org/pdf/IMES_Fall_2025_sm.pdf
+    timezone: unstated
+    timeline:
+      - abstract_deadline: '2026-02-17 12:00:00'
+        comment: Individual paper abstracts, panel proposals, roundtable proposals
+  - year: 2027
+    date: October 7-10, 2027
+    place: Toronto, Ontario, Canada
+    link: https://mesana.org/annual-meeting/call-for-papers
+    source: https://mesana.org/annual-meeting/call-for-papers
+    checked: 2026-12-22
+    timezone: America/New_York
+    timeline:
+      - abstract_deadline: '2027-02-16 11:59:00'
+        comment: Individual paper abstracts, panel proposals, roundtable proposals; CFP also calls 11:59 AM noon
+  # No submission deadline listed on https://mesana.org/annual-meeting/future-meetings
+  - year: 2028
+    date: November 18-21, 2028
+    place: Washington, D.C., USA
+    link: https://mesana.org/annual-meeting/future-meetings
+    source: https://mesana.org/annual-meeting/future-meetings
+    checked: 2026-12-22

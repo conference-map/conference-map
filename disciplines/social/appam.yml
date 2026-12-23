@@ -1,0 +1,45 @@
+title: APPAM Fall Research Conference
+title_zh: 公共政策分析与管理学会秋季研究会议
+description: Association for Public Policy Analysis and Management Fall Research Conference
+society: Association for Public Policy Analysis and Management
+sub: LAW
+tier: 2
+link: https://www.appam.org/fall-conference/
+past:
+  source: https://www.appam.org/fall-conference/
+  places:
+    2016: Washington, D.C., USA
+    2015: Miami, Florida, USA
+    2014: Albuquerque, New Mexico, USA
+    2013: Washington, D.C., USA
+    2012: Baltimore, Maryland, USA
+    2011: Washington, D.C., USA
+    2010: Boston, Massachusetts, USA
+    2009: Washington, D.C., USA
+    2008: Los Angeles, California, USA
+    2007: Washington, D.C., USA
+confs:
+  - year: 2026
+    date: November 5-7, 2026
+    place: Boston, Massachusetts, USA
+    link: https://www.appam.org/fall-conference/2026appam-submissions/
+    source: https://www.appam.org/fall-conference/2026appam-submissions/
+    timezone: America/New_York
+    timeline:
+      - abstract_deadline: '2026-04-22 23:59:00'
+        comment: Paper abstracts, posters, panels and roundtables; closing-day notice specifies ET, submission guide says PST
+        source: https://www.appam.org/top-three-april-22/
+  # No submission deadline listed on https://www.appam.org/fall-conference/
+  - year: 2027
+    date: November 11-13, 2027
+    place: Indianapolis, Indiana, USA
+    link: https://www.appam.org/fall-conference/
+    source: https://www.appam.org/fall-conference/
+    checked: 2026-12-22
+  # No submission deadline listed on https://www.appam.org/fall-conference/
+  - year: 2028
+    date: November 9-11, 2028
+    place: Washington, D.C., USA
+    link: https://www.appam.org/fall-conference/
+    source: https://www.appam.org/fall-conference/
+    checked: 2026-12-22

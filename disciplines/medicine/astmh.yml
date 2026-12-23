@@ -1,0 +1,47 @@
+title: ASTMH Annual Meeting
+title_zh: 美国热带医学与卫生学会年会
+description: American Society of Tropical Medicine and Hygiene Annual Meeting
+society: American Society of Tropical Medicine and Hygiene
+sub: INF
+tier: 2
+link: https://www.astmh.org/annual-meeting
+past:
+  source: https://astmh.org/annual-meeting/past-meetings
+  places:
+    2025: Toronto, Ontario, Canada
+    2024: New Orleans, Louisiana, USA
+    2023: Chicago, Illinois, USA
+    2022: Seattle, Washington, USA
+    2021: Online
+    2020: Online
+    2019: National Harbor, Maryland, USA
+    2018: New Orleans, Louisiana, USA
+    2017: Baltimore, Maryland, USA
+    2016: Atlanta, Georgia, USA
+confs:
+  - year: 2026
+    date: November 18-22, 2026
+    place: National Harbor, Maryland, USA
+    link: https://www.astmh.org/annual-meeting
+    source: https://www.astmh.org/annual-meeting/past-meeting
+  - year: 2027
+    date: November 7-11, 2027
+    place: Denver, Colorado, USA
+    link: https://www.astmh.org/annual-meeting/abstracts
+    source: https://www.astmh.org/annual-meeting/past-meeting
+    checked: 2026-12-22
+    timezone: unstated
+    timeline:
+      - abstract_deadline: '2027-03-24'
+        comment: Regular abstracts
+        source: https://www.astmh.org/annual-meeting/abstracts
+      - abstract_deadline: '2027-07-14'
+        comment: Late-breaking abstracts
+        source: https://www.astmh.org/annual-meeting/abstracts
+  # No 2028 deadlines on the abstract submission page: https://www.astmh.org/annual-meeting/abstracts
+  - year: 2028
+    date: October 18-22, 2028
+    place: Seattle, Washington, USA
+    link: https://www.astmh.org/annual-meeting
+    source: https://www.astmh.org/annual-meeting/past-meeting
+    checked: 2026-12-22

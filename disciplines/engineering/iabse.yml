@@ -1,0 +1,50 @@
+title: IABSE Congress / Symposium
+title_zh: 国际桥梁与结构工程协会大会及研讨会
+description: International Association for Bridge and Structural Engineering Congress and Symposium
+society: International Association for Bridge and Structural Engineering
+sub: CIVIL
+tier: 2
+link: https://iabse.org/Events/Calendar-of-Events
+past:
+  source: https://iabse.org/Pastevents
+  places:
+    2025: Ghent, Belgium; Tokyo, Japan
+    2024: San Jose, Costa Rica; Manchester, UK
+    2023: New Delhi, India; Istanbul, Turkey
+    2022: Prague, Czechia
+confs:
+  # The calendar also lists the Copenhagen Symposium: https://iabse.org/Events/Calendar-of-Events
+  - year: 2026
+    date: September 16-18, 2026
+    place: Incheon, South Korea
+    link: https://www.iabse.org/Incheon2026
+    source: https://www.iabse.org/Incheon2026
+    timezone: unstated
+    timeline:
+      - abstract_deadline: '2025-09-15'
+        comment: Abstracts
+      - deadline: '2026-03-15'
+        comment: Full papers; extended from February 15
+  # The Milan page no longer lists the abstract deadline. A separate symposium takes place in Guwahati: https://iabse.org/Guwahati2027
+  - year: 2027
+    date: September 1-3, 2027
+    place: Milan, Italy
+    link: https://iabse.org/milan2027
+    source: https://iabse.org/milan2027
+    checked: 2026-12-22
+    timezone: unstated
+    timeline:
+      - deadline: '2027-02-01'
+        comment: Full papers
+  - year: 2028
+    date: April 18-21, 2028
+    place: Chongqing, China
+    link: https://www.iabse.org/chongqing2028
+    source: https://www.iabse.org/chongqing2028
+    checked: 2026-12-22
+    timezone: unstated
+    timeline:
+      - abstract_deadline: '2027-05-31'
+        comment: Abstracts
+      - deadline: '2027-11-30'
+        comment: Full papers

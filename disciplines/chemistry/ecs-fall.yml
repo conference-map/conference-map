@@ -1,0 +1,50 @@
+title: ECS Fall Meeting
+title_zh: 电化学学会秋季会议
+description: The Electrochemical Society Fall Meeting
+society: The Electrochemical Society
+sub: PHYS
+tier: 1
+link: https://www.electrochem.org/upcoming-meetings
+past:
+  source: https://www.electrochem.org/past-meetings
+  places:
+    2025: Chicago, Illinois, USA
+    2024: Honolulu, Hawaii, USA
+    2023: Gothenburg, Sweden
+    2022: Atlanta, Georgia, USA
+    2021: Online
+    2020: Online
+    2019: Atlanta, Georgia, USA
+    2018: Cancún, Mexico
+    2017: National Harbor, Maryland, USA
+    2016: Honolulu, Hawaii, USA
+confs:
+  - year: 2026
+    date: October 25-29, 2026
+    place: Calgary, Alberta, Canada
+    link: https://www.electrochem.org/250
+    source: https://www.electrochem.org/250
+    timezone: unstated
+    timeline:
+      - abstract_deadline: '2026-04-10'
+        comment: Meeting abstracts; extended from March 27
+      - abstract_deadline: '2026-09-04'
+        comment: Late abstracts
+  - year: 2027
+    date: October 17-21, 2027
+    place: Detroit, Michigan, USA
+    link: https://www.electrochem.org/252/deadlines
+    source: https://www.electrochem.org/upcoming-meetings
+    checked: 2026-12-22
+    timezone: unstated
+    timeline:
+      - abstract_deadline: '2027-04-02'
+        comment: Meeting abstracts
+        source: https://www.electrochem.org/252/deadlines
+  # The ECS Upcoming Meetings page lists PRiME 2028 without a submission deadline.
+  - year: 2028
+    date: October 8-13, 2028
+    place: Honolulu, Hawaii, USA
+    link: https://www.electrochem.org/upcoming-meetings
+    source: https://www.electrochem.org/upcoming-meetings
+    checked: 2026-12-22

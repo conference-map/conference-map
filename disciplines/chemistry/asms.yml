@@ -1,0 +1,43 @@
+title: ASMS
+title_zh: 美国质谱学会年会
+description: ASMS Conference on Mass Spectrometry and Allied Topics
+society: American Society for Mass Spectrometry
+sub: ANAL
+tier: 1
+link: https://www.asms.org/conferences/annual-conference
+past:
+  source: https://asms.org/publications/award-plenary-and-tutorial-lectures
+  places:
+    2025: Baltimore, Maryland, USA
+    2024: Anaheim, California, USA
+    2023: Houston, Texas, USA
+    2022: Minneapolis, Minnesota, USA
+    2021: Philadelphia, Pennsylvania, USA
+    2019: Atlanta, Georgia, USA
+    2018: San Diego, California, USA
+    2017: Indianapolis, Indiana, USA
+    2016: San Antonio, Texas, USA
+confs:
+  - year: 2026
+    date: May 31-June 4, 2026
+    place: San Diego, California, USA
+    link: https://www.asms.org/docs/default-source/conference/asms-meeting_final_presented-june-4-2025.pdf
+    source: https://www.asms.org/docs/default-source/conference/asms-meeting_final_presented-june-4-2025.pdf
+  - year: 2027
+    date: June 6-10, 2027
+    place: George R. Brown Convention Center, Houston, Texas, USA
+    link: https://www.asms.org/conferences/annual-conference
+    source: https://www.asms.org/conferences/annual-conference/future-annual-conferences
+    checked: 2026-12-22
+    timezone: America/Los_Angeles
+    timeline:
+      - abstract_deadline: '2027-02-05 23:59:00'
+        comment: Oral and poster abstracts; the review paragraph also mentions February 6
+        source: https://www.asms.org/conferences/annual-conference/abstracts
+  # No abstract deadline found on https://www.asms.org/conferences/annual-conference/future-annual-conferences.
+  - year: 2028
+    date: June 4-8, 2028
+    place: Seattle, Washington, USA
+    link: https://www.asms.org/conferences/annual-conference/future-annual-conferences
+    source: https://www.asms.org/conferences/annual-conference/future-annual-conferences
+    checked: 2026-12-22

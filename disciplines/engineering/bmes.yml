@@ -1,0 +1,42 @@
+title: BMES Annual Meeting
+title_zh: 美国生物医学工程学会年会
+description: Biomedical Engineering Society Annual Meeting
+society: Biomedical Engineering Society
+sub: BME
+tier: 1
+link: https://www.bmes.org/events
+past:
+  source: https://www.bmes.org/events
+  places:
+    2025: San Diego, California, USA
+    2024: Baltimore, Maryland, USA
+    2023: Seattle, Washington, USA
+    2020: Online
+confs:
+  - year: 2026
+    date: October 21-24, 2026
+    place: Orlando, Florida, USA
+    link: https://www.bmes.org/2026/annualmeeting
+    source: https://www.bmes.org/events
+    timezone: unstated
+    timeline:
+      - abstract_deadline: '2026-06-15'
+        comment: General abstracts; extended window with additional fee
+        source: https://www.bmes.org/2026/annualmeeting/abstracts
+      - abstract_deadline: '2026-08-03'
+        comment: Late-breaking abstracts, undergraduate research abstracts
+        source: https://www.bmes.org/2026/annualmeeting/late-breaking-abstracts
+  # No submission deadlines listed on https://www.bmes.org/2027/annualmeeting/visit-columbus.
+  - year: 2027
+    date: October 6-9, 2027
+    place: Columbus, Ohio, USA
+    link: https://www.bmes.org/2027/annualmeeting/visit-columbus
+    source: https://www.bmes.org/2027/annualmeeting/visit-columbus
+    checked: 2026-12-22
+  # No submission deadlines listed on https://www.bmes.org/events.
+  - year: 2028
+    date: October 4-7, 2028
+    place: Philadelphia, Pennsylvania, USA
+    link: https://www.bmes.org/events
+    source: https://www.bmes.org/events
+    checked: 2026-12-22

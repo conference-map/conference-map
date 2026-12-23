@@ -1,0 +1,55 @@
+title: ASTRO Annual Meeting
+title_zh: 美国放射肿瘤学会年会
+description: American Society for Radiation Oncology Annual Meeting
+society: American Society for Radiation Oncology
+sub: RAD
+tier: 1
+link: https://www.astro.org/meetings-and-education/micro-sites/2027/annual-meeting
+past:
+  source: https://www.astro.org/about-astro/history/a-historical-timeline/past-astro-meetings
+  places:
+    2025: San Francisco, California, USA
+    2024: Washington, D.C., USA
+    2023: San Diego, California, USA
+    2022: San Antonio, Texas, USA
+    2021: Chicago, Illinois, USA
+    2020: Online
+    2019: Chicago, Illinois, USA
+    2018: San Antonio, Texas, USA
+    2017: San Diego, California, USA
+    2016: Boston, Massachusetts, USA
+confs:
+  - year: 2026
+    date: September 26-30, 2026
+    place: Thomas M. Menino Convention & Exhibition Center, Boston, Massachusetts, USA
+    link: https://www.astro.org/meetings-and-education/micro-sites/2026/annual-meeting
+    source: https://www.astro.org/meetings-and-education/micro-sites/2026/annual-meeting/attend
+    timezone: America/Los_Angeles
+    timeline:
+      - abstract_deadline: '2026-02-24 23:59:00'
+        comment: Regular abstracts and late-breaking placeholders
+        source: https://www.astro.org/meetings-and-education/micro-sites/2026/annual-meeting/learn/scientific-program/abstracts
+      - abstract_deadline: '2026-07-10 23:59:00'
+        comment: Late-breaking final data
+        source: https://www.astro.org/meetings-and-education/micro-sites/2026/annual-meeting/learn/scientific-program/abstracts
+  - year: 2027
+    date: September 18-22, 2027
+    place: Chicago, Illinois, USA
+    link: https://www.astro.org/meetings-and-education/micro-sites/2027/annual-meeting
+    source: https://www.astro.org/meetings-and-education/micro-sites/2027/annual-meeting
+    checked: 2026-12-22
+    timezone: America/Los_Angeles
+    timeline:
+      - abstract_deadline: '2027-03-01 23:59:00'
+        comment: Regular abstracts and late-breaking placeholders
+        source: https://www.astro.org/meetings-and-education/micro-sites/2027/annual-meeting/learn/abstracts
+      - abstract_deadline: '2027-07-09 23:59:00'
+        comment: Late-breaking final data
+        source: https://www.astro.org/meetings-and-education/micro-sites/2027/annual-meeting/learn/abstracts
+  # No submission deadlines listed on https://www.astro.org/meetings-and-education/micro-sites/2025/am-exhibitors/general-information/future-annual-meetings.
+  - year: 2028
+    date: October 21-25, 2028
+    place: TBD
+    link: https://www.astro.org/meetings-and-education/micro-sites/2025/am-exhibitors/general-information/future-annual-meetings
+    source: https://www.astro.org/meetings-and-education/micro-sites/2025/am-exhibitors/general-information/future-annual-meetings
+    checked: 2026-12-22

@@ -5,6 +5,19 @@ society: INFORMS Manufacturing and Service Operations Management Society
 sub: OM
 tier: 2
 link: https://connect.informs.org/msom/conferences
+past:
+  source: https://connect.informs.org/msom/conferences
+  places:
+    2026: {place: "Boston, Massachusetts, USA", source: "https://www.hbs.edu/about/research/msom-conference-2026"}
+    2025: London, UK
+    2024: {place: "Minneapolis, Minnesota, USA", source: "https://msom2024.umn.edu/home"}
+    2023: Montreal, Quebec, Canada
+    2022: Munich, Germany
+    2021: Online
+    2020: Cancelled
+    2019: Singapore, Singapore
+    2018: Dallas, Texas, USA
+    2017: Chapel Hill, North Carolina, USA
 confs:
   # The call gives "11:59 PM Alberta Time (UTC-6; US Central Time)". Alberta is UTC-7 in
   # January, so the earlier, UTC-6, is listed.

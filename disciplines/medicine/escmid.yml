@@ -1,0 +1,57 @@
+title: ESCMID Global
+title_zh: 欧洲临床微生物与感染病学会全球大会
+description: European Society of Clinical Microbiology and Infectious Diseases Global Congress (formerly ECCMID)
+society: European Society of Clinical Microbiology and Infectious Diseases
+sub: INF
+tier: 1
+link: https://www.escmid.org/congress-events/escmid-global/
+past:
+  source: https://www.escmid.org/congress-events/escmid-global/past-congresses/
+  places:
+    2025: Vienna, Austria
+    2024: Barcelona, Spain
+    2023: Copenhagen, Denmark
+    2022: Lisbon, Portugal
+    2021: Online
+    2020: Cancelled
+    2019: Amsterdam, Netherlands
+    2018: Madrid, Spain
+    2017: Vienna, Austria
+    2016: Amsterdam, Netherlands
+confs:
+  - year: 2026
+    date: April 17-21, 2026
+    place: Munich, Germany
+    link: https://www.escmid.org/congress-events/escmid-global/past-congresses/
+    source: https://newsletter.escmid.org/short-news/2025/20251022-AS-newsletter/20251022-AS-newsletter.html
+    timezone: Europe/Berlin
+    timeline:
+      - abstract_deadline: '2025-11-26 17:00:00'
+        comment: Regular abstracts
+        source: https://newsletter.escmid.org/weekly/2025/20251125/20251125-weekly.html
+      - abstract_deadline: '2026-02-13'
+        comment: Late-breaking abstracts
+        timezone: unstated
+        source: https://newsletter.escmid.org/weekly/2026/20260210/20260210-weekly.html
+  - year: 2027
+    date: April 9-13, 2027
+    place: Stockholm, Sweden
+    link: https://www.escmid.org/congress-events/escmid-global/
+    source: https://www.escmid.org/congress-events/escmid-global/about/yearly-plan/
+    checked: 2026-12-22
+    timezone: Europe/Stockholm
+    timeline:
+      - abstract_deadline: '2026-11-18 17:00:00'
+        comment: Regular abstracts
+        source: https://newsletter.escmid.org/weekly/2026/20261117/20261117-weekly.html
+      - abstract_deadline: '2027-02-12'
+        comment: Late-breaking abstracts
+        source: https://www.escmid.org/congress-events/escmid-global/abstracts/
+        timezone: unstated
+  # No host city or abstract deadlines listed in the yearly plan: https://www.escmid.org/congress-events/escmid-global/about/yearly-plan/
+  - year: 2028
+    date: March 31-April 4, 2028
+    place: TBD
+    link: https://www.escmid.org/congress-events/escmid-global/about/yearly-plan/
+    source: https://www.escmid.org/congress-events/escmid-global/about/yearly-plan/
+    checked: 2026-12-22

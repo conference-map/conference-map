@@ -1,0 +1,39 @@
+title: IUPAC WCC
+title_zh: 国际纯粹与应用化学联合会世界化学大会
+description: IUPAC World Chemistry Congress
+society: International Union of Pure and Applied Chemistry
+sub: GEN
+tier: 1
+link: https://iupac.org/events/
+past:
+  source: https://iupac.org/wp-content/uploads/2021/08/51st-Council-Agenda-Book_August-2021_CANADA2027-compressed.pdf
+  places:
+    2025: Kuala Lumpur, Malaysia
+    2023: The Hague, Netherlands
+    2021: Online
+    2019: Paris, France
+    2017: São Paulo, Brazil
+    2015: Busan, South Korea
+    2013: Istanbul, Turkey
+    2011: San Juan, Puerto Rico
+    2009: Glasgow, United Kingdom
+    2007: Turin, Italy
+confs:
+  - year: 2027
+    date: July 11-16, 2027
+    place: Montréal, Quebec, Canada
+    link: https://www.cheminst.ca/conference/iupac-csc-2027/
+    source: https://iupac.org/2027-iupac-soong-prize-for-sustainable-chemistry-call-for-nominations/
+    checked: 2026-12-22
+    timezone: unstated
+    timeline:
+      - abstract_deadline: '2027-02-15'
+        comment: Abstract submission
+        source: https://www.cheminst.ca/conference/iupac-csc-2027/key-dates/
+  # No abstract deadline found on https://iupac.org/events/category/international-conference/.
+  - year: 2029
+    date: August 18-24, 2029
+    place: Prague, Czech Republic
+    link: https://iupac.org/event/iupac2029/
+    source: https://iupac.org/events/category/international-conference/
+    checked: 2026-12-22

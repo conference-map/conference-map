@@ -1,0 +1,35 @@
+title: WCP
+title_zh: 世界哲学大会
+description: World Congress of Philosophy
+society: International Federation of Philosophical Societies
+sub: HUM
+tier: 1
+link: https://www.fisp.org/world-congress
+past:
+  source: https://www.fisp.org/world-congress
+  places:
+    2024: Rome, Italy
+    2018: Beijing, China
+    2013: Athens, Greece
+    2008: Seoul, South Korea
+    2003: Istanbul, Turkey
+    1998: Boston, Massachusetts, USA
+    1993: Moscow, Russia
+    1988: Brighton, United Kingdom
+    1983: Montréal, Quebec, Canada
+    1978: Düsseldorf, Germany
+confs:
+  - year: 2028
+    date: August 16-23, 2028
+    place: Tokyo, Japan
+    link: https://www.wcptokyo2028.jp/
+    source: https://www.fisp.org/world-congress
+    checked: 2026-12-22
+    timezone: unstated
+    timeline:
+      - deadline: '2027-11-01'
+        comment: Thematic session papers, student session papers
+        source: https://www.wcptokyo2028.jp/submission.html
+      - abstract_deadline: '2027-11-01'
+        comment: Roundtable proposals
+        source: https://www.wcptokyo2028.jp/submission.html

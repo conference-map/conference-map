@@ -5,6 +5,10 @@ society: Royal Economic Society
 sub: ECON
 tier: 2
 link: https://res.org.uk/event-listing/res-conference-overview/
+past:
+  places:
+    2026: {place: "Newcastle upon Tyne, UK", source: "https://res.org.uk/res2026-conference-wrap/"}
+    2025: {place: "Birmingham, UK", source: "https://res.org.uk/event-listing/res-2025-annual-conference/"}
 confs:
   - year: 2027
     date: June 28-30, 2027

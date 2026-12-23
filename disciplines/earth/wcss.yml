@@ -1,0 +1,31 @@
+title: WCSS
+title_zh: 世界土壤科学大会
+description: World Congress of Soil Science
+society: International Union of Soil Sciences
+sub: ECO
+tier: 2
+link: https://www.iuss.org/
+past:
+  source: https://old.iuss.org/meetings-events/world-soil-congress/index.html
+  places:
+    2022: Glasgow, UK
+    2018: Rio de Janeiro, Brazil
+    2010: Brisbane, Australia
+confs:
+  - year: 2026
+    date: June 7-12, 2026
+    place: Nanjing International Expo Center, Nanjing, China
+    link: https://www.23wcss.org.cn/
+    source: https://en.csss.org.cn/newsinfo/3205753.html
+    timezone: Asia/Shanghai
+    timeline:
+      - abstract_deadline: '2026-01-16'
+        comment: Conference abstracts
+        source: https://www.23wcss.org.cn/abstract/abstract_submission/
+  # Only July 2030 is confirmed. The CSSS 24WCSS Committee page lists no abstract deadline: https://csss.ca/24wcss/
+  - year: 2030
+    date: TBD
+    place: Toronto, Ontario, Canada
+    link: https://csss.ca/24wcss/
+    source: https://en.csss.org.cn/newsinfo/3205753.html
+    checked: 2026-12-22
