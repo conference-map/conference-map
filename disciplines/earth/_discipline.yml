@@ -1,6 +1,6 @@
 name: 地球与环境
 name_en: Earth & Environmental Sciences
-short_en: Earth Sciences
+short_en: Earth
 order: 60
 subs:
   GEO: {zh: "地质、地球化学与地球物理", en: "Geology, Geochemistry & Geophysics"}

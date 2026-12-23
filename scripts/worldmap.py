@@ -27,13 +27,13 @@ def project(lon: float, lat: float) -> tuple[float, float]:
 
 
 SMALLEST_VIEW = 78                              # width shown around a single city, in the same units
-MAP_PX = 620                                    # width on a desktop screen, for placing the labels
+MAP_PX, PHONE_PX = 620, 340                     # widths on a desktop screen and on a phone, for placing the labels
 
 
 def host_cities(stops: list[dict]) -> dict | None:
     """What to draw for the stops {year, city, lat, lon, next: is it still ahead?}, newest first:
-    {"view": the viewBox around them, "dots": [{x, y (percent), years, city, next, side}]}.
-    `side` is where the label goes; None when there is no room for one."""
+    {"view": the viewBox around them, "dots": [{x, y (percent), years, city, next, side, phone}]}.
+    `side` is where the label goes; None when there is no room for one. `phone`: it also fits on a phone."""
     groups: dict = {}
     for s in stops:
         g = groups.setdefault((round(s["lat"], 1), round(s["lon"], 1)), dict(s, years=[], next=False))
@@ -56,7 +56,10 @@ def host_cities(stops: list[dict]) -> dict | None:
     for g, (x, y) in zip(dots, at):
         years = [str(v) for v in sorted(set(g["years"]), reverse=True)]
         text = (g["city"] + " " if g["next"] else "") + ", ".join(years[:3]) + ("…" if len(years) > 3 else "")
-        long, side = len(text) * (7.6 if g["next"] else 6.4) + 4, None
+        long, side = len(text) * (7 if g["next"] else 6.4) + 4, None
+        px_phone = x / MAP_PX * PHONE_PX
+        phone = {"r": px_phone + 9 + long < PHONE_PX, "l": px_phone - 9 - long > 0}
+        phone["t"] = phone["b"] = long / 2 < min(px_phone, PHONE_PX - px_phone)
         for name, box in (("r", (x + 9, y - 8, x + 9 + long, y + 8)), ("l", (x - 9 - long, y - 8, x - 9, y + 8)),
                           ("b", (x - long / 2, y + 9, x + long / 2, y + 25)), ("t", (x - long / 2, y - 25, x + long / 2, y - 9))):
             inside = box[0] > 2 and box[1] > 2 and box[2] < MAP_PX - 2 and box[3] < h * px - 2
@@ -65,7 +68,8 @@ def host_cities(stops: list[dict]) -> dict | None:
                 taken.append(box)
                 break
         out.append({"x": round(x / MAP_PX * 100, 2), "y": round(y / (h * px) * 100, 2), "city": g["city"], "text": text,
-                    "all": ", ".join(years), "next": g["next"], "side": side or ("r" if g["next"] else None)})
+                    "all": ", ".join(years), "next": g["next"], "side": side or ("r" if g["next"] else None),
+                    "phone": g["next"] and phone[side or "r"]})
     return {"view": f"{x0:.1f} {y0:.1f} {w:.1f} {h:.1f}", "dots": out[::-1]}   # drawn last = on top
 
 

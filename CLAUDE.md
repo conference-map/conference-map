@@ -63,8 +63,8 @@ python3 -m http.server -d site 8766
 所有者的 Mac 上有一个 LaunchAgent `io.github.xzx34.conference-map.maintain`，每周一 09:30（电脑的当地时间）运行 `scripts/maintain.py`，用的是所有者的 codex-lab（Codex 命令行，`CODEX_HOME=~/.codex-lab`）。Mac 睡着时会在醒来后补跑，关机则跳到下周。
 
 - 它在单独的克隆 `~/.local/share/conference-map-maintain` 里工作，每次先重置到 origin/main，不碰任何人正在编辑的工作区。改了脚本、提示词或规则，推送到 main 后下一次运行自动生效。
-- 流程写在 `scripts/maintain.py` 开头：取最紧急的至多 32 条，每 8 条一批交给 GPT（`gpt-6.2-astra`，思考强度 high）；只留下清单内、通过检查的改动；改了内容的每一届再由另一个 GPT 对照官网复核，脚本到现在的页面上逐字查找它引用的原文；通过后提交并推送。没有条目时不调用 GPT。
-- 什么时候该核对，由 `scripts/check_stale.py` 决定：每个截止时间过后核对一次，看有没有延期；没列截稿时间的，按上一届的截稿时间往前推 60 天开始查。会议多，规则要省着用：两百多个系列平均每周约 20 条，改之前先想想一年会多出多少条。
+- 流程写在 `scripts/maintain.py` 开头：取最紧急的至多 40 条，每 8 条一批交给 GPT（`gpt-6.2-astra`，思考强度 high）；只留下清单内、通过检查的改动；改了内容的每一届再由另一个 GPT 对照官网复核，脚本到现在的页面上逐字查找它引用的原文；通过后提交并推送。没有条目时不调用 GPT。
+- 什么时候该核对，由 `scripts/check_stale.py` 决定：每个截止时间过后核对一次，看有没有延期；没列截稿时间的，按上一届的截稿时间往前推 60 天开始查。会议多，规则要省着用：355 个系列平均每周约 30 条，改之前先想想一年会多出多少条。
 - 日志在 `~/Library/Logs/conference-map-maintain.log`，失败时会弹 macOS 通知。
 - 立即运行一次：`launchctl kickstart gui/$(id -u)/io.github.xzx34.conference-map.maintain`。核对指定的几届：`scripts/maintain.py --ids physics/icrc-2027,agu-2027`。安装或重装用 `--install`，停用用 `--uninstall`。
 - `scripts/check_sources.py` 到来源页面上找日期、城市和截止日期，不用 GPT。审 PR、抽查和单独更新时都可以用；它找到了不等于全对（时刻、时区、是哪一类投稿它不看），找不到就要打开页面看。

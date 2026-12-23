@@ -1,5 +1,6 @@
 name: 生命科学
 name_en: Life Sciences
+short_en: Biology
 order: 20
 subs:
   NEURO: {zh: "神经科学", en: "Neuroscience"}

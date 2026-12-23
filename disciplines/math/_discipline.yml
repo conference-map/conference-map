@@ -1,6 +1,6 @@
 name: 数学与统计
 name_en: Mathematics & Statistics
-short_en: Mathematics
+short_en: Math
 order: 50
 subs:
   PURE: {zh: "基础数学", en: "Pure Mathematics"}

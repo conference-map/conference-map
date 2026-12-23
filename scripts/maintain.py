@@ -25,7 +25,7 @@ Usage:
     python scripts/maintain.py --install      # the clone, its venv and the LaunchAgent (Mondays 09:30)
     launchctl kickstart gui/$(id -u)/io.github.xzx34.conference-map.maintain   # run it now
     python scripts/maintain.py --uninstall    # remove the LaunchAgent; the clone stays
-    python scripts/maintain.py [--limit 32] [--no-push] [--model gpt-6.2-astra] [--effort high]
+    python scripts/maintain.py [--limit 40] [--no-push] [--model gpt-6.2-astra] [--effort high]
                                               # one run, in the clone (or --here)
     python scripts/maintain.py --ids physics/icrc-2027,agu-2027   # check these editions, whatever is due
 """
@@ -468,7 +468,7 @@ def uninstall():
 
 def main():
     ap = argparse.ArgumentParser()
-    ap.add_argument("--limit", type=int, default=32, help=f"most items checked in one run, {BATCH} per GPT session")
+    ap.add_argument("--limit", type=int, default=40, help=f"most items checked in one run, {BATCH} per GPT session")
     ap.add_argument("--ids", help="check these editions (comma-separated ids) instead of the ones that are due")
     ap.add_argument("--model", default="gpt-6.2-astra")
     ap.add_argument("--effort", default="high")

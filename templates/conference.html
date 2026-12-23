@@ -38,7 +38,7 @@
     <figure class="cmap" aria-label="历届举办城市" data-t-aria="conf.map">
       <svg viewBox="{{ map.view }}" preserveAspectRatio="none" aria-hidden="true"><use href="{{ base }}{{ v('assets/geo/world.svg') }}#world"/></svg>
       {% for p in map.dots %}
-      <span class="stop{{ ' next' if p.next }}" style="left:{{ p.x }}%;top:{{ p.y }}%" title="{{ p.city }} {{ p.all }}">{% if p.side %}<b class="{{ p.side }}">{{ p.text }}</b>{% endif %}</span>
+      <span class="stop{{ ' next' if p.next }}" style="left:{{ p.x }}%;top:{{ p.y }}%" title="{{ p.city }} {{ p.all }}">{% if p.side %}<b class="{{ p.side }}{{ ' desk' if not p.phone }}">{{ p.text }}</b>{% endif %}</span>
       {% endfor %}
     </figure>
     {% endif %}
