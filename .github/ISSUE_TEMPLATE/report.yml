@@ -1,14 +1,13 @@
-# Linked from "报错 / Report a mistake" in the footer of every page (site/assets/i18n.js).
-name: 报错或补充会议 · Report a mistake or a missing conference
-description: 会议信息有误或有变动，或者缺了重要会议 · Wrong or changed information, or a missing conference
+name: 信息有误 · Something is wrong
+description: 日期、地点或截稿时间不对，或者有变动 · A date, place or deadline is wrong or has changed
 title: "[报错] "
 labels: [report]
 body:
   - type: markdown
     attributes:
       value: |
-        计算机会议的数据来自 [ccf-deadlines](https://github.com/ccfddl/ccf-deadlines)，请到那里提 issue 或 PR，这里会在第二天同步。
-        Computer-science conferences come from [ccf-deadlines](https://github.com/ccfddl/ccf-deadlines): please report them there. This site picks up their fixes the next day.
+        计算机会议的数据来自 [ccf-deadlines](https://github.com/ccfddl/ccf-deadlines)，请到那里提 issue 或 PR，他们更新后这里会自动同步。
+        Computer-science conferences come from [ccf-deadlines](https://github.com/ccfddl/ccf-deadlines). Please report them there; this site picks up their changes automatically.
   - type: input
     id: conference
     attributes:
@@ -20,7 +19,7 @@ body:
   - type: textarea
     id: problem
     attributes:
-      label: 哪里不对，或者缺了什么 · What is wrong or missing
+      label: 哪里不对，应该是什么 · What is wrong, and what should it say
     validations:
       required: true
   - type: input

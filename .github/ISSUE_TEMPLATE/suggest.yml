@@ -1,0 +1,37 @@
+name: 建议收录一个会议 · Suggest a conference
+description: 缺了一个重要的会议 · An important conference is missing
+title: "[收录] "
+labels: [suggestion]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        请先看[收录标准](https://github.com/conference-map/conference-map/blob/main/CONTRIBUTING.md#收录标准)。计算机会议请到 [ccf-deadlines](https://github.com/ccfddl/ccf-deadlines) 提。
+        Please read [what is listed](https://github.com/conference-map/conference-map/blob/main/CONTRIBUTING.en.md#what-is-listed) first. Suggest computer-science conferences at [ccf-deadlines](https://github.com/ccfddl/ccf-deadlines).
+  - type: input
+    id: conference
+    attributes:
+      label: 会议全称和简称 · Full and short name
+    validations:
+      required: true
+  - type: input
+    id: field
+    attributes:
+      label: 学科和领域 · Discipline and field
+      placeholder: 物理，凝聚态 · Physics, condensed matter
+    validations:
+      required: true
+  - type: input
+    id: site
+    attributes:
+      label: 官网 · Official website
+      placeholder: https://
+    validations:
+      required: true
+  - type: textarea
+    id: why
+    attributes:
+      label: 为什么应该收录 · Why it should be listed
+      description: 例如由哪个学会主办、多久办一次、在本领域的地位 · For example which society runs it, how often it takes place, and its standing in the field
+    validations:
+      required: true

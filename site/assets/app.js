@@ -417,8 +417,8 @@ function item({c, n}, t){
   const ddl = st.sort === 'ddl' && n, last = n && n.t <= t;  // last: no zone given, and the date is not over everywhere yet
   const big = ddl ? `<b data-at="${last ? n.u : n.t}"${last ? ' data-last' : ''}>${last ? esc(tr('cd.last')) : countdown(n.t - t)}</b>` : c.start ? `<b>${tr('md', ...md(c.start))}</b>` : `<b>${esc(tr('tbd'))}</b>`;
   // several deadlines: rounds in ccf-deadlines, kinds of submission (posters, late-breaking) in our own
-  // data, named by the first phrase of the comment, without the page it cites
-  const kind = SLUG !== 'cs' && n && c.dl.length > 1 ? n.note.split(/ \((?=[^)]*\w\.\w+\/)|; |\. /)[0] : '';
+  // data; what follows "; " in a comment is for maintainers
+  const kind = SLUG !== 'cs' && n && c.dl.length > 1 ? n.note.split('; ')[0] : '';
   const small = n ? (ddl ? `<span>${esc(tr('kind.' + n.k))}${n.round > 1 && !kind ? esc(tr('round', n.round)) : ''}</span><span>${esc(fmtDL(n))}</span>`
     : last ? lines(tr('kind.' + n.k) + '\n' + tr('cd.last')) : tr('due', n.k, Math.max(1, Math.floor((n.t - t) / DAY)))) : lines(status(c, t));
   const cls = (ddl && n.t - t < 7 * DAY ? ' soon' : !n && st.sort === 'ddl' ? ' past' : '') + (c.id === st.focus ? ' on' : '');

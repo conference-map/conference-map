@@ -1,97 +1,99 @@
 # 维护手册（给负责本项目的 Claude）
 
+公开的说明写在别处，这里不重复：
+
+- [`README.md`](README.md)：项目介绍、数据怎么更新、怎么使用数据、本地运行、许可
+- [`CONTRIBUTING.md`](CONTRIBUTING.md)：怎么参与、**收录标准**、代码结构
+- [`disciplines/README.md`](disciplines/README.md)：**数据格式和填写规则**，每周更新的 GPT 也照这一份做
+
+每份都有英文版（`.en.md`），改了一份，要同时改另一份。
+
 ## 角色与授权
 
-2026-12-01，仓库所有者（GitHub `xzx34`）把本项目交给 Claude 作为**总负责人**，负责维护、调整和更新。所有者当时定下：
+2026-12-01，仓库所有者（GitHub `xzx34`）把本项目交给 Claude 作为**总负责人**，负责维护、调整和更新。所有者定下：
 
-- 仓库公开：<https://github.com/conference-map/conference-map>。2026-12-22 从所有者名下搬到 GitHub 组织 `conference-map`，所有者是组织管理员。旧仓库地址由 GitHub 自动跳转，所以 `xzx34` 名下不要再建叫 `conference-map` 的仓库，否则跳转会失效。
-- 站点 <https://confmap.xiangzi34.com/>（GitHub Pages，由 Actions 部署）。域名 `xiangzi34.com` 是所有者买的（Cloudflare，自动续费），所有者的项目都挂在它的子域名下。解析是一条 CNAME，`confmap` 指向 `conference-map.github.io`，不要开 Cloudflare 代理，否则 GitHub 没法给证书续期。CI 用的站点地址是仓库变量 `SITE_URL`。
-- 旧网址 <https://xzx34.github.io/conference-map/> 靠所有者主页仓库 `xzx34/xzx34.github.io` 里 `conference-map/` 下的跳转页跳过来，每个学科一页。以后新增的学科没有旧网址，不用加。
 - 许可：代码 MIT（`LICENSE`），整理的数据 CC BY 4.0（`disciplines/LICENSE.md`）。
 - **改动直接提交并推送到 `main`**，不需要走 PR。推送后 Actions 会自动重建并部署。
 
 下面这些仍需先问所有者：改仓库可见性、删除仓库或分支历史、加协作者、改许可、绑自定义域名、任何花钱的事。还有一件：用所有者的账号在 issue 或 PR 下公开发言。所有者没有另行授权之前，先把草稿给所有者看。
 
-## 所有者对产品的要求（2026-12-01）
+## 地址
+
+- 仓库：<https://github.com/conference-map/conference-map>。2026-12-22 从所有者名下搬到 GitHub 组织 `conference-map`，所有者是组织管理员。旧仓库地址由 GitHub 自动跳转，所以 `xzx34` 名下不要再建叫 `conference-map` 的仓库，否则跳转会失效。
+- 网站：<https://confmap.xiangzi34.com/>（GitHub Pages，由 Actions 部署）。域名 `xiangzi34.com` 是所有者买的（Cloudflare，自动续费），所有者的项目都挂在它的子域名下。解析是一条 CNAME，`confmap` 指向 `conference-map.github.io`，不要开 Cloudflare 代理，否则 GitHub 没法给证书续期。CI 用的网址是仓库变量 `SITE_URL`。
+- 旧网址 <https://xzx34.github.io/conference-map/> 靠所有者主页仓库 `xzx34/xzx34.github.io` 里 `conference-map/` 下的跳转页跳过来，每个学科一页。以后新增的学科没有旧网址，不用加。
+
+## 所有者的要求
 
 - 名字只叫 **Conference Map**，不起中文名。没有首页：站点根目录直接跳到 `/cs/`。
 - **文案要平实、准确，不能有“AI 味”或土味。** 不写口号式标题（例如“各学科顶会，开在世界哪里”），不用“规模最大、最具影响力”这类形容词，不加解释性的废话（例如“圆越大，会议越多”）。中文和英文都按这个标准写。
 - 地图上不放图例和数据来源说明。数据来源和许可写在列表底部的一行小字里，因为 GeoNames 的 CC BY 要求署名。
 - 界面必须中英双语，所有者认可现在的视觉和动画。
-
-## 结构
-
-- `scripts/build_data.py`：生成 `site/data/<slug>.json`。会议来自 ccf-deadlines（cs）和 `disciplines/*.yml`。地点做离线地理编码，截止时间换算成 UTC。
-- ccf-deadlines 是 MIT 许可，转载要附上它的版权声明和许可原文：`build_data.py` 每次构建都把它的 LICENSE 复制到 `site/data/ccf-deadlines-LICENSE.txt`，和 `cs.json` 放在一起。上游删了许可文件或改成别的许可，构建会直接失败（网站停在上一次部署的版本）。这时先读新许可，确认还能转载，再改代码和各处许可说明。
-- `scripts/build_pages.py`：用 `templates/discipline.html` 生成 `site/<slug>/index.html`，再生成跳转到 `cs/` 的 `site/index.html`。页面用中文写成，英文放在 `data-en` 里。
-- `site/assets/i18n.js`：**所有界面文字都在这里**，中英各一份。语言取值顺序是 `?lang=`，然后是 localStorage，最后是浏览器语言。新增界面文字时两种语言都要写，不要在 `app.js` 或模板里硬编码文字。
-- 数据里的标签（`subs`、分级名称）同样中英两份：`{zh, en}`。
-- 控件的规矩：学科栏是导航，当前学科用下划线标出；单选用分段按钮（时间、分级标准），多选用带“全部”的小按钮（等级、领域），开关只用于“仍可投稿”。点地图上的城市会把列表筛到这座城市，点列表里的会议只在地图上定位，不筛列表。
-- 链接预览图和 README 里的截图是同一张 `site/assets/og.jpg`，用 `scripts/screenshot.mjs` 截取（用法写在脚本开头）。界面有明显改动后重新截一张。
-- 顶栏的 Star 按钮（琥珀色实心，顶栏里唯一的实心按钮）链接到本仓库，地址写在 `templates/discipline.html` 里。Star 数由 `app.js` 在浏览器里向 GitHub API 取，不阻塞渲染：先显示上次的数字，每次打开页面、切回这个标签页时再取一次（最多一分钟一次；点过 Star 再回来时立即取，让新的 Star 马上显示）。取不到时沿用上次的数字，为 0 或从没取到过就只显示 Star。仓库改名或迁移时，模板和 `i18n.js` 里的 `REPO` 都要改。
+- 更新会议由 codex 的 Astra 模型每周做一次，不另写每天查官网的脚本（2026-12-22）。
+- 官网没写时区的截稿时间也要列出来，统一成一个时区，并在页面上写清楚（2026-12-22）。用的是 UTC+14，全球最早的时区。不要改成 AoE：那是全球最晚的，美国的会议如果按当地时间截稿，会被多算好几个小时。
 
 ## 每次开始维护时
 
 1. `git pull --rebase`：Actions 每天会提交一次 `data: daily sync from ccf-deadlines`，本地 main 经常落后。
-2. 看站点和 CI 是否健康：`gh run list --limit 5`，失败了就看 `gh run view <id> --log-failed`。
+2. 看网站和 CI 是否健康：`gh run list --limit 5`，失败了就看 `gh run view <id> --log-failed`。
 3. 看待办：
-   - 带 `data-update` 标签的 issue（由 `scripts/check_stale.py` 自动维护）：截稿前后查延期、仍为 TBD、缺下一届、还没列截稿时间、学科太薄；
-   - 别人提的 issue 和 PR：`gh issue list`、`gh pr list`。访客从网页底部“报错”提的 issue 带 `report` 标签。
-4. 抽查 GPT 自动核对的提交（见下面“自动核对”）：`git log --grep "GPT checked" --since "2 weeks ago"`，挑几条改动打开 `source` 对一下。发现改错了，就改回来，并想想要不要收紧 `scripts/maintain_prompt.md` 或 `maintain.py` 的检查。
-5. 本地验证：
+   - 带 `data-update` 标签的 issue，由 `scripts/check_stale.py` 自动维护，列出需要去官网核对的会议；
+   - 别人提的 issue 和 PR：`gh issue list`、`gh pr list`。网页底部的“报错或补充”通向 issue 表单，标签是 `report` 和 `suggestion`。
+4. 审 PR：打开 `source`，逐个值对照原文，再看是否符合收录标准。格式由 `.github/workflows/check.yml` 自动检查，它不会打开网页。
+5. 抽查每周更新的提交：`git log --grep "GPT checked" --since "2 weeks ago"`，挑几条改动打开 `source` 对一下。发现改错了，就改回来，并想想要不要收紧 `scripts/prompts/` 或 `maintain.py` 的检查。
 
-   ```bash
-   python3 -m venv .venv && .venv/bin/pip install -r requirements.txt
-   git clone --depth 1 https://github.com/ccfddl/ccf-deadlines.git vendor/ccf-deadlines   # 已有就 git -C vendor/ccf-deadlines pull
-   export SITE_URL=https://confmap.xiangzi34.com/
-   .venv/bin/python scripts/test_build.py
-   .venv/bin/python scripts/build_data.py --src vendor/ccf-deadlines --strict
-   .venv/bin/python scripts/build_pages.py
-   .venv/bin/python scripts/check_stale.py
-   python3 -m http.server -d site 8766
-   ```
+本地验证：
 
-   本地构建一定要带上 `SITE_URL`，和 CI 保持一致，否则 canonical 链接和 sitemap 会在两边来回变动。改了前端，要在浏览器里分别用中文和英文（`?lang=en`）、桌面宽度和手机宽度看一遍，控制台不能有报错。
+```bash
+python3 -m venv .venv && .venv/bin/pip install -r requirements.txt
+git clone --depth 1 https://github.com/ccfddl/ccf-deadlines.git vendor/ccf-deadlines   # 已有就 git -C vendor/ccf-deadlines pull
+export SITE_URL=https://confmap.xiangzi34.com/
+.venv/bin/python scripts/check_data.py
+.venv/bin/python -m unittest discover tests
+.venv/bin/python scripts/build_data.py --strict
+.venv/bin/python scripts/build_pages.py
+python3 -m http.server -d site 8766
+```
 
-## 自动核对（GPT）
+本地构建一定要带上 `SITE_URL`，和 CI 保持一致，否则 canonical 链接和 sitemap 会在两边来回变动。改了前端，要在浏览器里分别用中文和英文（`?lang=en`）、桌面宽度和手机宽度看一遍，控制台不能有报错。
 
-2026-12-02，所有者要求人工整理的会议改由 GPT 自动核对，用所有者的 codex-lab（Codex 命令行，`CODEX_HOME=~/.codex-lab`）。2026-12-22，所有者确认：更新会议由 codex 的 Astra 模型每周做一次，不另写每天查官网的脚本。做法：
+## 每周更新
 
-- 所有者的 Mac 上有一个 LaunchAgent `io.github.xzx34.conference-map.maintain`，每周一 09:30（太平洋时间）运行 `scripts/maintain.py`；所有者 2026-12-02 定为每周一次。Mac 睡着时会在醒来后补跑，关机则跳到下周。它在单独的克隆 `~/.local/share/conference-map-maintain` 里工作，每次先重置到 origin/main，不碰任何人正在编辑的工作区。日志在 `~/Library/Logs/conference-map-maintain.log`，失败时会弹 macOS 通知。
-- 每次从 `check_stale.scan()` 取最紧急的至多 24 条，每 8 条开一个 GPT 会话（`gpt-6.2-astra`，开网页搜索，只能写这个克隆，命令不能联网，所以推不了代码），每批单独提交，最后一起推送；某一批出错只撤销那一批。截稿前后的提醒覆盖前后各一周，所以每个截止时间在截止前一周和截止后一周各核对一次，能赶上大多数延期。GPT 按 `scripts/maintain_prompt.md` 去官网核对，改 `disciplines/*.yml`，每核对一条就写上 `checked` 日期。没有条目时不调用 GPT。要让 GPT 核对指定的几届，用 `scripts/maintain.py --ids <id>,<id>`。
-- `maintain.py` 只在这些条件都满足时才提交并推送：只改了清单上的那几届和系列（系列上只能写 `checked`，另外可以改 `scripts/geo_overrides.yml`），没有删除，改了内容的每一届都有 `source`，测试和 `--strict` 构建都通过。否则全部撤销并发通知。
-- GPT 改了某一届的内容（不只是写 `checked`）时，再开一个没看过前面过程的 GPT（只读，`scripts/maintain_verify_prompt.md`），打开 `source` 逐项找原文。它要照抄原句，脚本再打开现在的页面逐字查找。PDF、靠脚本渲染的页面、拦截脚本访问的网站（例如 historians.org 的 Cloudflare 返回 403）查不了，就以它的判断为准，提交说明里会写明哪些页面没能查；人机验证一律不绕过。找不到的那一届会被改回原样，保留 `checked`，上方加一行注释说明原因。起因：第一次试跑时，GPT 给 AHA 2027 加了“2026-02-15 23:59 太平洋时间”的截止时间，所引的官方页面现在只写着 2028 年会的截止日期；第二个 GPT 引用的原句也只在搜索引擎的旧缓存里，现行页面上没有。
-- 提交说明是两个 GPT 的报告（复核通过的附原文，没通过的附原因），标题以 “data: GPT checked” 开头。
+所有者的 Mac 上有一个 LaunchAgent `io.github.xzx34.conference-map.maintain`，每周一 09:30（电脑的当地时间）运行 `scripts/maintain.py`，用的是所有者的 codex-lab（Codex 命令行，`CODEX_HOME=~/.codex-lab`）。Mac 睡着时会在醒来后补跑，关机则跳到下周。
+
+- 它在单独的克隆 `~/.local/share/conference-map-maintain` 里工作，每次先重置到 origin/main，不碰任何人正在编辑的工作区。改了脚本、提示词或规则，推送到 main 后下一次运行自动生效。
+- 流程写在 `scripts/maintain.py` 开头：取最紧急的至多 24 条，每 8 条一批交给 GPT（`gpt-6.2-astra`，思考强度 high）；只留下清单内、通过检查的改动；改了内容的每一届再由另一个 GPT 对照官网复核，脚本到现在的页面上逐字查找它引用的原文；通过后提交并推送。没有条目时不调用 GPT。
+- 截稿前后的提醒覆盖前后各一周，所以每个截止时间在截止前一周和截止后一周各核对一次，能赶上大多数延期。
+- 日志在 `~/Library/Logs/conference-map-maintain.log`，失败时会弹 macOS 通知。
+- 立即运行一次：`launchctl kickstart gui/$(id -u)/io.github.xzx34.conference-map.maintain`。核对指定的几届：`scripts/maintain.py --ids physics/icrc-2027,agu-2027`。安装或重装用 `--install`，停用用 `--uninstall`。
+- 脚本读不了 PDF、靠脚本渲染的页面和拦截脚本访问的网站，这时以第二个 GPT 的判断为准，提交说明里会写明。人机验证一律不绕过。要逐字查找原文，是因为第一次试跑时，GPT 引用的一句原文只在搜索引擎的旧缓存里，现行页面上已经没有了。
 - 访客提的 issue 不交给 GPT：那是外人写的文字，交给能推代码的自动任务不安全，由维护会话处理。
-- 安装或重装：`.venv/bin/python scripts/maintain.py --install`；立即运行一次：`launchctl kickstart gui/$(id -u)/io.github.xzx34.conference-map.maintain`；停用：`--uninstall`。改了提示词或检查规则，推送到 main 后下一次运行自动生效。
 
-## 数据规则（最重要）
+## 数据
 
-- 格式见 `disciplines/SCHEMA.md`。**每一届都必须有 `source`，而且必须是官方页面**（学会或会议官网）。不确定的写 `TBD`，**绝不猜测**。宁可少收录一届，也不能写错一届，因为用户会照着这里的信息去投稿和订机票。
+- **每一届都必须有官方来源，绝不猜测。** 宁可少收录一届，也不能写错一届。
 - 计算机会议不在这里改，上游是 ccfddl/ccf-deadlines，错误应该去那边提。
-- 新增系列要有学科代表性：旗舰（tier 1）或重要专业年会（tier 2）。不收邀请制会议和商业或掠夺性的“会议系列”。
-- 截止时间有歧义时（两个官方页面写的时刻不同，或者只公布了日期），列更早的那个，并在 `comment` 里写明。用户照着页面投稿，不能因为我们而迟到。
-- 官方没写时区的截止时间也要收录（所有者 2026-12-22 定）：写 `timezone: unstated`，日期照抄。网站显示官网写的日期，注明“官网没写时区”，统一按全球最早的时区（UTC+14）倒计时，所以不会让人迟到。不要改成 AoE：那是全球最晚的时区，美国学会按当地时间截稿的，会被多算好几个小时。按投稿人各自当地时间截止的，写 `timezone: submitter`。
-- 会议还没开、投稿已经截止的，也把截止时间写上，网站会显示“已截稿”，而不是“暂无截稿信息”。
-- 只征集提案（不是摘要或论文）的截止时间不收录，除非提案就是投稿的主要方式（如 APA、ISA）。年会只收到两年后的那一届。
-- 地点解析的原则是宁可不解析，也不标错。解析不了的地点会在构建日志和 CI 注释里列出（`--strict` 下会报错），这时在 `scripts/geo_overrides.yml` 里补坐标。改地理编码逻辑时，先在 `scripts/test_build.py` 里加用例；还要把所有历史地名（ccf-deadlines 各年的数据）在改动前后各解析一遍，逐条核对差异。
-- 学科至少要有 5 个系列才会发布（`build_pages.py --min-series`）。
+- ccf-deadlines 是 MIT 许可，转载要附上它的版权声明和许可原文：`build_data.py` 每次构建都把它的 LICENSE 复制到 `site/data/ccf-deadlines-LICENSE.txt`。上游删了许可文件或改成别的许可，构建会直接失败（网站停在上一次部署的版本）。这时先读新许可，确认还能转载，再改代码和各处许可说明。
+- 地点解析的原则是宁可不解析，也不标错。改 `scripts/geocode.py` 时，先在 `tests/test_geocode.py` 里加用例；还要把所有历史地名（ccf-deadlines 各年的数据）在改动前后各解析一遍，逐条核对差异。
+
+## 界面
+
+- **所有界面文字都在 `site/assets/i18n.js`**，中英各一份。语言取值顺序是 `?lang=`，然后是 localStorage，最后是浏览器语言。不要在 `app.js` 或模板里硬编码文字。页面用中文写成，各学科的英文放在 `data-en` 里，由 `build_pages.py` 写入。
+- 控件的规矩：学科栏是导航，当前学科用下划线标出；单选用分段按钮（时间、分级标准），多选用带“全部”的小按钮（等级、领域），开关只用于“仍可投稿”。点地图上的城市会把列表筛到这座城市，点列表里的会议只在地图上定位，不筛列表。
+- 顶栏的 Star 按钮是唯一的实心按钮。Star 数由 `app.js` 在浏览器里向 GitHub API 取，不阻塞渲染：先显示上次的数字，每次打开页面、切回这个标签页时再取一次（最多一分钟一次；点过 Star 再回来时立即取）。取不到时沿用上次的数字，为 0 或从没取到过就只显示 Star。
+- 链接预览图和 README 里的截图是同一张 `site/assets/og.jpg`，用 `scripts/screenshot.mjs` 截取（用法写在脚本开头）。界面有明显改动后重新截一张。
+- 仓库再改名或迁移时，要改的地方：`templates/discipline.html`、`i18n.js` 里的 `REPO`、`maintain.py` 里的 `REPO_URL`、`.github/` 里的表单和模板、各份说明。
+- 用户主要在中国大陆：别引入会阻塞渲染的境外资源（Google 系服务、境外 CDN）。新增依赖时，放进 `site/assets/lib/`。
 
 ## 当前待办（2026-12-22）
 
-- **独立成正式的开源项目**（所有者 2026-12-22 定）：域名和组织已经办好。还没定的：打开根目录是继续跳到 `/cs/`，还是改成全部学科的地图。
-- `data-update` issue 里还剩：SIAM OP 和 FoCM 的下一届还没公布（FoCM 还在征集 2029 年的主办方）；ICBS 2027 仍为 TBD。
-- 2026-12-22 补齐了没写时区的和已经截止的截稿时间。未来 12 个月的 107 场会议（计算机除外）里，还剩 12 场没有截稿信息：AGU、INFORMS、ICIS、IEDM、Cell Bio、ASHG、ASH、AHA（心脏协会）、AAS 夏季会议、DAMOP、APS DPP 的 2027 届，官方还没公布具体日期；MLA 没有全会统一的截稿日。
-- 经济管理 2026-12-03 上线，27 个系列，由 GPT 查官网、另一个 GPT 引原文复核，脚本再在现行页面上逐字查找原文。没收的：CICF（2027 年还没公布）、计量经济学会世界大会（下一届还没公布，学会网站拒绝脚本访问）。SMS 官网要先过人机验证，SMS 2027 的会期和会场只由两个 GPT 读到，没能用脚本或浏览器核对。
+- 还没定：打开根目录是继续跳到 `/cs/`，还是改成全部学科的地图。
+- 可以做、所有者还没安排的：每个会议一页，日历订阅，跨学科搜索，扩充会议系列。
+- 官方还没公布的：SIAM OP 和 FoCM 的下一届，ICBS 2027。
+- 未来 12 个月的 107 场会议（计算机除外）里，还剩 12 场没有截稿信息：AGU、INFORMS、ICIS、IEDM、Cell Bio、ASHG、ASH、AHA（心脏协会）、AAS 夏季会议、DAMOP、APS DPP 的 2027 届，官方还没公布具体日期；MLA 没有全会统一的截稿日。
+- 经济管理里没收的：CICF（2027 年还没公布）、计量经济学会世界大会（下一届还没公布，学会网站拒绝脚本访问）。SMS 官网要先过人机验证，SMS 2027 的会期和会场只由两个 GPT 读到，没能用脚本或浏览器核对。
 - APS 全球物理峰会 2028：aps.org 要先过人机验证，没能核对。搜索引擎索引里写的是 2028 年 3 月 12–17 日、芝加哥。用普通浏览器在官网确认后再加。
-- 需要留意的变动：
-  - FENS Forum 2028 从格拉斯哥改到伦敦，2026-11-12 公布。
-  - AGU 2028 的日期，两个官方页面不一致。采用 AGU28 页面上的 12 月 11–15 日。
-  - ESHG 2028 的城市（赫尔辛基）只写在 2027 年会的网站上。
-  - IUIS 2028 只公布了多伦多和 8 月。
-  - Evolution 与 ESEB 的 2029 联合大会在比利时，城市（布鲁日还是根特）官方说法不一致，暂未收录。
 
 ## 约定
 
-- 提交信息用英文前缀：`data:`（会议数据）、`fix:`、`feat:`、`docs:`、`ci:`。
-- 用户主要在中国大陆：别引入会阻塞渲染的境外资源（Google 系服务、境外 CDN）。新增依赖时，放进 `site/assets/lib/`。
+提交信息用英文前缀：`data:`（会议数据）、`fix:`、`feat:`、`docs:`、`ci:`。

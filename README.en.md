@@ -1,0 +1,69 @@
+# Conference Map
+
+[![Sync data & deploy](https://github.com/conference-map/conference-map/actions/workflows/deploy.yml/badge.svg)](https://github.com/conference-map/conference-map/actions/workflows/deploy.yml)
+
+Website: <https://confmap.xiangzi34.com/> · [中文](README.md)
+
+Where and when academic conferences take place, with their submission deadlines, on a world map. The interface is available in English and Chinese.
+
+[![The computer science page of Conference Map](site/assets/og.jpg)](https://confmap.xiangzi34.com/?lang=en)
+
+## What is covered
+
+- **Computer science**: synced daily from [ccfddl/ccf-deadlines](https://github.com/ccfddl/ccf-deadlines), with filters for the CCF, CORE and Tsinghua TH-CPL rankings.
+- **Medicine, life sciences, physics and astronomy, mathematics and statistics, earth and environmental sciences, engineering, economics and management, social sciences and humanities**: the main meetings of each field, compiled by this project from their official websites and marked as "flagship" or "major". See [what is listed](CONTRIBUTING.en.md#what-is-listed).
+
+Deadlines are shown in your own time zone. Where the organiser gives no time zone, the deadline keeps its published date, is marked as such, and is counted in the first time zone on Earth to reach it (UTC+14), so the countdown never runs later than the organiser's. Check the official site before you submit.
+
+## How the data is kept up to date
+
+- Computer science is synced from ccf-deadlines every day.
+- The other disciplines are updated once a week. An AI model (GPT, run through Codex) looks up on the official websites the meetings whose deadline is near or just past, whose date or place is still open, whose next edition is missing, or that list no deadline yet. A second GPT checks every change against the official page, and a script then looks for the text it quotes on that page. What does not match is not used.
+- To report a mistake or a missing conference, [fill in a form](https://github.com/conference-map/conference-map/issues/new/choose) or open a pull request; see [Contributing](CONTRIBUTING.en.md).
+
+## Using the data
+
+Each discipline has a JSON file that is updated together with the site and can be read directly:
+
+```
+https://confmap.xiangzi34.com/data/<discipline>.json
+```
+
+`<discipline>` is `cs`, `medicine`, `life`, `physics`, `math`, `earth`, `engineering`, `econ` or `social`. The conferences are in `confs`, one entry per edition:
+
+| Field | Content |
+|---|---|
+| `id` | identifier, such as `icrc-2027` |
+| `title`, `full`, `title_zh` | short name, full name, Chinese name (not for computer science) |
+| `start`, `end` | dates as `YYYY-MM-DD`, or `null` when not announced |
+| `locs` | host cities: `city`, country code `cc`, coordinates `lat` and `lon` |
+| `dl` | deadlines: `k` is the kind (`abstract` or `paper`; computer science also has `rebuttal` and `decision`), `at` the time in UTC, `raw` the time as the organiser wrote it |
+| `tz` | time zone of `raw`, unless the entry in `dl` has a `tz` of its own. `unstated` means that the organiser gives none, and `at` is then counted in UTC+14; `submitter` means each submitter's local time |
+| `link`, `src` | official website; page where the date and place were confirmed (only for the disciplines compiled here) |
+
+Please credit the source, see "License" below.
+
+## Running it locally
+
+```bash
+python3 -m venv .venv && .venv/bin/pip install -r requirements.txt
+git clone --depth 1 https://github.com/ccfddl/ccf-deadlines.git vendor/ccf-deadlines
+export SITE_URL=https://confmap.xiangzi34.com/   # your own address if you deploy a copy
+.venv/bin/python scripts/build_data.py           # writes site/data/*.json
+.venv/bin/python scripts/build_pages.py          # writes the page of each discipline
+python3 -m http.server -d site 8000              # open http://localhost:8000
+```
+
+To deploy a copy of your own, fork this repository, set Source to GitHub Actions under Settings → Pages, and run "Sync data & deploy" once by hand. With a custom domain, put the address in the repository variable `SITE_URL`.
+
+## License
+
+The code is under the [MIT License](LICENSE). The conference data compiled in `disciplines/` is under [CC BY 4.0](disciplines/LICENSE.md).
+
+Third-party content:
+
+- The computer science data (`site/data/cs.json`) is converted from [ccfddl/ccf-deadlines](https://github.com/ccfddl/ccf-deadlines) and keeps its MIT License, reproduced in [`site/data/ccf-deadlines-LICENSE.txt`](site/data/ccf-deadlines-LICENSE.txt).
+- City coordinates come from [GeoNames](https://www.geonames.org/) (CC BY 4.0), through geonamescache.
+- Country outlines come from [Natural Earth](https://www.naturalearthdata.com/) (public domain), through world-atlas (ISC).
+- The map is drawn with [MapLibre GL JS](https://maplibre.org/) (BSD-3-Clause).
+- The map font is Noto Sans (SIL OFL); the glyph files come from protomaps/basemaps-assets.

@@ -24,7 +24,7 @@ SOFTWARE.
 The MIT License above covers the code (scripts/, templates/, site/assets/*.js,
 site/assets/style.css and the build configuration).
 
-The curated conference data in disciplines/*.yml, and the parts of
+The curated conference data in disciplines/, and the parts of
 site/data/*.json generated from it, are licensed separately under
 CC BY 4.0: see disciplines/LICENSE.md.
 

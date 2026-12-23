@@ -14,7 +14,8 @@
 (() => {
 const STORE = 'conf-map:lang';
 const REPO = 'https://github.com/conference-map/conference-map';
-const REPORT = `${REPO}/issues/new?template=report.yml`;  // form in .github/ISSUE_TEMPLATE/report.yml
+const REPORT = `${REPO}/issues/new/choose`;  // the forms in .github/ISSUE_TEMPLATE/
+const CRITERIA = {zh: `${REPO}/blob/main/CONTRIBUTING.md#收录标准`, en: `${REPO}/blob/main/CONTRIBUTING.en.md#what-is-listed`};
 const MON = ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'];
 const s = (n, one, many) => n === 1 ? one : many;
 
@@ -54,9 +55,9 @@ const S = {
     'dl': (m, d, hm) => `${m}/${d} ${hm}`.trim(),
     'month': m => `${m}月`, 'ym': (y, m) => `${y}年${m}月`, 'ym.n': (y, m, n) => `${y}年${m}月：${n} 场`,
     'foot.cs': '会议数据来自 <a href="https://github.com/ccfddl/ccf-deadlines">ccf-deadlines</a>，每日同步。',
-    'foot.curated': '会议信息整理自各会议官网，每届均附官方来源。官网没写时区的截稿时间，日期与官网一致，倒计时按全球最早的时区（UTC+14）计算。',
+    'foot.curated': `收录各领域的主要会议（<a href="${CRITERIA.zh}">收录标准</a>），信息整理自会议官网。官网没写时区的截稿时间，日期与官网一致，倒计时按全球最早的时区（UTC+14）计算。`,
     'foot.common': '城市坐标来自 <a href="https://www.geonames.org/">GeoNames</a>（CC BY 4.0）。投稿前请以会议官网为准。',
-    'foot.gen': d => `数据更新于 ${d} · <a href="${REPO}">GitHub</a> · <a href="${REPORT}">报错</a>`,
+    'foot.gen': d => `数据更新于 ${d} · <a href="${REPO}">GitHub</a> · <a href="${REPORT}">报错或补充</a>`,
   },
   en: {
     'lang': '中文', 'lang.aria': '中文：切换到中文', 'star': 'Star', 'star.title': 'Star this project on GitHub',
@@ -93,9 +94,9 @@ const S = {
     'dl': (m, d, hm) => `${MON[m - 1]} ${d}${hm && ', ' + hm}`,
     'month': m => MON[m - 1], 'ym': (y, m) => `${MON[m - 1]} ${y}`, 'ym.n': (y, m, n) => `${MON[m - 1]} ${y}: ${n} ${s(n, 'conference', 'conferences')}`,
     'foot.cs': 'Conference data from <a href="https://github.com/ccfddl/ccf-deadlines">ccf-deadlines</a>, synced daily.',
-    'foot.curated': 'Conference data compiled from the official conference websites; every edition links to its source. Where the organiser gives no time zone, the deadline keeps its published date and is counted in the first time zone on Earth to reach it (UTC+14).',
+    'foot.curated': `The main conferences of each field (<a href="${CRITERIA.en}">what is listed</a>), compiled from their official websites. Where the organiser gives no time zone, the deadline keeps its published date and is counted in the first time zone on Earth to reach it (UTC+14).`,
     'foot.common': 'City coordinates from <a href="https://www.geonames.org/">GeoNames</a> (CC BY 4.0). Check the official site before submitting.',
-    'foot.gen': d => `Updated ${d} · <a href="${REPO}">GitHub</a> · <a href="${REPORT}">Report a mistake</a>`,
+    'foot.gen': d => `Updated ${d} · <a href="${REPO}">GitHub</a> · <a href="${REPORT}">Report or suggest</a>`,
   },
 };
 
