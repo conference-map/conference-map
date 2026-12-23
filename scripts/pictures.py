@@ -325,7 +325,7 @@ def projector(x: float, y: float, width: float, turn: float) -> str:
 
 def svg(w: int, h: int, defs: str, body: str, title: str, style: str = "") -> str:
     title = html.escape(title)
-    return (f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {w} {h}" role="img" aria-label="{title}"><title>{title}</title>'
+    return (f'<svg xmlns="http://www.w3.org/2000/svg" width="{w}" height="{h}" viewBox="0 0 {w} {h}" role="img" aria-label="{title}"><title>{title}</title>'
             + (f"<style>{style}</style>" if style else "") + f'<defs>{defs}</defs>{body}</svg>\n')
 
 
