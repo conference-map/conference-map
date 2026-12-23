@@ -60,6 +60,7 @@ PR 上也会自动运行这些检查。怎样在本地打开网站，见 [README
 | `scripts/conferences.py`、`curated.py` | 读取 `disciplines/` 和 ccf-deadlines，整理成同一种结构 |
 | `scripts/geocode.py`、`times.py`、`calendars.py`、`worldmap.py` | 把地名变成坐标；解析日期和时区；写日历；会议页上的小地图 |
 | `scripts/fonts.py`、`sky.mjs` | 生成网站的字体和星空，只有要改它们时才用 |
+| `scripts/pictures.py`、`plates.mjs` | 画说明里的图 |
 | `site/assets/` | `app.js` 地图页，`sky.js` 地图本身，`conf.js` 一个会议，`common.js` 共用的部分，`i18n.js` 界面文字，`style.css` 样式 |
 | `scripts/moved.yml` | 改过地址的会议，旧地址会跳到新地址 |
 | `scripts/check_data.py` | 检查数据格式 |

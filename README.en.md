@@ -1,41 +1,102 @@
-# Conference Map
+<p align="center">
+  <a href="https://confmap.xiangzi34.com/?lang=en"><img src="docs/hero.en.svg" width="100%" alt="Conference Map: host cities, dates and deadlines of academic conferences"></a>
+</p>
 
-[![Sync data & deploy](https://github.com/conference-map/conference-map/actions/workflows/deploy.yml/badge.svg)](https://github.com/conference-map/conference-map/actions/workflows/deploy.yml)
+<p align="center">
+  <a href="https://confmap.xiangzi34.com/?lang=en"><b>Open the site</b></a> &nbsp;·&nbsp;
+  <a href="https://github.com/conference-map/conference-map/releases">Releases</a> &nbsp;·&nbsp;
+  <a href="CONTRIBUTING.en.md">Contributing</a> &nbsp;·&nbsp;
+  <a href="README.md">中文</a>
+</p>
 
-Website: <https://confmap.xiangzi34.com/> · [Releases](https://github.com/conference-map/conference-map/releases) · [中文](README.md)
+Conference Map puts academic conferences on a map of the world: the city, the dates, and when submissions close. It covers more than 700 conference series in ten disciplines, from computer science and medicine to physics and the humanities, in English and Chinese.
 
-Where and when academic conferences take place, with their submission deadlines, on a world map. The interface is available in English and Chinese. The map is drawn as a star chart: a host city is a star, and the sea shows the sky of this moment, with every star over the place where it is overhead.
+The map is a star chart. A host city is a star, gold for the highest level. The sea shows the sky of this moment, with every star over the place where it is overhead. On the scale of months below, each conference is a line.
 
-[![The computer science page of Conference Map](docs/map.en.jpg)](https://confmap.xiangzi34.com/?lang=en)
+<p align="center">
+  <a href="https://confmap.xiangzi34.com/cs/?lang=en"><img src="docs/map.en.jpg" width="100%" alt="The map of computer science, with the conferences in order of their deadlines"></a>
+</p>
 
-- **A page for every conference**: dates, place and deadlines of the next edition, and where and when earlier ones took place and closed, with the official sources. See [ICRC](https://confmap.xiangzi34.com/physics/icrc/?lang=en), for example.
-- **Calendars to subscribe to**: for one conference, or for the conferences of a discipline by level and field. They update themselves when a date changes.
-- **Search**: finds conferences of every discipline from any page, by name, city, country or year.
+Filter by level, field, region and time, sort by deadline or by date, or list only what is still open for submissions. Deadlines are shown in your own time zone, and a city with a deadline within two weeks has a ring around it.
 
-[![The page of the Human Genome Meeting (HGM), with its past host cities joined by a line on the map](docs/conference.en.jpg)](https://confmap.xiangzi34.com/life/hgm/?lang=en)
+## A page for every conference
 
-## What is covered
+Open a conference, and a line joins the cities where it has taken place. Beside it are the dates, the place and the deadlines of the next edition, followed by the earlier ones, with their official sources. Every conference has an address of its own, such as the [Human Genome Meeting](https://confmap.xiangzi34.com/life/hgm/?lang=en).
 
-- **Computer science**: synced daily from [ccfddl/ccf-deadlines](https://github.com/ccfddl/ccf-deadlines), with filters for the CCF, CORE and Tsinghua TH-CPL rankings.
-- **Medicine, life sciences, physics and astronomy, chemistry and materials, mathematics and statistics, earth and environmental sciences, engineering, economics and management, social sciences and humanities**: the main meetings of each field, compiled by this project from their official websites and marked as "flagship" or "major". See [what is listed](CONTRIBUTING.en.md#what-is-listed).
+<p align="center">
+  <a href="https://confmap.xiangzi34.com/life/hgm/?lang=en"><img src="docs/conference.en.jpg" width="100%" alt="The page of the Human Genome Meeting, with its host cities from 2014 to 2027 joined by a line"></a>
+</p>
 
-Deadlines are shown in your own time zone. Where the organiser gives no time zone, the deadline keeps its published date, is marked as such, and is counted in the first time zone on Earth to reach it (UTC+14), so the countdown never runs later than the organiser's. Check the official site before you submit.
+## Search and calendars
 
-## How the data is kept up to date
+Any page finds conferences of every discipline, by name, city, country or year. Conferences can be subscribed to in Google Calendar, Apple Calendar or Outlook: a single one, or those of a discipline by level and field. The calendar updates itself when a date changes.
 
-- Computer science is synced from ccf-deadlines every day.
-- The other disciplines are updated regularly by an AI assistant (Codex). It looks up on the official websites the meetings whose deadline has just passed (was it extended?), whose date or place is still open, whose next edition is missing, or whose deadline should be out by now but is not listed. A script then looks for the changed dates, cities and deadline days on the source pages, and whatever it cannot find is checked on the page again.
-- To report a mistake or a missing conference, [fill in a form](https://github.com/conference-map/conference-map/issues/new/choose) or open a pull request; see [Contributing](CONTRIBUTING.en.md).
+<p align="center">
+  <img src="docs/search.en.jpg" width="33.33%" align="top" alt="Searching for Japan on a phone"><img
+  src="docs/calendar.en.jpg" width="33.33%" align="top" alt="Subscribing to the calendar of physics and astronomy"><img
+  src="docs/page.en.jpg" width="33.33%" align="top" alt="The International Astronautical Congress on a phone">
+</p>
+
+## Ten disciplines
+
+<p align="center">
+  <a href="https://confmap.xiangzi34.com/cs/?lang=en"><img src="docs/skies/cs.en.svg" width="167" align="top" alt="Computer Science"></a><a
+  href="https://confmap.xiangzi34.com/medicine/?lang=en"><img src="docs/skies/medicine.en.svg" width="167" align="top" alt="Medicine"></a><a
+  href="https://confmap.xiangzi34.com/life/?lang=en"><img src="docs/skies/life.en.svg" width="167" align="top" alt="Life Sciences"></a><a
+  href="https://confmap.xiangzi34.com/physics/?lang=en"><img src="docs/skies/physics.en.svg" width="167" align="top" alt="Physics &amp; Astronomy"></a><a
+  href="https://confmap.xiangzi34.com/chemistry/?lang=en"><img src="docs/skies/chemistry.en.svg" width="167" align="top" alt="Chemistry &amp; Materials"></a><a
+  href="https://confmap.xiangzi34.com/math/?lang=en"><img src="docs/skies/math.en.svg" width="167" align="top" alt="Mathematics &amp; Statistics"></a><a
+  href="https://confmap.xiangzi34.com/earth/?lang=en"><img src="docs/skies/earth.en.svg" width="167" align="top" alt="Earth &amp; Environment"></a><a
+  href="https://confmap.xiangzi34.com/engineering/?lang=en"><img src="docs/skies/engineering.en.svg" width="167" align="top" alt="Engineering"></a><a
+  href="https://confmap.xiangzi34.com/econ/?lang=en"><img src="docs/skies/econ.en.svg" width="167" align="top" alt="Economics &amp; Management"></a><a
+  href="https://confmap.xiangzi34.com/social/?lang=en"><img src="docs/skies/social.en.svg" width="167" align="top" alt="Social Sciences"></a>
+</p>
+
+The number is that of the conference series; the stars are the host cities of the next 12 months (for computer science only those of the CCF-A conferences). Each picture opens the map of its discipline.
+
+- **Computer science** comes from [ccf-deadlines](https://github.com/ccfddl/ccf-deadlines), synced every day, with filters for the CCF, CORE and Tsinghua TH-CPL rankings.
+- **The other nine disciplines** are compiled by this project from the official websites. They hold the main conferences of each field, marked as "flagship" or "major"; see [what is listed](CONTRIBUTING.en.md#what-is-listed).
+
+<p align="center">
+  <img src="docs/year.en.svg" width="100%" alt="The conferences of 2027 in ten disciplines, one line each">
+</p>
+
+These are the conferences of 2027 whose dates have been announced, one line each, on the day they open. Gold lines are flagship conferences (CCF-A in computer science), pale lines are major ones.
+
+## Where the data comes from
+
+<p align="center">
+  <img src="docs/data.en.svg" width="100%" alt="Official websites are looked up by Codex and checked by a script, ccf-deadlines is synced daily, readers send reports and pull requests; together they make the data in this repository, from which the website, the calendars and the JSON files are built">
+</p>
+
+- **Looked up on the official sites.** An AI assistant (Codex) regularly opens the websites of the conferences: was a deadline extended, is an open date or place settled, are the next edition and its deadlines out? A script then looks for the changed dates, cities and deadline days on the source pages, and whatever it cannot find is checked on the page again.
+- **With the source.** Every edition names the official page it comes from, and its page on the site links there. What has not been announced stays empty; nothing is guessed from earlier years.
+- **Clear about time zones.** Where the organiser gives no time zone, the deadline keeps its published date and is marked. It is counted in the first time zone on Earth to reach it (UTC+14), so the countdown never runs later than the organiser's.
+
+Check the official site before you submit. To report a mistake or a missing conference, [fill in a form](https://github.com/conference-map/conference-map/issues/new/choose) or open a pull request; see [Contributing](CONTRIBUTING.en.md).
 
 ## Using the data
 
-Each discipline has a JSON file that is updated together with the site and can be read directly:
+Each discipline has a JSON file that is updated together with the site and can be read directly. This lists the coming deadlines in physics:
 
-```
-https://confmap.xiangzi34.com/data/<discipline>.json
+```python
+import json, urllib.request
+from datetime import datetime, timezone
+
+now = datetime.now(timezone.utc).isoformat()
+data = json.load(urllib.request.urlopen("https://confmap.xiangzi34.com/data/physics.json"))
+for c in data["confs"]:
+    for d in c["dl"]:
+        if d["at"] and d["at"] > now:
+            print(d["raw"], c["title"], c["year"], c["place"], sep=" | ")
 ```
 
-`<discipline>` is `cs`, `medicine`, `life`, `physics`, `chemistry`, `math`, `earth`, `engineering`, `econ` or `social`. The conferences are in `confs`, one entry per edition:
+Instead of `physics`: `cs`, `medicine`, `life`, `chemistry`, `math`, `earth`, `engineering`, `econ` or `social`. The files hold this year's and later editions; earlier ones are in [`disciplines/`](disciplines) and in ccf-deadlines. Please credit the source, see "License" below.
+
+<details>
+<summary><b>The fields</b></summary>
+
+The conferences are in `confs`, one entry per edition:
 
 | Field | Content |
 |---|---|
@@ -49,7 +110,10 @@ https://confmap.xiangzi34.com/data/<discipline>.json
 | `tz` | time zone of `raw`, unless the entry in `dl` has a `tz` of its own. `unstated` means that the organiser gives none; `at` is then counted in UTC+14, and `until` is the moment when that day is over everywhere on Earth. `submitter` means each submitter's local time |
 | `link`, `src` | official website; page where the date and place were confirmed (only for the disciplines compiled here) |
 
-The files hold this year's and later editions. Earlier ones are in [`disciplines/`](disciplines) and in ccf-deadlines. Please credit the source, see "License" below.
+</details>
+
+<details>
+<summary><b>Addresses of the calendars</b></summary>
 
 The calendars are iCalendar files, for calendar apps and for programs. Replace `en` with `zh` for Chinese:
 
@@ -59,6 +123,8 @@ https://confmap.xiangzi34.com/calendar/physics/all.en.ics       one discipline
 https://confmap.xiangzi34.com/calendar/physics/flagship.en.ics  the flagship conferences of a discipline
 https://confmap.xiangzi34.com/calendar/cs/ccf-a.ai.en.ics       the AI conferences ranked CCF-A
 ```
+
+</details>
 
 ## Running it locally
 
@@ -71,13 +137,14 @@ export SITE_URL=https://confmap.xiangzi34.com/   # your own address if you deplo
 python3 -m http.server -d site 8000              # open http://localhost:8000
 ```
 
-To deploy a copy of your own, fork this repository, set Source to GitHub Actions under Settings → Pages, and run "Sync data & deploy" once by hand. With a custom domain, put the address in the repository variable `SITE_URL`.
+To deploy a copy of your own, fork this repository, set Source to GitHub Actions under Settings → Pages, and run "Sync data & deploy" once by hand. With a custom domain, put the address in the repository variable `SITE_URL`. The layout of the code is described in [Contributing](CONTRIBUTING.en.md#changing-the-code).
 
 ## License
 
 The code is under the [MIT License](LICENSE). The conference data compiled in `disciplines/` is under [CC BY 4.0](disciplines/LICENSE.md). [`NOTICE`](NOTICE) says what each of them covers.
 
-Third-party content:
+<details>
+<summary><b>Third-party content</b></summary>
 
 - The computer science data (`site/data/cs.json`) is converted from [ccfddl/ccf-deadlines](https://github.com/ccfddl/ccf-deadlines) and keeps its MIT License, reproduced in [`site/data/ccf-deadlines-LICENSE.txt`](site/data/ccf-deadlines-LICENSE.txt).
 - City coordinates come from [GeoNames](https://www.geonames.org/) (CC BY 4.0), through geonamescache.
@@ -85,3 +152,5 @@ Third-party content:
 - The map is drawn with [MapLibre GL JS](https://maplibre.org/) (BSD-3-Clause).
 - The night sky on the sea comes from [d3-celestial](https://github.com/ofrohn/d3-celestial) (BSD-3-Clause): the stars from XHIP, an extended Hipparcos catalogue, the Milky Way from the Milky Way Outline Catalog by Jose R. Vieira.
 - The fonts are EB Garamond, Noto Serif SC and Hanken Grotesk (all SIL OFL 1.1), cut down to the characters the site uses; see [`site/assets/fonts/OFL.txt`](site/assets/fonts/OFL.txt).
+
+</details>

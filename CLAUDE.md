@@ -106,9 +106,19 @@ python3 -m http.server -d site 8766
 **其他**
 
 - Star 数由 `common.js` 在浏览器里向 GitHub API 取，不阻塞渲染：先显示上次的数字，每次打开页面、切回这个标签页时再取一次（最多一分钟一次；点过 Star 再回来时立即取）。取不到时沿用上次的数字，为 0 或从没取到过就只显示 Star。
-- 链接预览图 `site/assets/og.jpg` 也是中文 README 的第一张图，README 的另外三张在 `docs/`，都用 `scripts/screenshot.mjs` 截取（命令写在脚本开头）。界面有明显改动后重新截。`docs/avatar.png` 是 GitHub 组织的头像。
+- 链接预览图 `site/assets/og.jpg` 用 `scripts/plates.mjs` 截取，见下面的“README 的图”。
 - 仓库再改名或迁移时，要改的地方：`templates/base.html`、`i18n.js` 里的 `REPO`、`scripts/build_pages.py` 里的 `REPO`、`.github/` 里的表单和模板、各份说明。
 - 用户主要在中国大陆：别引入境外资源（Google 系服务、境外 CDN），字体也放在自己的 `site/assets/fonts/` 里。新增依赖时，放进 `site/assets/lib/`。
+
+## README 的图
+
+2026-12-22 所有者嫌原来的 README 太简单、不好看，要求重做。现在它是星图册的一页：图都用网站的配色、字体和真实数据画，不用徽章、表情符号和现成模板。中英文各一套，放在 `docs/`：
+
+- `scripts/pictures.py` 画矢量图：头图 `hero`（天球仪上，三个会议的历届城市依次连成线，动画只放一遍，停下后不占处理器）、`skies/` 每个学科一张小地图、`year` 一年的会议、`data` 数据的来历。字都转成了轮廓，因为 GitHub 显示图片时不加载字体。要先运行 `build_pages.py`，另需 `pip install "fonttools[woff]" uharfbuzz`。
+- `scripts/plates.mjs` 拍真实界面，加上地图册的图廓：`map`、`conference` 和三张手机图；中文那次同时更新 `og.jpg`。命令写在脚本开头。
+- 什么时候重做：界面有明显改动、增加了学科，或者小地图上的数字和城市差得多了。`year` 画的是 2027 年，到 2027 年底换成下一年，README 里的那句话一起改。
+- 正文宽 838 像素。并排的图之间不能留空白，所以换行写在标签里面；学科小图宽 167，五张正好一行，手机上一行两张。
+- 改完把 README 交给 GitHub 渲染一遍，深色、浅色和手机宽度都看一下。`tests/test_documents.py` 会检查图和链接是否存在，两种语言的图是否一样。
 
 ## 版本
 
