@@ -1,3 +1,4 @@
+# No dates or venue for ISPSD 2028 listed on the symposium site or the IEEE PELS calendar as of 2026-12-28.
 title: ISPSD
 title_zh: 国际功率半导体器件与集成电路研讨会
 description: IEEE International Symposium on Power Semiconductor Devices and ICs
@@ -5,6 +6,7 @@ society: IEEE
 sub: IC
 tier: 2
 link: https://ispsd2027.com/
+checked: 2026-12-28
 past:
   source: https://www.iee.jp/event/international_conf/
   places:
@@ -27,7 +29,7 @@ confs:
     place: Taipei International Convention Center, Taipei, Taiwan
     link: https://ispsd2027.com/
     source: https://ispsd2027.com/wp-content/uploads/2026/11/ISPSD-2027_Sponsorship-Prospectus_Oct-2026.pdf
-    checked: 2026-12-22
+    checked: 2026-12-28
     timezone: Etc/GMT+6
     timeline:
       - deadline: '2026-12-23 23:59:00'

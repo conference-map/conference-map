@@ -30,13 +30,17 @@ confs:
         comment: Abstract submission
   - year: 2027
     date: June 18-21, 2027
-    place: Washington, D.C., USA
+    place: Walter E. Washington Convention Center, Washington, D.C., USA
     link: https://professional.diabetes.org/scientific-sessions
     source: https://professional.diabetes.org/sites/dpro/files/2026-09/2027-Abstract-Submission-Guidelines.pdf
+    checked: 2026-12-28
     timezone: America/New_York
     timeline:
       - abstract_deadline: '2027-01-05 17:00:00'
-        comment: Abstract submission
+        comment: Regular abstracts
+      - abstract_deadline: '2027-03-08 17:00:00'
+        comment: Late-breaking abstracts, posters only
+        source: https://professional.diabetes.org/scientific-sessions/abstracts/abstracts-faq
   - year: 2028
     date: June 9-12, 2028
     place: George R. Brown Convention Center, Houston, Texas, USA

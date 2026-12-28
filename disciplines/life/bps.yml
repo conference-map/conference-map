@@ -29,6 +29,7 @@ confs:
     place: Pennsylvania Convention Center, Philadelphia, Pennsylvania, USA
     link: https://www.biophysics.org/2027meeting
     source: https://www.biophysics.org/upcoming-annual-meetings
+    checked: 2026-12-28
     timezone: America/New_York
     timeline:
       - abstract_deadline: '2026-10-01 23:59:00'
